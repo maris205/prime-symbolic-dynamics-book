@@ -21,6 +21,8 @@ $$
 
 在增长筛轮中，固定间距的第一个峰高修正由中间还能命中的三点构型决定。在真实素数上，对固定间距逐阶扣除提前返回，经典上界筛保证误差上界每阶多一个 $1/\log X$。回到模型，每个固定间距只须筛深趋于无穷，同时读出 $h\le K\log n$ 的全部算术峰高则有精确阈值。对二次映射还可先检验候选端点的支持，某个八步不变区间能在任意抽稀前排除整类间距。[三点修正](chapters/2-6-first-return-laws.md#fixed-gap-correction) · [真实素数的误差界](chapters/2-6-first-return-laws.md#prime-gap-truncation) · [筛深的充要条件](chapters/2-6-first-return-laws.md#growing-gap-threshold) · [区间支持](chapters/2-6-first-return-laws.md#eight-step-obstruction)
 
+把算术筛接回变参数二次映射，可以从两步返回下带的区间判据开始。合适的初始两带各半时，整带观测精确承担模 2；只读负半轴则出现稳定的八相位反例，所有 $h\equiv2\pmod4$ 的两点质量都可正确，间距 6 的三点修正却为零。两点与三点分开检验，才能解释一次具体的间隙拟合。[整带实现](chapters/2-6-driven-band-clock.md#whole-band) · [八相位反例](chapters/2-6-driven-band-clock.md#eight-phase-counterexample)
+
 对非自治的算术筛，固定整数起点 $c$，令 $S$ 为当前窗中幸存的偏移。加入新素数 $q\nmid M$ 的更新律为
 $$
 S'=S\setminus\{j:j\equiv-c\bmod q\}.

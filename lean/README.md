@@ -32,10 +32,12 @@ lean RefillBitBudget.lean
 lean RefillTwoColumn.lean
 lean DriftingGapSupport.lean
 lean PrimeGapSix.lean
+lean DrivenBandClock.lean
 ~~~
 
 | 正文位置 | Lean 声明 | 已检查的数学命题 |
 |---|---|---|
+| 第 6.9 节的变参区间与两种三点构型 | <code>DrivenBandClock.no_odd_return</code>、<code>five_step_return</code>、<code>eight_phase_boxes</code>、<code>eight_step_derivative_bound</code>、<code>one_pair_per_eight</code>、<code>no_six_triples</code> | 证明两步归纳排除奇滞后，精确计算一个五步反例、九个相位区间和八步导数乘积界。另验证原强漂移参数带的端点平移恒等式及十六周期存在性用到的有限区间数据。实数上的包含关系及介值论证见正文。[Lean 证明](DrivenBandClock.lean) · [第六章 §6.9](../chapters/2-6-driven-band-clock.md) |
 | 第 6.8 节的真实素数计数 | <code>PrimeGapSix.prime_support</code>、<code>pair_partition</code> | 对所有 $p>3$，证明间距 6 的端点指示等于相邻命中指示与两个互斥三点指示之和。该分解也适用于任何避开模 2、3 零类的候选集。[Lean 证明](PrimeGapSix.lean) · [正文](../chapters/2-6-first-return-laws.md#prime-gap-six) |
 | 第 6.8 节的八步区间 | <code>DriftingGapSupport.checked_cells</code>、<code>forbidden_lag</code> | 在 625 个参数格逐格核验轨道整数包围盒的符号与第八步回到起始区间的余量，并证明两个允许相位的差无法是 $4\bmod 8$。实区间的包含关系、变参数归纳及筛轮渐近式见书面证明。[Lean 证明](DriftingGapSupport.lean) · [正文](../chapters/2-6-first-return-laws.md#eight-step-obstruction) |
 | 第 12.8 节的两列约束 | <code>RefillTwoColumn.pair_energy</code>、<code>pair_lag</code>、<code>four_group_product</code> | 验证相邻组变换中的平方和、相邻乘积和以及四组时的因子分解。候选数和位数估计采用正文书面证明。[Lean 证明](RefillTwoColumn.lean) · [正文](../chapters/3-12-spectral-identifiability.md#refill-two-column-bit-budget) |

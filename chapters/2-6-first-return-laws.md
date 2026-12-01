@@ -245,3 +245,5 @@ d_{\mathrm{TV}}(\text{困在上述区间的模型},\text{该窗的相邻素数})
 \ \ge\ \frac{15\,718}{65\,367}=0.2404577\ldots .
 $$
 此界适用于整窗起点及其后 30 步都受命题约束、起点总质量为正的任意删点模型，也适用于这些轨道的混合。§6.7 从 $n=1000$ 启动的三个特定初值给出浮点观测；它们是否在窗口开始前进入了这里的区间，还需要单独的轨道认证。[真实间隙与八步区间复算](../examples/first_return_laws.py) · [原始轨道实验](2-6-nonautonomous-prime-gaps.md#gap-fit)
+
+第 6.9 节从区间像证明原三条参数律的奇偶性，用式 (4a) 给出一个端点系数完全正确而三点修正消失的变参反例，再在原留出窗中分别计数这四项。[实轨道的奇偶性](2-6-driven-band-clock.md#two-step-parity) · [三点反例和实验读数](2-6-driven-band-clock.md#eight-phase-counterexample)

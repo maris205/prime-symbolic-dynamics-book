@@ -60,6 +60,8 @@
 
 第 6.8 节从提前返回的三点构型求固定间距的峰高修正，对真实素数逐项核对间距 6，并由大筛给出固定间距的逐阶容斥误差。对增长筛轮，证明在平均间隙尺度内恢复全部算术峰高的筛深充要条件。对变参数二次映射，给出能严格排除 $4\bmod8$ 间距的区间和实测误差下界。[固定间距与素数计数](chapters/2-6-first-return-laws.md#fixed-gap-correction) · [推论 6.9a](chapters/2-6-first-return-laws.md#prime-gap-truncation) · [定理 6.10](chapters/2-6-first-return-laws.md#growing-gap-threshold) · [命题 6.11](chapters/2-6-first-return-laws.md#eight-step-obstruction)
 
+第 6.9 节给出非自治二次映射两步返回下带的充要条件，对原始三个初值证明无限时的奇偶性。整带观测精确实现算术筛，负半轴则可能给出正确的间距 2、6 端点质量却缺少全部三点修正。[两步返回判据](chapters/2-6-driven-band-clock.md#two-step-parity) · [绝对连续初值的八相位反例](chapters/2-6-driven-band-clock.md#eight-phase-counterexample) · [四项实测](chapters/2-6-driven-band-clock.md#held-out-four-counts)
+
 分别研究沿位置变化的 $u_{k,n}$，以及沿层变化的函数 $F_k$。固定初值和观测后，先交换两张参数卡，严格验证返回间隔由 $(2,4)$ 变为 $(4,2)$。再检验只读新筛孔位、加入两段旧间隙这两种驱动手中各有多少信息。在同观测值的多个起点上，以最多数后继的频数给出任何确定性预测器的上界。拟研究的问题是用已知筛信息指定一族 $u$ 或函数，并给出误差随层数的界。逐层利用已知 $p^+$ 反求参数作为拟合基准；预测实验在知晓后继以前固定规则。[参数交换的有理区间证书（本地伴读）](source-audit.md#companion-driven-critical-returns) · [完整轮上的对照（本地伴读）](source-audit.md#companion-sieve-driven-prediction)
 
 本章也重审首篇论文的“老化”模型。对足够大的 $n$，给定 $u_n=u_c-\kappa/(\log n)^\alpha$、$\kappa,\alpha>0$，先说明初值分布和时间 $n$ 的推送测度，再计算三步词 $LRL$ 的概率。若用 $C_2$ 选定 $\kappa$，所得数值属于校准检验；从筛演化独立确定 $\kappa$ 并推出自然窗中相应统计量，则构成另一个明确的猜想。首篇校读给出了一个能检验此设想的弱收敛条件。[原式与冻结测度检验](source-audit.md)
