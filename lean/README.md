@@ -1,0 +1,81 @@
+# 算术筛、筛层更新与轨道编码的 Lean 证明
+
+以下文件各自只导入 Lean 自带的 `Init`，声明位于命名空间 `PrimeSieve` 中。在此目录执行以下命令即可分别检查。实测为 Lean 4.8.0（官方发布的 Windows x86-64 版本，提交 `df668f00e6c0`）。目录内的 `lean-toolchain` 为使用 elan 的读者选定同一版本。[Lean 4.8.0 发布页](https://github.com/leanprover/lean4/releases/tag/v4.8.0)
+
+第一篇使用的证书包括筛词的布尔运算、平方窗、极限词和移位反例。第二篇第五章及其专题使用有限筛层的计数与历史分解。对于两篇共同出现的极限词 $RLR^\infty$，Lean 证明了逐坐标及逐前缀稳定。实现这个词的自治三点轨道及其与三个后缀的共轭在第四章给出书面证明。[第一章](../chapters/1-1-foundations.md) · [第四章](../chapters/2-4-quadratic-realization.md) · [第五章](../chapters/2-5-nonautonomous.md)
+
+间隙合并（7.1）、整段历史的提升数（8.2）、加权首返行列式（9.1）和窗口谱的可辨识性反例（12.1）均在相应章节给出书面证明。[第七章](../chapters/2-7-return-memory.md) · [第八章](../chapters/2-8-history-language.md) · [第九章](../chapters/3-9-single-layer-spectrum.md) · [第十二章](../chapters/3-12-spectral-identifiability.md)
+
+~~~sh
+lean --version
+lean SieveFoundations.lean
+lean Euclid.lean
+lean PrimeLayerUpdate.lean
+lean SieveCountInformation.lean
+lean PairContrast.lean
+lean ShiftedHalfWheel.lean
+lean ExclusivePairHistory.lean
+lean QuadraticReset.lean
+lean OrderedWindowReturns.lean
+lean TwoSieveMemory.lean
+lean RefreshFrequency.lean
+lean InteriorRefresh.lean
+lean LocalRefill.lean
+lean RefillRank.lean
+lean NaturalRefillBasin.lean
+lean RefillRankInterval.lean
+lean RefillGram.lean
+lean RefillAutocorrelation.lean
+lean RefillBorderMoment.lean
+lean RefillWeightedReadout.lean
+lean RefillBitBudget.lean
+lean RefillTwoColumn.lean
+lean DriftingGapSupport.lean
+lean PrimeGapSix.lean
+~~~
+
+| 正文位置 | Lean 声明 | 已检查的数学命题 |
+|---|---|---|
+| 第 6.8 节的真实素数计数 | <code>PrimeGapSix.prime_support</code>、<code>pair_partition</code> | 对所有 $p>3$，证明间距 6 的端点指示等于相邻命中指示与两个互斥三点指示之和。该分解也适用于任何避开模 2、3 零类的候选集。[Lean 证明](PrimeGapSix.lean) · [正文](../chapters/2-6-first-return-laws.md#prime-gap-six) |
+| 第 6.8 节的八步区间 | <code>DriftingGapSupport.checked_cells</code>、<code>forbidden_lag</code> | 在 625 个参数格逐格核验轨道整数包围盒的符号与第八步回到起始区间的余量，并证明两个允许相位的差无法是 $4\bmod 8$。实区间的包含关系、变参数归纳及筛轮渐近式见书面证明。[Lean 证明](DriftingGapSupport.lean) · [正文](../chapters/2-6-first-return-laws.md#eight-step-obstruction) |
+| 第 12.8 节的两列约束 | <code>RefillTwoColumn.pair_energy</code>、<code>pair_lag</code>、<code>four_group_product</code> | 验证相邻组变换中的平方和、相邻乘积和以及四组时的因子分解。候选数和位数估计采用正文书面证明。[Lean 证明](RefillTwoColumn.lean) · [正文](../chapters/3-12-spectral-identifiability.md#refill-two-column-bit-budget) |
+| 第 12.7 节的一位比较 | <code>RefillBitBudget.leaves_bound</code> | 验证自适应二叉判别树在给定回答位数下的叶数上界。匹配的谱阈值算法和筛轮上的候选数见正文。[Lean 证明](RefillBitBudget.lean) · [正文](../chapters/3-12-spectral-identifiability.md#refill-exact-bit-budget) |
+| 第 12.6 节的读数精度 | <code>RefillWeightedReadout.peel</code>、<code>swap_first_lag</code> | 验证加权整数的逐位反解，以及交换两个相邻组长时保持一阶自相关的局部恒等式。筛轮实现和位数下界见正文。[Lean 证明](RefillWeightedReadout.lean) · [正文](../chapters/3-12-spectral-identifiability.md#refill-many-lags) |
+| 第 12.5 节的额外谱读数 | <code>RefillBorderMoment.border_moment</code>、<code>isolate_corner</code>、<code>projected_row</code> | 验证对称增广后的平方和、从中分离角元平方，以及第 $2d$ 行只剩最后一列的下标结论。与筛轮和谱的对应见正文。[Lean 证明](RefillBorderMoment.lean) · [正文](../chapters/3-12-spectral-identifiability.md#refill-extra-spectrum) |
+| 第 12.4 节的自相关反演 | <code>RefillAutocorrelation.correction_bit</code> | 验证首项奇、其余项偶时，正滞后自相关的线性修正项只留下对应下标的求解位。完整提升算法与窗口反演见正文。[Lean 证明](RefillAutocorrelation.lean) · [正文](../chapters/3-12-spectral-identifiability.md#refill-column-gram) |
+| 第 12.3 节的行对角反演 | <code>RefillGram.recover</code> | 对任意非负整数系数证明相邻两个滑动和所给出的反推恒等式。算术窗口与 Gram 矩阵的对应见正文和复算程序。[Lean 证明](RefillGram.lean) · [正文](../chapters/3-12-spectral-identifiability.md#refill-gram-diagonals) |
+| 第 8.4 节的全窗反演 | <code>RefillRankInterval.first_right_iff</code>、<code>total_rank_identity</code> | 对有限起点列证明首个右侧素数出现时的排名条件，以及全部正查询长度的总计数恒等式。[Lean 证明](RefillRankInterval.lean) · [正文](../chapters/2-8-history-language.md#square-full-inverse) |
+| 第 8.3 节的补点排名与计数 | <code>RefillRankInterval.pulse_iff</code>、<code>cumulative_step</code>、<code>cumulative_parity</code> | 验证删除目标后须补位的排名范围，以及累加各起点组时的跳幅与奇偶公式。组长的算术解释、反演和大筛层容量见书面证明。[Lean 证明](RefillRankInterval.lean) · [正文](../chapters/2-8-history-language.md#square-jump-inverse) |
+| 第 8.2 节的整数起点区间 | <code>NaturalRefillBasin.basin_iff</code>、<code>clipped_basin_count</code> | 证明给定幸存点在读窗中排进头几名的起点条件，以及与取样区间相交后的整数个数。平方端的素数间隙估计见书面证明。[Lean 证明](NaturalRefillBasin.lean) · [正文](../chapters/2-8-history-language.md#natural-square-refill) |
+| 命题 7.14 的五点前缀 | <code>TypicalRefill.five_point_refill</code> | 对前三点查询和任意后缀，验证第一孔击中头四点时恰须补入第五点。一般查询长度、整轮概率与跨层极限见书面证明。[Lean 证明](TypicalRefill.lean) · [第七章 §7.10](../chapters/2-7-return-memory.md#typical-refill) |
+| 第 7.9 节的七点窗口 | <code>SharpRefillTemplate.four_residues</code>、<code>first_hole</code>、<code>interleaved</code>、<code>three_new_positions</code> | 对满足给定余数条件的有序位置，证明旧记录恰有四点、第一孔只删去辅助点、第二层恰需补存三个位置。大筛层上的窗口存在性见书面证明。[独立 Lean 证明](SharpRefillTemplate.lean) · [第七章 §7.9](../chapters/2-7-return-memory.md#sharp-increasing-refill) |
+| 第 7.8 节的排名与筛序 | <code>RefillRank.required_iff_rank_bound</code>、<code>three_refills_on_reordered_wheel</code>、<code>two_refills_one_hole_43_47</code> | 对任意 $k$ 验证必要位置的排名充要条件。以最大公因数核验 45 格窗的两种筛序、不同补点和相同终态，再核验递增筛层 $43\to47$ 的同孔双补点。三补点的窗长下界见书面证明，各递增轮的排除界另有复算程序。[Lean 证明](RefillRank.lean) · [正文](../chapters/2-7-return-memory.md#refill-rank) · [局部下界](../examples/triple_refill_bound.py) |
+| 命题 7.9 的五点判据 | <code>LocalRefill.local_answers</code>、<code>required_iff</code>、<code>transfer_41_43</code> | 对任意后缀逐类求出各孔的前三点，并证明在给定余数条件下读数的并集恰为最先五点。在 $41\to43$ 的 91 格整数窗中核验须补偏移 86、90。命题 7.8 的模板完备性由局部有限枚举核验。[独立 Lean 证明](LocalRefill.lean) · [局部枚举](../examples/local_refill_cover.py) · [第七章 §7.7](../chapters/2-7-return-memory.md#local-refill-cover) |
+| 命题 7.7 的内部整数窗 | <code>InteriorRefresh.two_interior_refills</code> | 用最大公因数枚举从 185762051 起的 67 格窗口。核对筛 29 后留下的记录和模 31 的全部查询，并验证须补偏移 62、66。首个筛层及整轮频数由正文的有限枚举确定。[单窗证明](InteriorRefresh.lean) · [整轮程序](../examples/interior_refresh.py) · [第七章 §7.6](../chapters/2-7-return-memory.md#interior-refill) |
+| 第 7.5 节的补点上界 | <code>RefreshFrequency.distinct_first_three</code>、<code>tailRecord_length</code>、<code>distinct_first_four</code> | 若中间窗前三点的模类互异，至多两个尾点足以处理所有第二孔。若前四点的模类互异，则前四点已经足够。四个轮上的类重复情况与频数由整轮枚举核验。[通用 Lean 证明](RefreshFrequency.lean) · [频数与算术解释](../chapters/2-7-return-memory.md#refresh-frequency) |
+| 第七章两道筛的有序返回 | <code>TwoSieveMemory.common_subsequence</code>、<code>TwoSieveExample.refresh_collision</code> | 对任意有限输入和 $k$，存在一条至多含 $4k$ 个旧位置的子序列，为所有孔位对保留与全窗相同的前 $k$ 个幸存位置。另以最大公因数枚举起点 7、1393 的 19 格窗，核对相同的一道筛记录与不同的补点。一般刷新开销及界的尖例在正文给出书面证明。[独立证明](TwoSieveMemory.lean) · [命题 7.4 与定理 7.5](../chapters/2-7-return-memory.md#two-sieve-memory) |
+| 命题 7.3 的偏移唯一性 | <code>OrderedWindowReturns.parity_residue_injective</code> | 对任意正奇数 $q$，若 $0\le j,k<H\le2q$，模 $q$ 余数相同且奇偶性相同就推出 $j=k$。这使各类人数能够逐点还原旧窗。[独立证明](OrderedWindowReturns.lean) · [短窗恢复](../chapters/2-7-return-memory.md#parity-recovery) |
+| 命题 7.2 与前 $k$ 点的推广 | <code>OrderedWindowReturns.common_subsequence</code>、<code>first_three_preserved_iff</code>、<code>gap_answer_correct</code>、<code>parity_profile_collision</code> | 对任意有限偏移序列，存在同一条长度至多 $2k$ 的子序列，使每个孔位过滤后的前 $k$ 项都与原序列相同。另证前三点原位保留的判据，以最大公因数核验窗长 15 的反例。正文还给出保留原偏移时的最小子集。[独立证明](OrderedWindowReturns.lean) · [第七章](../chapters/2-7-return-memory.md#ordered-window) |
+| 命题 5.7 的逐孔恢复与算例 | <code>CountInformation.recover_total</code>、<code>recover_profile</code>、<code>wheel_label_collision</code> | 类数至少为二时，由按孔位排列的新计数表恢复旧总数与全部带标签的类人数。模 6 的旧相位 3 和 4 在模 5 的五个孔位上的实际新计数分别为 $(3,4,3,3,3)$ 和 $(4,3,3,3,3)$。均值与直方图的等价由正文证明。[独立证明](SieveCountInformation.lean) · [第五章命题 5.7](../chapters/2-5-nonautonomous.md#count-information) |
+| 第六章 §6.4 的复位构造 | `QuadraticReset.reset_realizes_sieve` | 对任意没有相邻旧 $L$ 的有限词和任意孔位标记，从 $x_0=1$ 开始，用整数 $2x_j$ 精确核对每步二次更新。每一位的输出等于旧位与孔位补集的 AND。[独立证明](QuadraticReset.lean) · [正文与反例](../chapters/2-6-parameter-driving.md#empty-hole) |
+| 命题 5.6 的两个窗口 | <code>PrimeLayer.window_count_frequencies</code> | 用最大公因数直接枚举模 6 的两个旧相位在模 30 的各五个提升。每个旧窗有四个幸存点，新计数为 2、3、4 的频数分别是 $(1,2,2)$ 和 $(0,4,1)$。一般分布与方差公式见书面证明。[Lean 算例](PrimeLayerUpdate.lean) · [第五章 §5.3](../chapters/2-5-nonautonomous.md#one-step-count) |
+| 平方窗中大素数的命中上限 | `ExclusivePairHistory.no_four_large_factors`、`no_four_large_coprime_hits` | 当 $0<m<p^2$、$p\le s^2$ 时，任意四个至少为 $s$ 的整数，其乘积都不能整除 $m$。若四个数分别整除 $m$，第二个声明以三条明确的最大公因数为 1 的条件，利用最小公倍数推出乘积整除并导出矛盾。四个互异素数满足这三条互素条件，沿用初等数论的书面论证。[大小与整除界](ExclusivePairHistory.lean) |
+| 终态点对与首次分离 | `ExclusivePairHistory.terminal_partition`、`firstKill_some_iff` | 对任意有限有序筛层，给定一对全程幸存的端点，第三点要么通过全部层，要么存在唯一的层序号使它在该层首次失败。首次失败的下标从 0 起，允许第三点被以后的筛再次命中。[首次失败的存在性与唯一性](ExclusivePairHistory.lean) |
+| 由三点共现分成两个独有点对 | `ExclusivePairHistory.exclusive_lifts`、`mod_three_and_five` | 对每个 $q\ge7$，穷尽所有 $0\le r<q$，只保留间隔 2 的相位恰为 $q-6$，只保留间隔 6 的相位恰为 $q-2$。另用实际取模运算核验模 5 的两种独有转移各占一个相位，模 3 的独有转移只通向间隔 6。这里的输入是三个位置在旧层都幸存的起点；自然整数窗口中各类的实际人数须另外估计。 |
+| 奇数起点的增量解码 | `ShiftedHalfWheel.decode_oddStep`、`recover_counts` | 对任意一对布尔命中证明步长 $2b_2-b_6$ 能恢复两个标记。对任意有限观测序列，令 $J_j$ 为取值 $j$ 的次数，则间隔 2 的计数为 $J_1+J_2$，间隔 6 的计数为 $J_{-1}+J_1$，同一起点两者兼中的次数为 $J_1$。步长与整数筛词的对应由正文说明。[逐点解码和计数定理](ShiftedHalfWheel.lean) |
+| 半轮起点平移 | `ShiftedHalfWheel.sliding_sum`、`sliding_steps` | 对自然数位置上的任意整数值观测、任意左端、宽度和非负移动量，证明移窗差等于进入、离开的两段边界之差，亦等于逐步边界差的总和。[通用恒等式](ShiftedHalfWheel.lean) |
+| 移动半轮的二幂条件与有限核验 | `ShiftedHalfWheel.two_power_pairs`、`wheel210_plateau`、`wheel2310_plateau` | 当间隔为 2 或 6 时，两端都是 2 的非负整数次幂当且仅当起点是 2。模 210 逐一核验移位 0 至 12 的差额，模 2310 核验移位 0 至 14。两个算例均通过通用边界恒等式从实际最大公因数计数求值。随筛层增长的平台定理见正文中的书面证明。[算术引理与算例](ShiftedHalfWheel.lean) |
+| 筛层更新的计数公式 | `PrimeLayer.layer_count` | 给定任意旧相位判定、任意有限偏移表，在全部 $M q$ 个直积相位上直接计数，得旧幸存数乘以 $q-\nu_q$。这里 $\nu_q$ 数有至少一个偏移被击中的坏相位，重复击中只数一次。整数轮与直积坐标间的 CRT 双射见正文。[筛层计数](PrimeLayerUpdate.lean) · [旧相位与均匀提升](../chapters/2-5-nonautonomous.md) |
+| 指定窗口中间隔 6 与 2 的差 | `PairContrast.four_class_bound`、`PairContrast.shared_class_bound`、`PairContrast.five_shared_holes` | 若所用的各剩余类人数均在整数 $b$ 和 $b+1$ 之间，两正两负的计数差介于 $-2$ 和 $2$ 之间。若一正一负共用同一类，界缩为 $[-1,1]$。在 $[0,6)$ 先筛 2、3，再让两个间隔共用一道模 5 筛，直接计算五个孔位的 $N_6-2N_2$ 依次为 $1,-2,1,0,0$。整数 CRT 对应、各剩余类人数的窗口解释和渐近估计由正文论证。[有限界与例子](PairContrast.lean) |
+| 半轮上的间隔 2 与 6 | `PairContrast.half_wheel_examples` | 用最大公因数对每个起点直接计数。前、后半轮按 $(N_2,N_6)$ 记录，模 30 得 $(1,4),(2,2)$，模 210 得 $(7,16),(8,14)$。允许右端点越过半轮边界。两例的 $N_6-2N_2$ 分别在前半轮为 $2$、后半轮为 $-2$。一般模数的反射论证见正文。[半轮有限证书](PairContrast.lean) |
+| 两点与混合符号的例子 | `PrimeLayer.pair_local_counts`、`PrimeLayer.mixed_triple` | 在 $h=2,6,10,30$ 时，模 3 的好相位数依次为 $1,2,1,2$，模 5 为 $3,3,4,4$。在模 2 的幸存起点上记录偏移 $0,2,6$，筛去 3 的倍数后，三个新相位依序给出 $RLR,LRL,LLL$。 |
+| 第二章与第六章的两点检验 | `wheel30_pair_counts` | 在模 30 的全体起点上，滞后 2、6、10、30 的两点同时幸存数分别为 3、6、4、8；完整声明还检查了另外五个滞后。计数允许两端之间有其他幸存点。[算术基准](../chapters/1-2-wheel-and-window.md) · [模型检验](../chapters/2-6-parameter-driving.md) |
+| 命题 1.3 | `survives_iff`、`survives_append`、`survives_same_holes` | 幸存等价于表中每个数都不整除当前位置；拼接两表等于逐位 AND；具有相同成员的表定义同一个词，允许重排和重复。见[有限筛词](SieveFoundations.lean)。 |
+| 定理 1.5 | `prime_divisor`、`primes_unbounded` | 每个至少为 2 的整数有素因子。对每个自然数上界 $N$，都有素数 $p>N$。程序对 $N!+1$ 取素因子，正文对有限表中元素的乘积加一取素因子。见[初等素数论](Euclid.lean)。 |
+| 定理 1.6 | `square_window`、`natural_square_window` | 已加入严格小于 $b$ 的全部素数时，对 $b\ge3$、$0\le n<b^2$，幸存精确等价于 $n=1$ 或 $n$ 为至少 $b$ 的素数。前一声明单独给出 $n\ge2$ 的情形；截止值 $b$ 可为合数。 |
+| 定理 1.7 | `stage_eventually_iff_one`、`prefix_stabilizes` | 每一坐标最终稳定，且每个有限前缀有一个公共的稳定截止值。极限的唯一幸存位置为 1。声明使用整数截止值与有限前缀；正文解释这些量词与按全部素数取层的乘积拓扑收敛之间的对应。 |
+| 第三章准备，原论文假设 3.3 | `cutoff_seven_shift_twenty_two` | 筛过 $2,3,5$，从 0 和 22 读取的前九个字母相等，公共前缀有七个 $R$。接下来原词在 9 为 $R$，平移词在 31 为 $L$。奇数个 $R$ 反转顺序，故平移词严格更大。Lean 检查判序所需的完整有限数据；顺序规则见[原文对照](../source-audit.md)。 |
+
+`survives` 用 `true` 编码 $L$，用 `false` 编码 $R$。`IsPrime p` 的定义是 $2\le p$ 且没有 $[2,p)$ 内的因数。`Stage b n` 表示所有严格小于 $b$ 的素数均不整除 $n$。命题 1.3 的最大公因数表达、平移律以及定理 1.7 的拓扑术语在[第一章](../chapters/1-1-foundations.md)中给出书面论证。
+
+文件末尾用 `#print axioms` 列出主要定理的逻辑依赖。在指定版本中，各文件使用的公理合计为 Lean 标准的 `propext`、`Quot.sound`、`Classical.choice`。`pair_local_counts`、`mixed_triple`、`five_shared_holes` 和 `mod_three_and_five` 这些有限计算均不依赖公理。

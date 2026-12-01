@@ -1,0 +1,37 @@
+# 首篇论文的十幅原图与书稿复算
+
+本书沿用 Liang Wang 的 *The emergence of prime distribution from low-dimensional deterministic chaos*（*Research in Mathematics* 13，2026，文章号 2684334）。下表按期刊原图号索引。页码按印刷页计算，PDF 前有一页封面。十幅原图直接提取自正式 PDF，保留原始 JPEG 图像数据、英文标签和原来的刻度。各章在图下另写中文说明；书稿重新计算的两幅图另有图号。[期刊 DOI](https://doi.org/10.1080/27684830.2026.2684334) · [正式版 PDF](https://github.com/maris205/hilbert-polya-structure/blob/133fba92087107b7251a1ef4706f3c683afa10e6/symplectic_map/docs/prior_work/papers/1-The%20emergence%20of%20prime%20distribution%20from%20low-dimensional%20deterministic%20chaos.pdf) · [首篇校读](../source-audit.md)
+
+按书稿顺序，第一篇先读图 2，逐列合成筛词。第二篇从图 1 的轨道实现问题进入自治模型，用图 3、4 检查临界轨道，再用图 8、9 区分固定参数的事件频率与时间加权的计数。第三篇读图 5、6、7、10，把原研究的经验统计量与书中可直接计算的算子谱对照。[三篇大纲](../outline.md)
+
+| 原图 | 印刷页 | 在本书中读什么 | 原始程序或来源 |
+|---|---:|---|---|
+| [1](originals/fig-01.jpg) | 2 | [第四章](../chapters/2-4-quadratic-realization.md)的研究路线，筛词合成与轨道实现各需哪些定义 | 正式版的概念图 |
+| [2](originals/fig-02.jpg) | 5 | [第一章](../chapters/1-1-foundations.md)的模 2、3 两道筛，可逐格验算 | 正式版的算术示意图 |
+| [3](originals/fig-03.jpg) | 7 | [第四章](../chapters/2-4-quadratic-realization.md)的正负分区、初值与浮点边界 | [分岔图 notebook](notebooks/fig3-logistic_map.ipynb) · [书稿复算](bifurcation.py) |
+| [4](originals/fig-04.jpg) | 11 | [第四章](../chapters/2-4-quadratic-realization.md)的参数定位，对原表 2 的两个示例给出区间证明 | [参数线与局部放大](notebooks/fig4-logistic_map_line.ipynb) |
+| [5](originals/fig-05.jpg) | 16 | [第十一章](../chapters/3-11-numerical-observables.md)的素数间隙及负返回间隙经验频数 | [离散间隙频数](notebooks/fig5-discrete_gap_spectrum.ipynb) |
+| [6](originals/fig-06.jpg) | 17 | [第十一章](../chapters/3-11-numerical-observables.md)的近邻分离曲线及回归区间 | [延迟向量与斜率](notebooks/fig6-max_lyapunov_exponent.ipynb) |
+| [7](originals/fig-07.jpg) | 17 | [第十一章](../chapters/3-11-numerical-observables.md)的二值化间隙、有限块熵及熵差 | [块熵](notebooks/fig7-block_entropy.ipynb) |
+| [8](originals/fig-08.jpg) | 18 | [第六章](../chapters/2-6-parameter-driving.md)的冻结参数与 $LRL$ 柱集频率 | [原始计数](notebooks/fig8-twin_prime_density_logistic.ipynb) · [书稿复算](lrl-frequency.py) |
+| [9](originals/fig-09.jpg) | 19 | [第六章](../chapters/2-6-parameter-driving.md)的时间加权、积分分母与常数校准 | [加权估计](notebooks/fig9-twin_prime_constant.ipynb) |
+| [10](originals/fig-10.jpg) | 20 | [第十一章](../chapters/3-11-numerical-observables.md)的时间抽稀、局部均值与指数密度对照 | [归一化间隙](notebooks/fig10-cramer_test.ipynb) |
+
+## 复算与阅读约定
+
+在书稿根目录运行以下命令可生成两张中文图。脚本使用 Python 3、NumPy、Matplotlib，图 8 的程序会输出实际计数。重算图 9 的原始 notebook 还使用 SciPy。八份 notebook 保留归档的输入、输出及内核元数据，可直接在书稿目录中打开。
+
+~~~sh
+python figures/bifurcation.py
+python figures/lrl-frequency.py
+~~~
+
+本版复核了图 3 的完整参数网格、图 7 的末端块熵数值、图 8 的五百万步累计频率、图 9 的一千万步加权估计。后两项把本机结果与出版图或归档输出并列。图 4 的两条参考参数另用区间包围给出数学验证。图 5、6、10 采用出版图像与归档计算说明，其中图 6、10 的随机分支未在原程序中固定种子。原图和复算图之间的差异可在相应章节查阅。
+
+若需重新提取期刊图，将表前链接中的正式版 PDF 下载到书稿根目录并命名为 original-article.pdf。安装 PyMuPDF 后，在书稿根目录运行下列命令，图像默认写入 figures/originals。[提取脚本](extract-originals.py)
+
+~~~sh
+python figures/extract-originals.py original-article.pdf
+~~~
+
+**署名与版本。** 期刊原图署名 Liang Wang（2026），出版页标注 © The Author(s)，采用 CC BY 4.0。随书的原始 notebook 与作者归档逐文件一致，保留归档所附 Apache License 2.0 文本。两张中文改绘在对应章节写明了数据来源、运算口径与版面变更。[论文图像许可](https://creativecommons.org/licenses/by/4.0/) · [随代码的 LICENSE](notebooks/LICENSE) · [作者原始代码目录](https://github.com/maris205/hilbert-polya-structure/tree/133fba92087107b7251a1ef4706f3c683afa10e6/symplectic_map/docs/prior_work/legacy/1-prime_logistic)
