@@ -33,10 +33,14 @@ lean RefillTwoColumn.lean
 lean DriftingGapSupport.lean
 lean PrimeGapSix.lean
 lean DrivenBandClock.lean
+lean ConditionalGapTwelve.lean
+lean HomometricReturns.lean
 ~~~
 
 | 正文位置 | Lean 声明 | 已检查的数学命题 |
 |---|---|---|
+| 第 6.10 节的条件长度 | <code>ConditionalGapTwelve.conditional_edge</code>、<code>positive_length_difference</code> | 独立用前向区间细分核验整个参数带上的两个边界值及加权和，给出未归一化长度差的正下界。实区间解释与更精细的逆支包围见正文。[Lean 证书](ConditionalGapTwelve.lean) · [定理 6.16](../chapters/2-6-gap12-conditional-returns.md#conditional-branches) |
+| 第 6.10 节的同谱轨道 | <code>HomometricReturns.TwoSided.covering_boxes</code>、<code>primitive_words</code>、<code>homometric_all_lags</code>、<code>conditional_starts</code> | 对两组 28 个区间核验严格覆盖、负相位、最小词周期、非旋转反射等价、全滞后点对计数和左右三点。实周期轨道的存在由正文的逆支不动点论证给出。文件还核验一对十六步单向反例。[Lean 证书](HomometricReturns.lean) · [定理 6.17](../chapters/2-6-gap12-conditional-returns.md#homometric-periodic) |
 | 第 6.9 节的变参区间与两种三点构型 | <code>DrivenBandClock.no_odd_return</code>、<code>five_step_return</code>、<code>eight_phase_boxes</code>、<code>eight_step_derivative_bound</code>、<code>one_pair_per_eight</code>、<code>no_six_triples</code> | 证明两步归纳排除奇滞后，精确计算一个五步反例、九个相位区间和八步导数乘积界。另验证原强漂移参数带的端点平移恒等式及十六周期存在性用到的有限区间数据。实数上的包含关系及介值论证见正文。[Lean 证明](DrivenBandClock.lean) · [第六章 §6.9](../chapters/2-6-driven-band-clock.md) |
 | 第 6.8 节的真实素数计数 | <code>PrimeGapSix.prime_support</code>、<code>pair_partition</code> | 对所有 $p>3$，证明间距 6 的端点指示等于相邻命中指示与两个互斥三点指示之和。该分解也适用于任何避开模 2、3 零类的候选集。[Lean 证明](PrimeGapSix.lean) · [正文](../chapters/2-6-first-return-laws.md#prime-gap-six) |
 | 第 6.8 节的八步区间 | <code>DriftingGapSupport.checked_cells</code>、<code>forbidden_lag</code> | 在 625 个参数格逐格核验轨道整数包围盒的符号与第八步回到起始区间的余量，并证明两个允许相位的差无法是 $4\bmod 8$。实区间的包含关系、变参数归纳及筛轮渐近式见书面证明。[Lean 证明](DriftingGapSupport.lean) · [正文](../chapters/2-6-first-return-laws.md#eight-step-obstruction) |

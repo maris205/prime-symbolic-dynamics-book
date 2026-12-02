@@ -19,6 +19,8 @@
 
 ## 复算与阅读约定
 
+第 6.10 节另有一幅书稿新增的研究图。它按逆支区间端点绘制两个冻结参数下的负返回，把只在十二步或只在六步命中的起点画在同一归一化横轴上。在书稿根目录运行 <code>python figures/gap12-conditional-returns.py</code> 即可再生成。[图 6.10.1](gap12-conditional-returns.png) · [绘图程序](gap12-conditional-returns.py) · [区间和证明](../chapters/2-6-gap12-conditional-returns.md#conditional-branches)
+
 在书稿根目录运行以下命令可生成两张中文图。脚本使用 Python 3、NumPy、Matplotlib，图 8 的程序会输出实际计数。重算图 9 的原始 notebook 还使用 SciPy。八份 notebook 保留归档的输入、输出及内核元数据，可直接在书稿目录中打开。
 
 ~~~sh

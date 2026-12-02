@@ -23,6 +23,8 @@ $$
 
 把算术筛接回变参数二次映射，可以从两步返回下带的区间判据开始。合适的初始两带各半时，整带观测精确承担模 2；只读负半轴则出现稳定的八相位反例，所有 $h\equiv2\pmod4$ 的两点质量都可正确，间距 6 的三点修正却为零。两点与三点分开检验，才能解释一次具体的间隙拟合。[整带实现](chapters/2-6-driven-band-clock.md#whole-band) · [八相位反例](chapters/2-6-driven-band-clock.md#eight-phase-counterexample)
 
+对间距 12，可以在条件起点区间上回拉六步和十二步的负半轴。只在十二步命中的质量减去只在六步命中的质量，就是左端一对负访问向右延伸时的返回率差。两条同参数的周期轨道能有相同的全部两点相关，却同时将左、右两种延伸的概率差从 $-1/3$ 改为 $1/3$。因此模型还须给出三点的条件质量。[逆支与长度](chapters/2-6-gap12-conditional-returns.md#conditional-branches) · [同谱反例](chapters/2-6-gap12-conditional-returns.md#homometric-periodic)
+
 对非自治的算术筛，固定整数起点 $c$，令 $S$ 为当前窗中幸存的偏移。加入新素数 $q\nmid M$ 的更新律为
 $$
 S'=S\setminus\{j:j\equiv-c\bmod q\}.
