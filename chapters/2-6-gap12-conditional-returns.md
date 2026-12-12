@@ -158,3 +158,5 @@ python examples/gap12_triplet_profile.py
 python examples/gap12_inverse_certificate.py
 python examples/gap12_matched_freeze.py
 ~~~
+
+把条件起点再按过去的符号分组，就能定位多出的约 $2.73$ 个百分点中有多少与临界点附近的轨道有关。下一节证明一条四正号判据，计算临界轨道第一次越过十二步变号边界的时刻，并给出初值分布经过有限历史推送后的条件质量界。[§6.11　四个正号与非自治条件返回的平方根律](2-6-gap12-critical-word.md)

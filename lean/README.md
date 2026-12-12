@@ -35,10 +35,13 @@ lean PrimeGapSix.lean
 lean DrivenBandClock.lean
 lean ConditionalGapTwelve.lean
 lean HomometricReturns.lean
+lean DrivenConditionalMass.lean
 ~~~
 
 | 正文位置 | Lean 声明 | 已检查的数学命题 |
 |---|---|---|
+| 第 6.11 节的四正号判据 | <code>DrivenConditionalMass.FourPositive.first_pair_negative</code>、<code>outer_exclusion</code>、<code>inner_support</code>、<code>conditioning_core</code>、<code>three_positive_counterexample</code> | 在第二窗的整个参数带上，核验输入、符号截断和前向像的整数包围。由此得到四正号下的两侧包含、六步禁制及三正号反例。[Lean 文件](DrivenConditionalMass.lean) · [定理 6.19](../chapters/2-6-gap12-critical-word.md#four-positive) |
+| 第 6.11 节的短历史推送 | <code>DrivenConditionalMass.fresh_cells</code>、<code>two_step_cells</code>、<code>four_step_cells</code> | 对参数子带 $[1.539425,1.539431]$ 的零、二、四步历史，核验有序初值区间、各事件前向包围和未判定余量的最坏界。全窗二十四步历史及平方根系数另由 Python 整数区间程序复核。[前向细分](DrivenConditionalMass.lean) · [定理 6.22](../chapters/2-6-gap12-critical-word.md#finite-history) |
 | 第 6.10 节的条件长度 | <code>ConditionalGapTwelve.conditional_edge</code>、<code>positive_length_difference</code> | 独立用前向区间细分核验整个参数带上的两个边界值及加权和，给出未归一化长度差的正下界。实区间解释与更精细的逆支包围见正文。[Lean 证书](ConditionalGapTwelve.lean) · [定理 6.16](../chapters/2-6-gap12-conditional-returns.md#conditional-branches) |
 | 第 6.10 节的同谱轨道 | <code>HomometricReturns.TwoSided.covering_boxes</code>、<code>primitive_words</code>、<code>homometric_all_lags</code>、<code>conditional_starts</code> | 对两组 28 个区间核验严格覆盖、负相位、最小词周期、非旋转反射等价、全滞后点对计数和左右三点。实周期轨道的存在由正文的逆支不动点论证给出。文件还核验一对十六步单向反例。[Lean 证书](HomometricReturns.lean) · [定理 6.17](../chapters/2-6-gap12-conditional-returns.md#homometric-periodic) |
 | 第 6.9 节的变参区间与两种三点构型 | <code>DrivenBandClock.no_odd_return</code>、<code>five_step_return</code>、<code>eight_phase_boxes</code>、<code>eight_step_derivative_bound</code>、<code>one_pair_per_eight</code>、<code>no_six_triples</code> | 证明两步归纳排除奇滞后，精确计算一个五步反例、九个相位区间和八步导数乘积界。另验证原强漂移参数带的端点平移恒等式及十六周期存在性用到的有限区间数据。实数上的包含关系及介值论证见正文。[Lean 证明](DrivenBandClock.lean) · [第六章 §6.9](../chapters/2-6-driven-band-clock.md) |
