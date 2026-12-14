@@ -7,6 +7,8 @@
 
 **贯穿全书的长期目标是希尔伯特–波利亚（Hilbert–Pólya）猜想。** 从一维二次映射升到保面积 Hénon 映射，目的是在可逆动力学中研究符号、闭轨道与算子谱的关系。书中分别检验保面积、等熵、逐词实现和周期重数，再问同一组轨道能否给出素数幂的迹公式。目标算子及其与全部非平凡零点的对应仍待构造。[升维与实际素数窗口](chapters/2-6-henon-lift.md) · [同词同周期的乘子反例](chapters/3-12-henon-periodic-trace.md#multiplier) · [筛层与自伴权重](chapters/3-12-sieve-euler-trace.md)
 
+**加一道筛，哪条 Hénon 轨道扩张得更快？** 固定模 $3,5$ 的旧筛，按邻对改变参数，取 $u=1$。每次单独加入奇素数 $p\nmid15$，从第零格读 $A$ 的轨道仅在 $p=19,23$ 时扩张较慢。证明用旧轮的局部词计算新轮乘子差，再用模 $30$ 的八个剩余类覆盖无限尾部。[筛孔与日程](chapters/2-6-henon-sieve.md) · [相位反演](chapters/3-12-henon-phase-recovery.md#decode) · [局部更新](chapters/3-12-henon-local.md) · [全素数判号](chapters/3-12-henon-residue.md#fifteen) · [复算](chapters/3-11-henon-sieve.md#classification)
+
 **先读[全书主线与核心假设](framework.md)。** 其中用同一个模 30 的例子串起筛词、层间更新和谱读数，并列出把模型用于真实素数所需的额外估计。各章内容、原论文出处和图表另有索引。[全书大纲](outline.md) · [原论文对照](source-audit.md) · [图录与绘图代码](figures/README.md)
 
 | 篇 | 章节 | 从这里读各章 |

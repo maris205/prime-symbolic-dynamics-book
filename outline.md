@@ -80,6 +80,8 @@
 
 第 6.17 节明确区分保面积、保熵与保持符号语言。在原临界参数带证明两个 Hénon 偶步禁词，其中一个正是连续素数的间隙 $8,6,10$。另在四盒内构造两种等熵编码。[整数区间禁词证书](chapters/2-6-henon-lift.md#forbidden) · [等熵子系统](chapters/2-6-henon-lift.md#two-lifts)
 
+第 6.18 节把奇数筛孔和相邻幸存点的 AND 分别写进允许条件与参数日程，计算允许词熵和返回点数，用连续轨道实现原禁词窗口。[熵与饱和读数](chapters/2-6-henon-sieve.md#entropy) · [真实整数日程](chapters/2-6-henon-sieve.md#natural)
+
 分别研究沿位置变化的 $u_{k,n}$，以及沿层变化的函数 $F_k$。固定初值和观测后，先交换两张参数卡，严格验证返回间隔由 $(2,4)$ 变为 $(4,2)$。再检验只读新筛孔位、加入两段旧间隙这两种驱动手中各有多少信息。在同观测值的多个起点上，以最多数后继的频数给出任何确定性预测器的上界。拟研究的问题是用已知筛信息指定一族 $u$ 或函数，并给出误差随层数的界。逐层利用已知 $p^+$ 反求参数作为拟合基准；预测实验在知晓后继以前固定规则。[参数交换的有理区间证书（本地伴读）](source-audit.md#companion-driven-critical-returns) · [完整轮上的对照（本地伴读）](source-audit.md#companion-sieve-driven-prediction)
 
 本章也重审首篇论文的“老化”模型。对足够大的 $n$，给定 $u_n=u_c-\kappa/(\log n)^\alpha$、$\kappa,\alpha>0$，先说明初值分布和时间 $n$ 的推送测度，再计算三步词 $LRL$ 的概率。若用 $C_2$ 选定 $\kappa$，所得数值属于校准检验；从筛演化独立确定 $\kappa$ 并推出自然窗中相应统计量，则构成另一个明确的猜想。首篇校读给出了一个能检验此设想的弱收敛条件。[原式与冻结测度检验](source-audit.md)
@@ -130,6 +132,8 @@
 
 第 10.9–10.10 节把连续周期系数推广到局部有限测度，给出谱和收敛与损失测度收敛的等价条件，再分类单调和回落日程的可实现极限。[反演与指数](chapters/3-10-loss-measure.md) · [二次族的实现](chapters/3-10-quadratic-realization.md)
 
+第 10.11 节计算两相位乘子的首次差异。邻对日程在一阶分开，常数日程在二阶分开。再证明例外参数的次数界与共同缩放的长度限制。[首次分裂](chapters/3-10-henon-splitting.md#split) · [长度匹配](chapters/3-10-henon-splitting.md#clock)
+
 ### 第 11 章　数值谱的构造、复算与误差
 
 [本章正文、原图 5、6、7、10 与数值谱算例](chapters/3-11-numerical-observables.md)
@@ -139,6 +143,8 @@
 第 11.7 节用整数端点符号与浮点奇异值核对有限矩阵，再用带状矩阵的逐列 Gram 递推计算到 $2^{18}$ 维。分别比较带宽、尺寸取样和相位差分造成的变化。[三条日程](chapters/3-11-endpoint-experiment.md#three) · [带宽误差](chapters/3-11-endpoint-experiment.md#band) · [临界指数](chapters/3-11-endpoint-experiment.md#mean) · [轮廓复算](chapters/3-11-endpoint-experiment.md#curve)
 
 第 11.8 节对同一个原子构造先回落与后回落两条日程，复核归一化谱和的共同极限及相邻读数的不同极限。[脉冲位置与折角](chapters/3-11-atomic-profile.md)
+
+第 11.9 节包含真实素数窗口、相位翻转、返回乘子和全素数判号的复算说明，区分整数证书与浮点对照。[图 11.9.1](chapters/3-11-henon-sieve.md#flip) · [区间判号](chapters/3-11-henon-sieve.md#classification)
 
 ### 第 12 章　谱的可辨识性与长期问题
 
@@ -157,6 +163,10 @@
 第 12.8 节专门估计两列 Gram 的最坏候选数。在固定缺失数 $t\ge14$ 时，上下界沿一个无穷素数子列给出相同首项 $(t-4)\log_2q$。较小缺失数有分段上界。[两列的首项系数](chapters/3-12-spectral-identifiability.md#refill-two-column-bit-budget)
 
 第 12.9 节检验等熵 Hénon 提升的周期迹、乘子和素数长度，给出统一缩放加有限秩校正能命中的素数个数上界。第 12.10 节从完整筛轮读出每层长度，证明一个自伴算子级数若精确产生欧拉乘积，就只能给不同素数分配相互正交的秩一投影。[相位与周期](chapters/3-12-henon-periodic-trace.md#zeta) · [算术长度障碍](chapters/3-12-henon-periodic-trace.md#clock) · [自伴系数的刚性](chapters/3-12-sieve-euler-trace.md#rigidity) · [二维误差下界](chapters/3-12-sieve-euler-trace.md#finite)
+
+第 12.11–12.12 节用相对相位的翻转率恢复递增加入的素数，再用移动起点的两条谱线恢复一般筛序下的删除信息，检验重复与混合迹。[翻转率反演](chapters/3-12-henon-phase-recovery.md#decode) · [移动起点反演](chapters/3-12-henon-history.md#inverse) · [邻对修正](chapters/3-12-henon-history.md#response)
+
+第 12.13–12.14 节从单点删除公式估计实际参数下的对数乘子差，给出固定旧轮的主项、按剩余类反号的修正项和指数误差，完成旧轮 $15$ 的全素数判号。[局部估计](chapters/3-12-henon-local.md#estimate) · [剩余类展开](chapters/3-12-henon-residue.md#asymptotic) · [完整分类](chapters/3-12-henon-residue.md#fifteen)
 
 ## 核心命题之间的依赖
 

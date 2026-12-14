@@ -70,3 +70,5 @@ $$
 python examples/atomic_spectral_profile.py
 python figures/atomic-spectral-profile.py
 ~~~
+
+[§11.9　筛层驱动、相位翻转与乘子判号的复算](3-11-henon-sieve.md)

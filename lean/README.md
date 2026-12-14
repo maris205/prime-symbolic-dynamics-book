@@ -39,11 +39,13 @@ lean DrivenConditionalMass.lean
 lean WordOpening.lean
 lean RunEntropy.lean
 lean HenonPhase.lean
+lean HenonSieve.lean
 lean EndpointSpectrum.lean
 ~~~
 
 | 正文位置 | Lean 声明 | 已检查的数学命题 |
 |---|---|---|
+| 第 12.11 节的相位与删除 | <code>HenonSieve.run_append</code>、<code>changed_eq</code>、<code>split_pairs</code>、<code>pairs_bounds</code>、<code>phase_change_iff</code>、<code>deleted_append</code>、<code>deletion_balance</code>、<code>deletion_bounds</code>、<code>exact_iff</code> | 对嵌套词的相对相位，证明连续删除的奇偶判据、分块漏计公式、上下界与无漏计条件。整轮的数论估计与几何乘子另有书面证明。[Lean 文件](HenonSieve.lean) · [引理 12.24](../chapters/3-12-henon-phase-recovery.md#flip) |
 | 第 6.17、12.9 节的两种相位编码 | <code>HenonPhase.decode_encode</code>、<code>legal_encode</code>、<code>same_word_iff</code>、<code>closes_every</code>、<code>closes_onOne</code>、<code>encode_append</code>、<code>repeat_iff</code> | 对任意有限比特词验证解码、禁相邻同号组、两相位重合条件、相位闭合与重复词条件。四盒的几何实现和熵由正文证明，禁词与乘子另用整数区间核验。[Lean 文件](HenonPhase.lean) · [定理 6.48](../chapters/2-6-henon-lift.md#two-lifts) · [周期计数](../chapters/3-12-henon-periodic-trace.md#zeta) |
 | 第 10.7 节的端点矩阵 | <code>EndpointSpectrum.weight_lt</code>、<code>last_mark</code>、<code>marked_bounds</code>、<code>column_bounds</code>、<code>row_bounds</code> | 清分母后证明每行首项与同列首项组的有限几何求和界。迹范数、无限维谱及相位反演由正文证明。[Lean 文件](EndpointSpectrum.lean) · [引理 10.7](../chapters/3-10-language-schatten.md#entry-weight) |
 | 第 6.14 节的禁串计数 | <code>RunEntropy.accept_bit</code>、<code>accept_iff</code>、<code>count_short</code>、<code>count_recurrence</code>、<code>count_step_sum</code>、<code>count_block_bounds</code>、<code>count_step_bounds</code>、<code>free_first</code> | 在布尔词上验证禁连续正号的判据、计数递推、增长比界以及首位自由时的计数。区间映射的符号实现、熵极限与非自治相变由正文证明。[Lean 文件](RunEntropy.lean) · [命题 6.30](../chapters/2-6-language-entropy.md#run-entropy) |
