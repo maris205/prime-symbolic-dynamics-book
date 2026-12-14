@@ -96,3 +96,5 @@ $$
 因此只追踪平均相位会丢掉非零频率的贡献。相位函数则由 (2) 恢复掩码，继而确定两种初相位的字母和邻对日程。它足以确定[真实乘子](3-12-henon-local.md#slope)，但计算乘子还需几何方程。
 
 [§10.12　平均间距下的极限谱](3-10-primorial-spectrum.md) · [§12.15　整轮相位抵消](3-12-primorial-cancellation.md) · [§12.16　乘子差与自然素数间距](3-12-primorial-multipliers.md)
+
+[§6.20　相位重整化的固定点与线性化](2-6-phase-fixed-points.md) · [§12.24　整商公式怎样决定单步波动](3-12-next-prime-limit.md#decorrelate)

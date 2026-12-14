@@ -110,4 +110,6 @@ $$
 
 旧轮也随筛层增长时，在单位圆上有精确关系 $E_{Mp}(x)=E_M(x)E_M(px)$。允许词熵每层乘以 $1-1/p$。将两条饱和轨道的平均扩张率减去全零背景，也得到相同的首阶更新因子。两相位的扩张率差则小于幸存密度的任意固定次幂。沿自然整数轴不能使用整轮抵消，扩张差的首批贡献由按素数序号交替计数的真实间隙给出。[相位重整化](chapters/2-6-primorial-phase.md#circle) · [极限谱](chapters/3-10-primorial-spectrum.md#spectrum) · [单层递推](chapters/3-12-primorial-multipliers.md#one-step) · [自然间隙](chapters/3-12-natural-henon-gaps.md#sieve)
 
-尚待研究的是扩张率差有无可归一化的波动尺度，以及同一间距在奇、偶序号上的抵消能否给出更强的自然窗口估计。[两状态历史权重](chapters/3-12-henon-history.md#repeats)在 $p^2,p^3,pq$ 三处均未能给出正确的欧拉系数。仍需说明哪一种返回机制能产生这些系数。最终要独立构造自伴算子及其定义域，并证明谱与全部非平凡零点经 $\rho\mapsto(\rho-\tfrac12)/i$ 变换后的数值和重数相符。
+在完整筛轮上均匀移动 $H$ 格窗口，两相位每原步的对数扩张率差为 $D_{z,H}$。固定参数带和日程，若 $H\rho_z^2\to\tau\in(0,\infty)$，则 $H D_{z,H}$ 有非退化的对称跳跃极限 $Y_\tau$。只加下一个素数 $p$，同一起点的两层联合极限为 $(Y_\tau,SY_\tau)$，其中 $S$ 是独立公平符号。换成 $H\rho_z^2\to\infty$、$H\le z^{1-\varepsilon}$，则 $\sqrt H D_{z,H}/\rho_z$ 有高斯极限。短点对的 CRT 权重和两条轨道的几何响应共同决定方差。[点对约化](chapters/3-12-pair-scale.md#reduce) · [跳跃分布与中心极限](chapters/3-12-pair-limit.md#law) · [低频功率](chapters/3-12-low-frequency.md#low) · [跨层符号谱](chapters/3-12-mark-spectrum.md#continuous) · [单步极限](chapters/3-12-next-prime-limit.md#step)
+
+仍待解决的是整轮平均差 $D_z$ 的精确渐近、许多相邻素数更新的联合规律，以及自然素数窗中同一间距在奇偶序号之间的抵消强度。[两状态历史权重](chapters/3-12-henon-history.md#repeats)在 $p^2,p^3,pq$ 三处均未能给出正确的欧拉系数。仍需说明哪一种返回机制能产生这些系数。最终要独立构造自伴算子及其定义域，并证明谱与全部非平凡零点经 $\rho\mapsto(\rho-\tfrac12)/i$ 变换后的数值和重数相符。

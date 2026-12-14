@@ -112,3 +112,5 @@ lean lean/PrimorialPhase.lean
 ~~~
 
 [§6.19　单层相位递推](2-6-primorial-phase.md) · [§10.12　极限谱](3-10-primorial-spectrum.md) · [§12.15　带相位的整轮平均](3-12-primorial-cancellation.md) · [§12.16　单步扩张率](3-12-primorial-multipliers.md#one-step) · [§12.17　自然间隙展开](3-12-natural-henon-gaps.md)
+
+[§11.11　整个参数带的判号、方差证书与同一起点的跨层实验](3-11-pair-scaling.md)

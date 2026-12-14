@@ -87,3 +87,5 @@ $$
 这里的谱测度是饱和乙相位沿有限循环移位的功率分布。返回导数的两个乘子及希尔伯特–波利亚问题中待构造的自伴算子各有不同的定义。不能由 (5) 推断零点分布。
 
 [§11.10　谱曲线与递增筛的区间实验](3-11-primorial-checks.md) · [§12.15　局部读数的相位抵消](3-12-primorial-cancellation.md) · [§12.16　两条轨道的扩张差](3-12-primorial-multipliers.md)
+
+[§10.13　稀疏化的固定点与扰动谱](3-10-thinning-fixed-points.md) · [§12.21　扩张差的低频谱](3-12-low-frequency.md#low)

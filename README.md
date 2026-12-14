@@ -11,6 +11,8 @@
 
 **把新轮继续用作旧轮，扩张率怎样变化？** 相位在单位圆上满足 $E_{Mp}(x)=E_M(x)E_M(px)$。按平均间距缩放后，整轮相位功率谱弱收敛到柯西分布。两个扩张率的共同部分与允许词熵有相同的首阶更新倍率，两者之差则有更快的衰减上界。沿真实整数轴，间隙要按左端素数的序号交替计数。[相位递推](chapters/2-6-primorial-phase.md) · [极限谱](chapters/3-10-primorial-spectrum.md) · [单步扩张率](chapters/3-12-primorial-multipliers.md#one-step) · [真实间隙](chapters/3-12-natural-henon-gaps.md) · [图和复算](chapters/3-11-primorial-checks.md)
 
+**两相位的差能否重新归一化？** 在完整筛轮上均匀移动窗口，单个孤立幸存点只留下窗端项。设幸存密度为 $\rho$，读 $H$ 个奇数格。$H\rho^2$ 趋于正的有限值时，窗口的对数扩张差有非高斯跳跃极限。只加下一个素数，同一起点两层的极限读数为 $(Y,SY)$，其中 $S$ 为独立公平符号。两读数零相关，平方却完全相同。[直接归一化乘子差](chapters/3-12-next-prime-limit.md#scope) · [单步主定理](chapters/3-12-next-prime-limit.md#step) · [三种窗长](chapters/3-12-low-frequency.md#scales) · [固定点与扰动谱](chapters/2-6-phase-fixed-points.md) · [跨层的平方相关](chapters/3-12-mark-spectrum.md#squares) · [区间证书和实验](chapters/3-11-pair-scaling.md)
+
 **先读[全书主线与核心假设](framework.md)。** 其中用同一个模 30 的例子串起筛词、层间更新和谱读数，并列出把模型用于真实素数所需的额外估计。各章内容、原论文出处和图表另有索引。[全书大纲](outline.md) · [原论文对照](source-audit.md) · [图录与绘图代码](figures/README.md)
 
 | 篇 | 章节 | 从这里读各章 |

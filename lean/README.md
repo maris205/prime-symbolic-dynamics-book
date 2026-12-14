@@ -41,11 +41,13 @@ lean RunEntropy.lean
 lean HenonPhase.lean
 lean HenonSieve.lean
 lean PrimorialPhase.lean
+lean PhaseWindow.lean
 lean EndpointSpectrum.lean
 ~~~
 
 | 正文位置 | Lean 声明 | 已检查的数学命题 |
 |---|---|---|
+| 第 12.24 节的同掩码窗口 | <code>PhaseWindow.phase_transport</code>、<code>ratio_constant</code>、<code>weighted_transport</code>、<code>even_eq</code>、<code>square_eq</code>、<code>symm_twice</code> | 从两个任意入口证明相同掩码下的相位比保持，带符号和只差一个入口符号，偶函数读数相同。另验整数对称化 $Q^2=2Q$。渐近独立和几何近似由正文论证。[Lean 文件](PhaseWindow.lean) · [定理 12.74](../chapters/3-12-next-prime-limit.md#transfer) |
 | 第 6.19 节的相位重整化 | <code>PrimorialPhase.site_identity</code>、<code>dvd_iff_site</code>、<code>phase_on_block</code>、<code>phase_renormalization</code>、<code>phase_after_sieving</code> | 对满足继承条件的掩码，证明候选删点的整除判据和任意位置的整商递推。互素性、连续圆上的表示和渐近估计见正文。[Lean 文件](PrimorialPhase.lean) · [定理 6.52](../chapters/2-6-primorial-phase.md#step) |
 | 第 12.11 节的相位与删除 | <code>HenonSieve.run_append</code>、<code>changed_eq</code>、<code>split_pairs</code>、<code>pairs_bounds</code>、<code>phase_change_iff</code>、<code>deleted_append</code>、<code>deletion_balance</code>、<code>deletion_bounds</code>、<code>exact_iff</code> | 对嵌套词的相对相位，证明连续删除的奇偶判据、分块漏计公式、上下界与无漏计条件。整轮的数论估计与几何乘子另有书面证明。[Lean 文件](HenonSieve.lean) · [引理 12.24](../chapters/3-12-henon-phase-recovery.md#flip) |
 | 第 6.17、12.9 节的两种相位编码 | <code>HenonPhase.decode_encode</code>、<code>legal_encode</code>、<code>same_word_iff</code>、<code>closes_every</code>、<code>closes_onOne</code>、<code>encode_append</code>、<code>repeat_iff</code> | 对任意有限比特词验证解码、禁相邻同号组、两相位重合条件、相位闭合与重复词条件。四盒的几何实现和熵由正文证明，禁词与乘子另用整数区间核验。[Lean 文件](HenonPhase.lean) · [定理 6.48](../chapters/2-6-henon-lift.md#two-lifts) · [周期计数](../chapters/3-12-henon-periodic-trace.md#zeta) |

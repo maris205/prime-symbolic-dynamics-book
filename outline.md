@@ -84,6 +84,8 @@
 
 第 6.19 节让新轮继续充当旧轮，推导乙相位的整商递推、单位圆上的非线性变换与分圆多项式表示。[整商公式](chapters/2-6-primorial-phase.md#step) · [相位重整化](chapters/2-6-primorial-phase.md#circle)
 
+第 6.20 节在单位圆的复振幅空间求相位更新的固定点，沿实际筛层给出相对坐标中的精确线性化，并求单层与多层的谱。[固定点](chapters/2-6-phase-fixed-points.md#fixed) · [微分](chapters/2-6-phase-fixed-points.md#tangent) · [谱与强收敛](chapters/2-6-phase-fixed-points.md#spectrum)
+
 分别研究沿位置变化的 $u_{k,n}$，以及沿层变化的函数 $F_k$。固定初值和观测后，先交换两张参数卡，严格验证返回间隔由 $(2,4)$ 变为 $(4,2)$。再检验只读新筛孔位、加入两段旧间隙这两种驱动手中各有多少信息。在同观测值的多个起点上，以最多数后继的频数给出任何确定性预测器的上界。拟研究的问题是用已知筛信息指定一族 $u$ 或函数，并给出误差随层数的界。逐层利用已知 $p^+$ 反求参数作为拟合基准；预测实验在知晓后继以前固定规则。[参数交换的有理区间证书（本地伴读）](source-audit.md#companion-driven-critical-returns) · [完整轮上的对照（本地伴读）](source-audit.md#companion-sieve-driven-prediction)
 
 本章也重审首篇论文的“老化”模型。对足够大的 $n$，给定 $u_n=u_c-\kappa/(\log n)^\alpha$、$\kappa,\alpha>0$，先说明初值分布和时间 $n$ 的推送测度，再计算三步词 $LRL$ 的概率。若用 $C_2$ 选定 $\kappa$，所得数值属于校准检验；从筛演化独立确定 $\kappa$ 并推出自然窗中相应统计量，则构成另一个明确的猜想。首篇校读给出了一个能检验此设想的弱收敛条件。[原式与冻结测度检验](source-audit.md)
@@ -138,6 +140,8 @@
 
 第 10.12 节推导按平均间距缩放的整轮点过程极限。跨一段筛层的更新趋于独立保留与时间缩放，相位功率谱有柯西弱极限。[筛层更新](chapters/3-10-primorial-spectrum.md#thin) · [谱极限](chapters/3-10-primorial-spectrum.md#spectrum)
 
+第 10.13 节分类平稳有限强度下稀疏化的固定点，推导阶乘累积量的分层扰动谱，并说明固定间距点对需要更长的观测窗。[混合 Poisson 固定点](chapters/3-10-thinning-fixed-points.md#classification) · [扰动的圆周谱](chapters/3-10-thinning-fixed-points.md#linear) · [两点算术权重](chapters/3-10-thinning-fixed-points.md#pairs)
+
 ### 第 11 章　数值谱的构造、复算与误差
 
 [本章正文、原图 5、6、7、10 与数值谱算例](chapters/3-11-numerical-observables.md)
@@ -151,6 +155,8 @@
 第 11.9 节包含真实素数窗口、相位翻转、返回乘子和全素数判号的复算说明，区分整数证书与浮点对照。[图 11.9.1](chapters/3-11-henon-sieve.md#flip) · [区间判号](chapters/3-11-henon-sieve.md#classification)
 
 第 11.10 节核对七层递增筛的相位谱和乘子差，给出孤立幸存点与八种间距的系数证书，并与真实素数窗对照。[图 11.10.1](chapters/3-11-primorial-checks.md#spectrum) · [乘子差判号](chapters/3-11-primorial-checks.md#signs) · [自然窗口](chapters/3-11-primorial-checks.md#natural)
+
+第 11.11 节在整个参数带比较常数与邻对驱动，包围临界分布的方差和四阶累积量，分别核验窗端修正、低频谱、跨层删除与单步相位。[参数带判号](chapters/3-11-pair-scaling.md#band) · [常数证书](chapters/3-11-pair-scaling.md#certificate) · [图 11.11.1](chapters/3-11-pair-scaling.md#sampling) · [跨层对照](chapters/3-11-pair-scaling.md#coupled)
 
 ### 第 12 章　谱的可辨识性与长期问题
 
@@ -175,6 +181,12 @@
 第 12.13–12.14 节从单点删除公式估计实际参数下的对数乘子差，给出固定旧轮的主项、按剩余类反号的修正项和指数误差，完成旧轮 $15$ 的全素数判号。[局部估计](chapters/3-12-henon-local.md#estimate) · [剩余类展开](chapters/3-12-henon-residue.md#asymptotic) · [完整分类](chapters/3-12-henon-residue.md#fifteen)
 
 第 12.15–12.16 节对整轮上带入口相位的词平均建立抵消界，由此得到两条轨道扩张率的共同一阶项、差值上界与逐素数递推。第 12.17 节把自然窗口的有限时间扩张差展开成按素数序号交替计数的间隙和。[抵消估计](chapters/3-12-primorial-cancellation.md#bound) · [共同项和单步递推](chapters/3-12-primorial-multipliers.md#one-step) · [有符号间隙](chapters/3-12-natural-henon-gaps.md#sieve)
+
+第 12.18–12.19 节在完整筛轮上均匀移动窗口。由单点相消、候选间的换号和短点对分离，得到临界窗的跳跃分布、长窗的中心极限定理与有限维独立增量。[均方约化](chapters/3-12-pair-scale.md#reduce) · [两个极限](chapters/3-12-pair-limit.md#law) · [相邻子窗](chapters/3-12-pair-limit.md#increments)
+
+第 12.20–12.21 节研究窗口合并的高斯固定点和四次扰动，分解端点差分并放大低频功率谱，区分三个临界窗长。[归一化分布的谱](chapters/3-12-fluctuation-spectrum.md#modes) · [首个非高斯项](chapters/3-12-fluctuation-spectrum.md#fourth) · [低频定理](chapters/3-12-low-frequency.md#low)
+
+第 12.22–12.24 节保留同一起点，对比幂次加筛、固定倍数加筛和只加下一素数三种更新。由删除数的奇偶推导标记点对的更新、符号扰动谱及两层平方协方差。单步极限中，绝对值保留而方向重新随机化。[点对固定分布](chapters/3-12-coupled-sieves.md#power) · [相对相位](chapters/3-12-coupled-sieves.md#near) · [符号谱](chapters/3-12-mark-spectrum.md#walsh) · [平方相关](chapters/3-12-mark-spectrum.md#squares) · [单步极限](chapters/3-12-next-prime-limit.md#step) · [相对乘子差](chapters/3-12-next-prime-limit.md#scope)
 
 ## 核心命题之间的依赖
 
