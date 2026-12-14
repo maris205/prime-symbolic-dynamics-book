@@ -71,6 +71,8 @@ T_{M,Mq}^*T_{M,Mq}=(1-1/q)I .
 $$
 这个谱读出筛除的比例。要读两点的相对位置，可把新轮的幸存词零延拓到整个圆周，记为 $v$，再引入循环平移 $J_hv(n)=v(n+h)$。对轮长 $N=Mq$，取 $\langle a,b\rangle=N^{-1}\sum_n\overline{a(n)}b(n)$，则 $N\langle v,J_hv\rangle$ 恰为相距 $h$ 的幸存点对数。[第九章的单层算子](chapters/3-9-single-layer-spectrum.md) · [第十章的层间算子](chapters/3-10-spectral-model.md) · [第十二章的可辨识性](chapters/3-12-spectral-identifiability.md)
 
+第六章的区间语言还有一条通向第三篇的路径。把每个起点的端点符号乘积沿上三角矩阵逐行排开，每条斜线乘 $z^r$，得到 $\mathcal S(z)$。它的形式逆逐项给出新增词数。对趋于带合并点的日程，减去极限算子得到 $E(z)$。允许词保留正比例，当且仅当 $E(1/2)$ 的奇异值之和有限。临界幂次下，从原矩阵不同尺寸的奇异值还能反演第六章的尺度函数。这里按词等权，尚未引入自然整数窗口给词的权重。[端点矩阵](chapters/2-6-entropy-profile.md#triangular) · [谱判据](chapters/3-10-language-schatten.md#trace-test) · [反演公式](chapters/3-10-entropy-recovery.md#profile-inverse) · [数值对照](chapters/3-11-endpoint-experiment.md#curve)
+
 第八章的补点观测也有对应的谱问题。跳幅矩阵的行 Gram 保存左侧组长及右侧点数所决定的统计，却对右侧点的整数坐标不敏感。结合两个带标签的 Gram 对角线能恢复窗内全部位置。[补点矩阵的谱与坐标](chapters/3-12-spectral-identifiability.md#refill-gram-inverse)
 
 列 Gram 的非对角元还能读出左侧组长的自相关。若能取得全部滞后，组长的整数奇偶性给出逐位反演。筛 $23$ 的整数例子说明，少两个滞后时整个带标签的列 Gram 也可能相同。[自相关的逐位反演](chapters/3-12-spectral-identifiability.md#refill-column-gram)

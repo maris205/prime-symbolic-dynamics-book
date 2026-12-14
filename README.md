@@ -25,6 +25,8 @@
 
 当词长趋于无穷，最大熵能否保证多数词都允许？在本书从下方单调趋向带合并点的二次日程中，非自治拓扑熵每两步为 $\log2$。若参数缺口按 $t^{-\alpha}$ 衰减，允许词比例却只在 $\alpha>1.494471\ldots$ 时保持正值。第 6.14–6.16 节从临界参数的聚集推出这一分界，再给出冻结熵和非自治计数共享的对数周期函数。[临界参数与熵](chapters/2-6-language-entropy.md#accumulation) · [语言相变](chapters/2-6-driven-language-phase.md#phase-examples) · [重整化轮廓](chapters/2-6-entropy-profile.md#renormalization) · [原日程的词数](chapters/2-6-entropy-profile.md#log-drift)
 
+怎样从谱中认出这次相变？把端点符号写成上三角矩阵，各条日程的有限特征值都等于 $1$，无限算子的谱也完全相同。第 10.6–10.8 节用奇异值判别允许词能否保持正比例，并从不同尺寸的逆平方谱和恢复临界速度下的周期起伏。第 11.7 节将反演结果与极限映射直接给出的曲线逐点比较。[端点算子的谱](chapters/3-10-endpoint-spectrum.md#same-spectrum) · [正比例判据](chapters/3-10-language-schatten.md#trace-test) · [轮廓反演](chapters/3-10-entropy-recovery.md#profile-inverse) · [稀疏取样与复算](chapters/3-11-endpoint-experiment.md#mean)
+
 章节文件统一按 `篇号-章号-原文件名.md` 命名，章号沿用全书的 1–12，专题和附记随所属章节编号。目录链接指向带编号的当前稿，原文件名下保留此次整理前的版本。
 
 十二章均可阅读。第 1–8、10、11 章已展开，第 9、12 章是短章，给出定义、核心命题和仍需研究的问题。各章书面证明与独立 Lean 文件的对应见[形式化说明](lean/README.md)。
