@@ -112,4 +112,6 @@ $$
 
 在完整筛轮上均匀移动 $H$ 格窗口，两相位每原步的对数扩张率差为 $D_{z,H}$。固定参数带和日程，若 $H\rho_z^2\to\tau\in(0,\infty)$，则 $H D_{z,H}$ 有非退化的对称跳跃极限 $Y_\tau$。只加下一个素数 $p$，同一起点的两层联合极限为 $(Y_\tau,SY_\tau)$，其中 $S$ 是独立公平符号。换成 $H\rho_z^2\to\infty$、$H\le z^{1-\varepsilon}$，则 $\sqrt H D_{z,H}/\rho_z$ 有高斯极限。短点对的 CRT 权重和两条轨道的几何响应共同决定方差。[点对约化](chapters/3-12-pair-scale.md#reduce) · [跳跃分布与中心极限](chapters/3-12-pair-limit.md#law) · [低频功率](chapters/3-12-low-frequency.md#low) · [跨层符号谱](chapters/3-12-mark-spectrum.md#continuous) · [单步极限](chapters/3-12-next-prime-limit.md#step)
 
-仍待解决的是整轮平均差 $D_z$ 的精确渐近、许多相邻素数更新的联合规律，以及自然素数窗中同一间距在奇偶序号之间的抵消强度。[两状态历史权重](chapters/3-12-henon-history.md#repeats)在 $p^2,p^3,pq$ 三处均未能给出正确的欧拉系数。仍需说明哪一种返回机制能产生这些系数。最终要独立构造自伴算子及其定义域，并证明谱与全部非平凡零点经 $\rho\mapsto(\rho-\tfrac12)/i$ 变换后的数值和重数相符。
+观察许多层时，先区分两种时间。对一小批相邻素数，入口相位与局部掩码历史渐近独立。沿筛层累加扩张差，除以整批读数的平方和开根号后，得到布朗运动极限。若改用 $t=\log(v/z)$，对齐入口后每道新筛可能翻转一段后缀。临界窗中，这个过程给出有界自伴算子 $\mathcal A$，其非零谱为绝对连续型。无符号点对能量是极限中的守恒量。继续筛到 $z^\alpha$ 时，端点也会消失，累积读数的扩散时钟由各条边的位置、权重和寿命决定。[多层入口](chapters/3-12-joint-entrances.md#joint) · [临界分布](chapters/3-12-kernel-tail.md#atom) · [布朗运动](chapters/3-12-sieve-walk.md#brownian) · [自伴算子](chapters/3-12-sieve-generator.md#operator) · [幂次加筛](chapters/3-12-sieve-clock.md#clock)
+
+这个自伴算子在去掉守恒部分后没有离散特征值，无法直接承担希尔伯特–波利亚所需的谱。仍待解决的是整轮平均差 $D_z$ 的精确渐近、临界分布的精确维数，以及自然素数窗中同一间距在奇偶序号之间的抵消强度。[两状态历史权重](chapters/3-12-henon-history.md#repeats)在 $p^2,p^3,pq$ 三处均未能给出正确的欧拉系数。仍需说明哪一种返回机制能产生这些系数。最终要独立构造自伴算子及其定义域，并证明谱与全部非平凡零点经 $\rho\mapsto(\rho-\tfrac12)/i$ 变换后的数值和重数相符。

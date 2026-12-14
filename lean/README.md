@@ -42,11 +42,13 @@ lean HenonPhase.lean
 lean HenonSieve.lean
 lean PrimorialPhase.lean
 lean PhaseWindow.lean
+lean PhaseSemigroup.lean
 lean EndpointSpectrum.lean
 ~~~
 
 | 正文位置 | Lean 声明 | 已检查的数学命题 |
 |---|---|---|
+| 第 12.25、12.29 节的有限符号串 | <code>PhaseSemigroup.steps_states</code>、<code>states_steps</code>、<code>steps_as_products</code>、<code>states_append</code>、<code>even_product</code>、<code>odd_cancel</code> | 给定初相，层间换号与各层相位相互恢复。偶数个相位的乘积只读交替区间中的删除奇偶，奇数个相位的乘积在两种相反入口下相消。联合独立性及极限谱另有书面证明。[Lean 文件](PhaseSemigroup.lean) · [有限展开](../chapters/3-12-joint-entrances.md#walsh) · [谱方向](../chapters/3-12-sieve-generator.md#spectrum) |
 | 第 12.24 节的同掩码窗口 | <code>PhaseWindow.phase_transport</code>、<code>ratio_constant</code>、<code>weighted_transport</code>、<code>even_eq</code>、<code>square_eq</code>、<code>symm_twice</code> | 从两个任意入口证明相同掩码下的相位比保持，带符号和只差一个入口符号，偶函数读数相同。另验整数对称化 $Q^2=2Q$。渐近独立和几何近似由正文论证。[Lean 文件](PhaseWindow.lean) · [定理 12.74](../chapters/3-12-next-prime-limit.md#transfer) |
 | 第 6.19 节的相位重整化 | <code>PrimorialPhase.site_identity</code>、<code>dvd_iff_site</code>、<code>phase_on_block</code>、<code>phase_renormalization</code>、<code>phase_after_sieving</code> | 对满足继承条件的掩码，证明候选删点的整除判据和任意位置的整商递推。互素性、连续圆上的表示和渐近估计见正文。[Lean 文件](PrimorialPhase.lean) · [定理 6.52](../chapters/2-6-primorial-phase.md#step) |
 | 第 12.11 节的相位与删除 | <code>HenonSieve.run_append</code>、<code>changed_eq</code>、<code>split_pairs</code>、<code>pairs_bounds</code>、<code>phase_change_iff</code>、<code>deleted_append</code>、<code>deletion_balance</code>、<code>deletion_bounds</code>、<code>exact_iff</code> | 对嵌套词的相对相位，证明连续删除的奇偶判据、分块漏计公式、上下界与无漏计条件。整轮的数论估计与几何乘子另有书面证明。[Lean 文件](HenonSieve.lean) · [引理 12.24](../chapters/3-12-henon-phase-recovery.md#flip) |

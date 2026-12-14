@@ -39,6 +39,8 @@
 
 第 11.11 节比较四层递增筛的临界窗。图中给出两相位扩张差的特征函数实部、直接迭代和八项间隙和的二阶矩。运行 <code>python figures/henon-pair-scaling.py</code> 可用固定种子再生成。[图 11.11.1](henon-pair-scaling.png) · [绘图程序](henon-pair-scaling.py) · [同批样本的窗端修正](../chapters/3-11-pair-scaling.md#sampling) · [跳跃分布](../chapters/3-12-pair-limit.md#law)
 
+第 11.12 节对齐窗口入口，示意一次删除使右侧点对的符号翻转，并按谱测度公式绘出扩张差与平方读数的时间相关。运行 <code>python figures/henon-sieve-time.py</code> 可再生成。[图 11.12.1](henon-sieve-time.png) · [绘图程序](henon-sieve-time.py) · [参数与读图](../chapters/3-11-phase-joint.md#figure) · [谱测度](../chapters/3-12-sieve-generator.md#measures)
+
 在书稿根目录运行以下命令可生成两张中文图。脚本使用 Python 3、NumPy、Matplotlib，图 8 的程序会输出实际计数。重算图 9 的原始 notebook 还使用 SciPy。八份 notebook 保留归档的输入、输出及内核元数据，可直接在书稿目录中打开。
 
 ~~~sh

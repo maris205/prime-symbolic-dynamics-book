@@ -158,6 +158,8 @@
 
 第 11.11 节在整个参数带比较常数与邻对驱动，包围临界分布的方差和四阶累积量，分别核验窗端修正、低频谱、跨层删除与单步相位。[参数带判号](chapters/3-11-pair-scaling.md#band) · [常数证书](chapters/3-11-pair-scaling.md#certificate) · [图 11.11.1](chapters/3-11-pair-scaling.md#sampling) · [跨层对照](chapters/3-11-pair-scaling.md#coupled)
 
+第 11.12 节对完整局部掩码历史与多层入口作联合计数，核验远距离点对系数的比值，用有理矩阵计算后缀翻转的谱及扩散系数。[整轮计数](chapters/3-11-phase-joint.md#joint) · [跳幅尾比](chapters/3-11-phase-joint.md#ratio) · [矩阵证书](chapters/3-11-phase-joint.md#matrix) · [图 11.12.1](chapters/3-11-phase-joint.md#figure)
+
 ### 第 12 章　谱的可辨识性与长期问题
 
 固定要恢复的读数，在允许的窗口中检验它是否由所选谱观测唯一决定。第十章的一对同谱窗口给出反例，带平移的矩阵元则恢复指定的两点计数。从有限层走向长期增长率需要指定时钟和归一化。自然筛的长期谱与素数误差项的联系仍属开放问题。[第十二章正文](chapters/3-12-spectral-identifiability.md)
@@ -187,6 +189,12 @@
 第 12.20–12.21 节研究窗口合并的高斯固定点和四次扰动，分解端点差分并放大低频功率谱，区分三个临界窗长。[归一化分布的谱](chapters/3-12-fluctuation-spectrum.md#modes) · [首个非高斯项](chapters/3-12-fluctuation-spectrum.md#fourth) · [低频定理](chapters/3-12-low-frequency.md#low)
 
 第 12.22–12.24 节保留同一起点，对比幂次加筛、固定倍数加筛和只加下一素数三种更新。由删除数的奇偶推导标记点对的更新、符号扰动谱及两层平方协方差。单步极限中，绝对值保留而方向重新随机化。[点对固定分布](chapters/3-12-coupled-sieves.md#power) · [相对相位](chapters/3-12-coupled-sieves.md#near) · [符号谱](chapters/3-12-mark-spectrum.md#walsh) · [平方相关](chapters/3-12-mark-spectrum.md#squares) · [单步极限](chapters/3-12-next-prime-limit.md#step) · [相对乘子差](chapters/3-12-next-prime-limit.md#scope)
+
+第 12.25–12.27 节同时研究许多个筛层。入口与整个局部掩码历史渐近独立。孤立点对的远距离响应给出临界分布无原子、满支撑与维数上界。沿相邻素数累加扩张差，经实测平方和归一化后得到布朗运动。[联合入口](chapters/3-12-joint-entrances.md#joint) · [尾比](chapters/3-12-kernel-tail.md#ratio) · [奇异连续分布](chapters/3-12-kernel-tail.md#atom) · [函数极限](chapters/3-12-sieve-walk.md#brownian)
+
+第 12.28–12.29 节改用对数筛层时间。统一入口后，删除点给出后缀翻号的路径极限。在带标记的点对空间上构造有界自伴算子，计算谱型、两个观测的谱测度及平方读数中的守恒部分。[路径定理](chapters/3-12-sieve-process.md#limit) · [空间与算子](chapters/3-12-sieve-generator.md#operator) · [谱型](chapters/3-12-sieve-generator.md#spectrum) · [守恒量](chapters/3-12-sieve-generator.md#invariant)
+
+第 12.30–12.31 节先固定点对位置推导扩散极限和幂律尾，再让筛深与时间同时增长。筛到固定幂次时，存活概率与扩散权重的相消保留了尾常数，随机时钟的分布仍随幂次变化。[条件扩散](chapters/3-12-sieve-long-time.md#diffusion) · [长时方差](chapters/3-12-sieve-long-time.md#variance) · [同时极限](chapters/3-12-sieve-clock.md#clock) · [同一尾常数](chapters/3-12-sieve-clock.md#cancellation)
 
 ## 核心命题之间的依赖
 

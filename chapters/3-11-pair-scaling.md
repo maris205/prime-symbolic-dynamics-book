@@ -132,4 +132,4 @@ python examples/henon_pair_single_step.py
 python figures/henon-pair-scaling.py
 ~~~
 
-[§12.18　单点相消](3-12-pair-scale.md#single) · [§12.19　极限分布](3-12-pair-limit.md#law) · [§12.20　四次扰动](3-12-fluctuation-spectrum.md#fourth) · [§12.21　低频功率谱](3-12-low-frequency.md#low)
+[§12.18　单点相消](3-12-pair-scale.md#single) · [§12.19　极限分布](3-12-pair-limit.md#law) · [§12.20　四次扰动](3-12-fluctuation-spectrum.md#fourth) · [§12.21　低频功率谱](3-12-low-frequency.md#low) · [§11.12　多层复算与生成元](3-11-phase-joint.md)
