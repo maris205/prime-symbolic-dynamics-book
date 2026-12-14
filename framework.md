@@ -108,4 +108,6 @@ $$
 
 把开头模 $30$ 的筛压到奇数格，得到旧轮 $M=15$。让筛孔决定可标记位置，把相邻两格的 AND 写入 Hénon 参数。两个相位读出同一个饱和词，返回乘子却会分开。一般旧轮上，移动起点可以恢复删除信息，用局部词便能估计新轮的实际对数乘子差。固定旧轮时，首项为旧轮差乘旧相位均值，下一项由新素数的剩余类决定。[筛层驱动](chapters/2-6-henon-sieve.md) · [两相位的解析分裂](chapters/3-10-henon-splitting.md#split) · [移动起点](chapters/3-12-henon-history.md#inverse) · [局部词估计](chapters/3-12-henon-local.md#estimate) · [模 30 的完整分类](chapters/3-12-henon-residue.md#fifteen)
 
-下一步应检验旧轮随筛层一起增长时的误差，尤其是剩余类修正和主项的相对大小。另一方面，[两状态历史权重](chapters/3-12-henon-history.md#repeats)在 $p^2,p^3,pq$ 三处均未能给出正确的欧拉系数。仍需说明哪一种返回机制能产生这些系数。最终要独立构造自伴算子及其定义域，并证明谱与全部非平凡零点经 $\rho\mapsto(\rho-\tfrac12)/i$ 变换后的数值和重数相符。
+旧轮也随筛层增长时，在单位圆上有精确关系 $E_{Mp}(x)=E_M(x)E_M(px)$。允许词熵每层乘以 $1-1/p$。将两条饱和轨道的平均扩张率减去全零背景，也得到相同的首阶更新因子。两相位的扩张率差则小于幸存密度的任意固定次幂。沿自然整数轴不能使用整轮抵消，扩张差的首批贡献由按素数序号交替计数的真实间隙给出。[相位重整化](chapters/2-6-primorial-phase.md#circle) · [极限谱](chapters/3-10-primorial-spectrum.md#spectrum) · [单层递推](chapters/3-12-primorial-multipliers.md#one-step) · [自然间隙](chapters/3-12-natural-henon-gaps.md#sieve)
+
+尚待研究的是扩张率差有无可归一化的波动尺度，以及同一间距在奇、偶序号上的抵消能否给出更强的自然窗口估计。[两状态历史权重](chapters/3-12-henon-history.md#repeats)在 $p^2,p^3,pq$ 三处均未能给出正确的欧拉系数。仍需说明哪一种返回机制能产生这些系数。最终要独立构造自伴算子及其定义域，并证明谱与全部非平凡零点经 $\rho\mapsto(\rho-\tfrac12)/i$ 变换后的数值和重数相符。

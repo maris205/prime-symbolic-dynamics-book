@@ -35,6 +35,8 @@
 
 第 11.9 节比较一次删除与连续两次删除在相对相位上的差别。两幅图都从整数剩余类重算。运行 <code>python figures/henon-sieve-phases.py</code> 可再生成。[图 11.9.1](henon-sieve-phases.png) · [绘图程序](henon-sieve-phases.py) · [连删构造](../examples/henon_sieve_recovery.py) · [翻转率反演](../chapters/3-12-henon-phase-recovery.md#decode)
 
+第 11.10 节按平均幸存间距缩放相位，给出三层筛轮的整格自相关和绝对频率累积分布。运行 <code>python figures/primorial-phase.py</code> 可再生成。[图 11.10.1](primorial-phase.png) · [绘图程序](primorial-phase.py) · [相位与频谱](../examples/primorial_phase.py) · [极限证明](../chapters/3-10-primorial-spectrum.md#spectrum)
+
 在书稿根目录运行以下命令可生成两张中文图。脚本使用 Python 3、NumPy、Matplotlib，图 8 的程序会输出实际计数。重算图 9 的原始 notebook 还使用 SciPy。八份 notebook 保留归档的输入、输出及内核元数据，可直接在书稿目录中打开。
 
 ~~~sh

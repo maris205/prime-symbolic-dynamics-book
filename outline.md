@@ -82,6 +82,8 @@
 
 第 6.18 节把奇数筛孔和相邻幸存点的 AND 分别写进允许条件与参数日程，计算允许词熵和返回点数，用连续轨道实现原禁词窗口。[熵与饱和读数](chapters/2-6-henon-sieve.md#entropy) · [真实整数日程](chapters/2-6-henon-sieve.md#natural)
 
+第 6.19 节让新轮继续充当旧轮，推导乙相位的整商递推、单位圆上的非线性变换与分圆多项式表示。[整商公式](chapters/2-6-primorial-phase.md#step) · [相位重整化](chapters/2-6-primorial-phase.md#circle)
+
 分别研究沿位置变化的 $u_{k,n}$，以及沿层变化的函数 $F_k$。固定初值和观测后，先交换两张参数卡，严格验证返回间隔由 $(2,4)$ 变为 $(4,2)$。再检验只读新筛孔位、加入两段旧间隙这两种驱动手中各有多少信息。在同观测值的多个起点上，以最多数后继的频数给出任何确定性预测器的上界。拟研究的问题是用已知筛信息指定一族 $u$ 或函数，并给出误差随层数的界。逐层利用已知 $p^+$ 反求参数作为拟合基准；预测实验在知晓后继以前固定规则。[参数交换的有理区间证书（本地伴读）](source-audit.md#companion-driven-critical-returns) · [完整轮上的对照（本地伴读）](source-audit.md#companion-sieve-driven-prediction)
 
 本章也重审首篇论文的“老化”模型。对足够大的 $n$，给定 $u_n=u_c-\kappa/(\log n)^\alpha$、$\kappa,\alpha>0$，先说明初值分布和时间 $n$ 的推送测度，再计算三步词 $LRL$ 的概率。若用 $C_2$ 选定 $\kappa$，所得数值属于校准检验；从筛演化独立确定 $\kappa$ 并推出自然窗中相应统计量，则构成另一个明确的猜想。首篇校读给出了一个能检验此设想的弱收敛条件。[原式与冻结测度检验](source-audit.md)
@@ -134,6 +136,8 @@
 
 第 10.11 节计算两相位乘子的首次差异。邻对日程在一阶分开，常数日程在二阶分开。再证明例外参数的次数界与共同缩放的长度限制。[首次分裂](chapters/3-10-henon-splitting.md#split) · [长度匹配](chapters/3-10-henon-splitting.md#clock)
 
+第 10.12 节推导按平均间距缩放的整轮点过程极限。跨一段筛层的更新趋于独立保留与时间缩放，相位功率谱有柯西弱极限。[筛层更新](chapters/3-10-primorial-spectrum.md#thin) · [谱极限](chapters/3-10-primorial-spectrum.md#spectrum)
+
 ### 第 11 章　数值谱的构造、复算与误差
 
 [本章正文、原图 5、6、7、10 与数值谱算例](chapters/3-11-numerical-observables.md)
@@ -145,6 +149,8 @@
 第 11.8 节对同一个原子构造先回落与后回落两条日程，复核归一化谱和的共同极限及相邻读数的不同极限。[脉冲位置与折角](chapters/3-11-atomic-profile.md)
 
 第 11.9 节包含真实素数窗口、相位翻转、返回乘子和全素数判号的复算说明，区分整数证书与浮点对照。[图 11.9.1](chapters/3-11-henon-sieve.md#flip) · [区间判号](chapters/3-11-henon-sieve.md#classification)
+
+第 11.10 节核对七层递增筛的相位谱和乘子差，给出孤立幸存点与八种间距的系数证书，并与真实素数窗对照。[图 11.10.1](chapters/3-11-primorial-checks.md#spectrum) · [乘子差判号](chapters/3-11-primorial-checks.md#signs) · [自然窗口](chapters/3-11-primorial-checks.md#natural)
 
 ### 第 12 章　谱的可辨识性与长期问题
 
@@ -167,6 +173,8 @@
 第 12.11–12.12 节用相对相位的翻转率恢复递增加入的素数，再用移动起点的两条谱线恢复一般筛序下的删除信息，检验重复与混合迹。[翻转率反演](chapters/3-12-henon-phase-recovery.md#decode) · [移动起点反演](chapters/3-12-henon-history.md#inverse) · [邻对修正](chapters/3-12-henon-history.md#response)
 
 第 12.13–12.14 节从单点删除公式估计实际参数下的对数乘子差，给出固定旧轮的主项、按剩余类反号的修正项和指数误差，完成旧轮 $15$ 的全素数判号。[局部估计](chapters/3-12-henon-local.md#estimate) · [剩余类展开](chapters/3-12-henon-residue.md#asymptotic) · [完整分类](chapters/3-12-henon-residue.md#fifteen)
+
+第 12.15–12.16 节对整轮上带入口相位的词平均建立抵消界，由此得到两条轨道扩张率的共同一阶项、差值上界与逐素数递推。第 12.17 节把自然窗口的有限时间扩张差展开成按素数序号交替计数的间隙和。[抵消估计](chapters/3-12-primorial-cancellation.md#bound) · [共同项和单步递推](chapters/3-12-primorial-multipliers.md#one-step) · [有符号间隙](chapters/3-12-natural-henon-gaps.md#sieve)
 
 ## 核心命题之间的依赖
 

@@ -9,6 +9,8 @@
 
 **加一道筛，哪条 Hénon 轨道扩张得更快？** 固定模 $3,5$ 的旧筛，按邻对改变参数，取 $u=1$。每次单独加入奇素数 $p\nmid15$，从第零格读 $A$ 的轨道仅在 $p=19,23$ 时扩张较慢。证明用旧轮的局部词计算新轮乘子差，再用模 $30$ 的八个剩余类覆盖无限尾部。[筛孔与日程](chapters/2-6-henon-sieve.md) · [相位反演](chapters/3-12-henon-phase-recovery.md#decode) · [局部更新](chapters/3-12-henon-local.md) · [全素数判号](chapters/3-12-henon-residue.md#fifteen) · [复算](chapters/3-11-henon-sieve.md#classification)
 
+**把新轮继续用作旧轮，扩张率怎样变化？** 相位在单位圆上满足 $E_{Mp}(x)=E_M(x)E_M(px)$。按平均间距缩放后，整轮相位功率谱弱收敛到柯西分布。两个扩张率的共同部分与允许词熵有相同的首阶更新倍率，两者之差则有更快的衰减上界。沿真实整数轴，间隙要按左端素数的序号交替计数。[相位递推](chapters/2-6-primorial-phase.md) · [极限谱](chapters/3-10-primorial-spectrum.md) · [单步扩张率](chapters/3-12-primorial-multipliers.md#one-step) · [真实间隙](chapters/3-12-natural-henon-gaps.md) · [图和复算](chapters/3-11-primorial-checks.md)
+
 **先读[全书主线与核心假设](framework.md)。** 其中用同一个模 30 的例子串起筛词、层间更新和谱读数，并列出把模型用于真实素数所需的额外估计。各章内容、原论文出处和图表另有索引。[全书大纲](outline.md) · [原论文对照](source-audit.md) · [图录与绘图代码](figures/README.md)
 
 | 篇 | 章节 | 从这里读各章 |

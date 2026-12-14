@@ -109,3 +109,5 @@ lean lean/HenonSieve.lean
 ~~~
 
 [§6.18　非自治筛孔](2-6-henon-sieve.md) · [§10.11　解析分裂](3-10-henon-splitting.md) · [§12.11　反演](3-12-henon-phase-recovery.md) · [§12.14　全素数判号](3-12-henon-residue.md#fifteen)
+
+[§11.10　递增筛的相位谱、乘子差和真实素数窗](3-11-primorial-checks.md)
