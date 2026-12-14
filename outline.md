@@ -160,6 +160,8 @@
 
 第 11.12 节对完整局部掩码历史与多层入口作联合计数，核验远距离点对系数的比值，用有理矩阵计算后缀翻转的谱及扩散系数。[整轮计数](chapters/3-11-phase-joint.md#joint) · [跳幅尾比](chapters/3-11-phase-joint.md#ratio) · [矩阵证书](chapters/3-11-phase-joint.md#matrix) · [图 11.12.1](chapters/3-11-phase-joint.md#figure)
 
+第 11.13 节用 Fourier 矩阵比较两种返回规则下的谱测度与热相关，再以有理界和整数平方根复核所有距离的自由频率计数。[图 11.13.1](chapters/3-11-return-spectrum.md#figure) · [加密对照](chapters/3-11-return-spectrum.md#heat) · [计数与残差](chapters/3-11-return-spectrum.md#count)
+
 ### 第 12 章　谱的可辨识性与长期问题
 
 固定要恢复的读数，在允许的窗口中检验它是否由所选谱观测唯一决定。第十章的一对同谱窗口给出反例，带平移的矩阵元则恢复指定的两点计数。从有限层走向长期增长率需要指定时钟和归一化。自然筛的长期谱与素数误差项的联系仍属开放问题。[第十二章正文](chapters/3-12-spectral-identifiability.md)
@@ -196,6 +198,10 @@
 
 第 12.30–12.31 节先固定点对位置推导扩散极限和幂律尾，再让筛深与时间同时增长。筛到固定幂次时，存活概率与扩散权重的相消保留了尾常数，随机时钟的分布仍随幂次变化。[条件扩散](chapters/3-12-sieve-long-time.md#diffusion) · [长时方差](chapters/3-12-sieve-long-time.md#variance) · [同时极限](chapters/3-12-sieve-clock.md#clock) · [同一尾常数](chapters/3-12-sieve-clock.md#cancellation)
 
+第 12.32–12.33 节从幂次加筛的均方差构造跨层项，引入窗口内的位置导数与窗口末端的标记交换，证明全构型空间的紧预解式判据、可逆性和撤去耦合时的谱测度极限。对单调势，用本征函数的原函数证明每个距离内的可见性。[跨层更新](chapters/3-12-return-form.md#increment) · [紧性判据](chapters/3-12-return-form.md#fock) · [可逆半群](chapters/3-12-return-spectrum.md#markov) · [连续极限](chapters/3-12-return-spectrum.md#limit) · [循环性](chapters/3-12-return-spectrum.md#odd)
+
+第 12.34–12.35 节区分全空间、乘子差所在的第一阶奇分量与单个观测的谱。推导频率的两项计数律，构造同一乘积对应的过密频率簇，再计算接缝对相关函数的平方根修正。[全空间计数](chapters/3-12-return-counting.md#all) · [两项渐近](chapters/3-12-return-counting.md#count) · [过密的可见谱点](chapters/3-12-return-counting.md#cluster) · [高频质量](chapters/3-12-return-counting.md#mass) · [返回规则的对照](chapters/3-12-return-heat.md#periodic)
+
 ## 核心命题之间的依赖
 
 | 从已建立的事实出发 | 能推出的结论 | 继续前进所需的证据 |
@@ -206,5 +212,6 @@
 | Hénon 四盒与两步相位编码 | 在选定子系统上保留二元语言与熵，逐词恢复投影周期计数 | 几何权重的重复、筛层与返回规则的对应须另外证明 |
 | 完整筛轮的质量缺口与常数直线 | 在绝对收敛半平面按筛层恢复欧拉乘积 | 构造独立的零点算子，说明自伴域、解析延拓与重数 |
 | 带内积的跨层线性算子 | 精确有限时间奇异值、窗口压缩与失去次序的反例 | 控制自然窗谱随层数及窗长增长，验证对目标观测的分辨率 |
+| 两层点对极限、位置导数与交换返回 | 有紧预解式的自伴算子、可见谱点与局部聚集障碍 | 从筛层推导能改变高频主项的耦合，检验局部计数与重复权重 |
 
 **选读专题。** 若要进一步研究真素数对，可固定筛深和窗长，计算模 3 分支有符号差在整轮平移下的均方，再与自然平方窗中的读数比较。它是跨篇的一个具体应用，各章的基本定律可以独立阅读。[第五章的同端点公式](chapters/2-5-exclusive-pair-history.md#mod3-endpoint) · [第十章的投影与平移](chapters/3-10-spectral-model.md#mod3-projection)

@@ -104,4 +104,4 @@ python figures/henon-sieve-time.py
 lean lean/PhaseSemigroup.lean
 ~~~
 
-[§12.25　联合入口定理](3-12-joint-entrances.md) · [§12.27　实测归一化](3-12-sieve-walk.md#brownian) · [§12.28　路径极限](3-12-sieve-process.md#limit) · [§12.31　随机时钟](3-12-sieve-clock.md#clock)
+[§12.25　联合入口定理](3-12-joint-entrances.md) · [§12.27　实测归一化](3-12-sieve-walk.md#brownian) · [§12.28　路径极限](3-12-sieve-process.md#limit) · [§12.31　随机时钟](3-12-sieve-clock.md#clock) · [§11.13　返回边界与离散谱](3-11-return-spectrum.md#figure)

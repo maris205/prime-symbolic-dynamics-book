@@ -181,4 +181,4 @@ $$
 
 本节允许经过数量随 $z$ 增长的所有新素数，仍在最大轮上均匀取起点，且保留临界尺度 $H\rho_z^2\to\tau$。超出固定幂次的终止筛深以及自然整数轴上的时间平均，均不在定理范围内。
 
-[§12.28　入口对齐](3-12-sieve-process.md#anchor) · [§12.29　连续谱](3-12-sieve-generator.md#spectrum) · [§12.30　极限过程的长时方差](3-12-sieve-long-time.md#variance)
+[§12.28　入口对齐](3-12-sieve-process.md#anchor) · [§12.29　连续谱](3-12-sieve-generator.md#spectrum) · [§12.30　极限过程的长时方差](3-12-sieve-long-time.md#variance) · [§12.32　跨层均方差与紧预解式](3-12-return-form.md#increment)
