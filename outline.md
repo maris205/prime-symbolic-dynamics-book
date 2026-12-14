@@ -66,6 +66,10 @@
 
 第 6.11 节从四个历史正号推出六步返回的禁制，给出三个正号不够的整段反例。跟踪临界轨道与逆支边界的交点，推导新命中区间的平方根律。将指定初值律前推至多二十四步，证明条件质量相对几何基准的上下界，最后与三条历史轨道分组对照。[定理 6.19](chapters/2-6-gap12-critical-word.md#four-positive) · [平方根律与推论](chapters/2-6-gap12-critical-word.md#critical-opening) · [有限历史的质量界](chapters/2-6-gap12-critical-word.md#finite-history) · [分组计数](chapters/2-6-gap12-critical-word.md#branch-counts)
 
+第 6.12 节由临界点回访计算新完整词的个数、长度和投影后的首项系数。独立扰动下几乎每条二次日程只出现一次或平方根两种长度尺度。对任意解析二次日程，以先前过零次数限制指数的分母，并构造所有正二进有理指数。[定理 6.24](chapters/2-6-word-opening-laws.md#return-theorem) · [定理 6.25](chapters/2-6-word-opening-laws.md#generic) · [定理 6.26](chapters/2-6-word-opening-laws.md#dyadic) · [达到分母上界的完整词](chapters/2-6-word-opening-laws.md#sharpness)
+
+第 6.13 节查尽第二窗中的全部十一位词。把 24 步内的临界回访和端点变号列完，分段计算允许词数。两次观测共享同一次 22 步回访，平移两个时刻后，初值从一个中心变为两个中心。最后确定每次看到新词所需的最少符号。[定理 6.27](chapters/2-6-word-opening-census.md#census) · [双中心的半宽](chapters/2-6-word-opening-census.md#shifted-return) · [命题 6.28](chapters/2-6-word-opening-census.md#minimum-readout)
+
 分别研究沿位置变化的 $u_{k,n}$，以及沿层变化的函数 $F_k$。固定初值和观测后，先交换两张参数卡，严格验证返回间隔由 $(2,4)$ 变为 $(4,2)$。再检验只读新筛孔位、加入两段旧间隙这两种驱动手中各有多少信息。在同观测值的多个起点上，以最多数后继的频数给出任何确定性预测器的上界。拟研究的问题是用已知筛信息指定一族 $u$ 或函数，并给出误差随层数的界。逐层利用已知 $p^+$ 反求参数作为拟合基准；预测实验在知晓后继以前固定规则。[参数交换的有理区间证书（本地伴读）](source-audit.md#companion-driven-critical-returns) · [完整轮上的对照（本地伴读）](source-audit.md#companion-sieve-driven-prediction)
 
 本章也重审首篇论文的“老化”模型。对足够大的 $n$，给定 $u_n=u_c-\kappa/(\log n)^\alpha$、$\kappa,\alpha>0$，先说明初值分布和时间 $n$ 的推送测度，再计算三步词 $LRL$ 的概率。若用 $C_2$ 选定 $\kappa$，所得数值属于校准检验；从筛演化独立确定 $\kappa$ 并推出自然窗中相应统计量，则构成另一个明确的猜想。首篇校读给出了一个能检验此设想的弱收敛条件。[原式与冻结测度检验](source-audit.md)

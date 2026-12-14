@@ -36,10 +36,13 @@ lean DrivenBandClock.lean
 lean ConditionalGapTwelve.lean
 lean HomometricReturns.lean
 lean DrivenConditionalMass.lean
+lean WordOpening.lean
 ~~~
 
 | 正文位置 | Lean 声明 | 已检查的数学命题 |
 |---|---|---|
+| 第 6.13 节的最少读出 | <code>WordOpening.mandatory_required</code>、<code>separates_iff_contains_mandatory</code> | 若某旧词仅在一个位置与新词不同，该位置必读。若所有必读位置合起来足以区分，能区分的观测集合恰为其超集。实际语言及其位置表由 Python 另行计算。[Lean 文件](WordOpening.lean) · [命题 6.28](../chapters/2-6-word-opening-census.md#minimum-readout) |
+| 第 6.12 节的多次临界回访 | <code>WordOpening.orbit_inside</code>、<code>iterated_power_bounds</code>、<code>opens_iff</code>、<code>opening_sandwich</code>、<code>exists_open_iff</code> | 对任意词长参数 $r\ge1$，在有理初值和非负有理增量上验证正前缀、末位变号的充要条件、幂界和允许词的存在性。一般解析定理和实数渐近系数见书面证明。[Lean 文件](WordOpening.lean) · [式 (9)](../chapters/2-6-word-opening-laws.md#sharpness) |
 | 第 6.11 节的四正号判据 | <code>DrivenConditionalMass.FourPositive.first_pair_negative</code>、<code>outer_exclusion</code>、<code>inner_support</code>、<code>conditioning_core</code>、<code>three_positive_counterexample</code> | 在第二窗的整个参数带上，核验输入、符号截断和前向像的整数包围。由此得到四正号下的两侧包含、六步禁制及三正号反例。[Lean 文件](DrivenConditionalMass.lean) · [定理 6.19](../chapters/2-6-gap12-critical-word.md#four-positive) |
 | 第 6.11 节的短历史推送 | <code>DrivenConditionalMass.fresh_cells</code>、<code>two_step_cells</code>、<code>four_step_cells</code> | 对参数子带 $[1.539425,1.539431]$ 的零、二、四步历史，核验有序初值区间、各事件前向包围和未判定余量的最坏界。全窗二十四步历史及平方根系数另由 Python 整数区间程序复核。[前向细分](DrivenConditionalMass.lean) · [定理 6.22](../chapters/2-6-gap12-critical-word.md#finite-history) |
 | 第 6.10 节的条件长度 | <code>ConditionalGapTwelve.conditional_edge</code>、<code>positive_length_difference</code> | 独立用前向区间细分核验整个参数带上的两个边界值及加权和，给出未归一化长度差的正下界。实区间解释与更精细的逆支包围见正文。[Lean 证书](ConditionalGapTwelve.lean) · [定理 6.16](../chapters/2-6-gap12-conditional-returns.md#conditional-branches) |

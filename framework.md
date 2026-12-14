@@ -27,6 +27,8 @@ $$
 
 由历史符号可以进一步定位这项质量。第二窗中，沿同一奇偶类读到连续四正、两负，便能把十二步前的状态限制在临界点附近，并严格排除六步负返回。沿给定日程，临界轨道与十二步变号边界相交，新区间的半宽按参数差的平方根增长。此处符号决定可去的区间，初值分布决定该区间获得的质量。[四正号与临界轨道](chapters/2-6-gap12-critical-word.md#critical-opening) · [初值分布的推送](chapters/2-6-gap12-critical-word.md#finite-history)
 
+对任意有限观测，先追踪初值区间的端点和临界轨道，再把完整词投影到实际读出的时刻。孤立的二次临界回访横截过零时，每个可达临界点的原像贡献两个新完整词，投影可能合并它们。若新词仍可见，初值长度保留平方根指数。若初值测度在中心半径 $r$ 的小区间上有质量 $\sim M r^\beta$，单个双侧分支的概率指数则为 $\beta/2$。由此可将词的允许性、可观测性和访问概率分别检验。[长度与质量](chapters/2-6-word-opening-laws.md#local-law) · [回访与投影](chapters/2-6-word-opening-laws.md#return-theorem) · [第二窗最少读哪几位](chapters/2-6-word-opening-census.md#minimum-readout)
+
 对非自治的算术筛，固定整数起点 $c$，令 $S$ 为当前窗中幸存的偏移。加入新素数 $q\nmid M$ 的更新律为
 $$
 S'=S\setminus\{j:j\equiv-c\bmod q\}.

@@ -273,3 +273,5 @@ python examples/gap12_history_samples.py
 python figures/gap12-critical-word.py
 lean lean/DrivenConditionalMass.lean
 ~~~
+
+把考察范围从四正号开头的词扩大到全部十一位词，还能看到同样的平方根律吗？[§6.12](2-6-word-opening-laws.md) 从单次横截临界回访推出任意有限观测的平方根律，并说明多次回访的例外。[§6.13](2-6-word-opening-census.md) 逐个检查第二窗的全部十一位词，找出另一个有两个初值中心的新词。

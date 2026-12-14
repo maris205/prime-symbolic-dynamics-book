@@ -23,6 +23,8 @@
 
 第 6.11 节把时间作为横轴。上图跟踪临界轨道与十二步变号边界的交点，下图比较均匀初值前推十二步、剔除四正号分支及条件均匀取样的概率差。在书稿根目录运行 <code>python figures/gap12-critical-word.py</code> 即可再生成。[图 6.11.1](gap12-critical-word.png) · [绘图程序](gap12-critical-word.py) · [交点与平方根律](../chapters/2-6-gap12-critical-word.md#critical-opening)
 
+第 6.12 节画出重复经过二次临界点时，从禁止到允许的词所占的单侧初值宽度。曲线由逆支逐次计算，并从正向核对。三种斜率由式 (9) 给出。在书稿根目录运行 <code>python figures/word-opening-powers.py</code> 即可再生成。[图 6.12.1](word-opening-powers.png) · [绘图程序](word-opening-powers.py) · [分母上界与构造](../chapters/2-6-word-opening-laws.md#sharpness)
+
 在书稿根目录运行以下命令可生成两张中文图。脚本使用 Python 3、NumPy、Matplotlib，图 8 的程序会输出实际计数。重算图 9 的原始 notebook 还使用 SciPy。八份 notebook 保留归档的输入、输出及内核元数据，可直接在书稿目录中打开。
 
 ~~~sh
