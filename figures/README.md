@@ -31,6 +31,8 @@
 
 第 11.7 节先比较三条日程的最小奇异值与逆平方谱和，再由相邻尺寸的读数反演临界轮廓。运行 <code>python figures/endpoint-spectrum.py</code> 和 <code>python figures/spectral-recovery.py</code> 可再生成。第二个程序会计算到 $2^{18}$ 维，并打印稀疏取样与差分误差。[图 11.7.1](endpoint-spectrum.png) · [绘图程序](endpoint-spectrum.py) · [图 11.7.2](spectral-recovery.png) · [反演程序](spectral-recovery.py) · [复算说明](../chapters/3-11-endpoint-experiment.md)
 
+第 11.8 节把相同质量的脉冲放在 $2^k$ 两侧，比较谱和与相邻读数。运行 <code>python figures/atomic-spectral-profile.py</code> 可再生成。[图 11.8.1](atomic-spectral-profile.png) · [绘图程序](atomic-spectral-profile.py) · [整数符号与 Gram 递推](../examples/atomic_spectral_profile.py) · [折角的两侧极限](../chapters/3-11-atomic-profile.md#placement)
+
 在书稿根目录运行以下命令可生成两张中文图。脚本使用 Python 3、NumPy、Matplotlib，图 8 的程序会输出实际计数。重算图 9 的原始 notebook 还使用 SciPy。八份 notebook 保留归档的输入、输出及内核元数据，可直接在书稿目录中打开。
 
 ~~~sh

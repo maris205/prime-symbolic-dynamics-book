@@ -130,3 +130,5 @@ lean lean/EndpointSpectrum.lean
 ~~~
 
 [Lean 文件](../lean/EndpointSpectrum.lean)检查有限几何权重界。[第十章](3-10-endpoint-spectrum.md)给出算子和极限的书面证明。两个实验中的 $p_N$ 一律是允许词数除以 $2^N$。把同样的谱读数用于自然数上实际出现的素数筛词，还要另行建立算术分布与这里的等权语言之间的关系。
+
+[下一节　把脉冲放在临界时刻之前或之后](3-11-atomic-profile.md)

@@ -346,3 +346,5 @@ lean lean/RunEntropy.lean
 本节的尺度方程来自极限映射的一条排斥逆支和二元符号权重。它描述加算术筛孔以前、允许初值变化的语言。实际素数筛词使用指定整数起点；把这里的等权词数换成由筛法决定的分布，还需要另行证明。
 
 式 (17) 只保留了 $\Phi$ 的平均值。把式 (1) 的端点矩阵送入第三篇，还能恢复一整周期的 $\Phi$。[§10.6 的加权端点算子](3-10-endpoint-spectrum.md#weighted-endpoints) · [§10.8 的临界反演](3-10-entropy-recovery.md#profile-inverse) · [§11.7 的两条计算路径](3-11-endpoint-experiment.md#curve)
+
+[§6.17　从一维到保面积 Hénon 映射](2-6-henon-lift.md) 检验升维后能否继续保留词数和熵。[§10.9](3-10-loss-measure.md) 与 [§10.10](3-10-quadratic-realization.md) 研究放宽日程单调性后，离散的损失能否取代连续周期函数。
