@@ -70,6 +70,12 @@
 
 第 6.13 节查尽第二窗中的全部十一位词。把 24 步内的临界回访和端点变号列完，分段计算允许词数。两次观测共享同一次 22 步回访，平移两个时刻后，初值从一个中心变为两个中心。最后确定每次看到新词所需的最少符号。[定理 6.27](chapters/2-6-word-opening-census.md#census) · [双中心的半宽](chapters/2-6-word-opening-census.md#shifted-return) · [命题 6.28](chapters/2-6-word-opening-census.md#minimum-readout)
 
+第 6.14 节沿一列临界参数 $v_m$，证明完整语言恰为首位自由、后缀禁 $m$ 连正。通过正逆支线性化计算参数聚集比，再与禁串计数的熵缺口合并得到指数。[定理 6.29](chapters/2-6-language-entropy.md#run-thresholds) · [熵的精确值](chapters/2-6-language-entropy.md#run-entropy) · [定理 6.31](chapters/2-6-language-entropy.md#accumulation)
+
+第 6.15 节用从每个起点第一次离开正半轴的时长给出允许词比例的级数判据。对单调趋向带合并点的二次日程，计算临界速度，证明无限语言可以具有满熵、满维数和零公平币测度。[定理 6.34](chapters/2-6-driven-language-phase.md#phase-theorem) · [参数分界](chapters/2-6-driven-language-phase.md#quadratic-drift) · [分离熵与维数](chapters/2-6-driven-language-phase.md#separated-entropy)
+
+第 6.16 节由端点的方向序列构造上三角矩阵，求逆得到全部词数。提取熵缺口中的非常数周期函数，证明非自治日程的累积损失与逐时冻结的熵缺口之和渐近等价。对数漂移保留周期起伏，临界幂次取整周期平均。最后求出同长词全部允许的等待时间。[精确计数](chapters/2-6-entropy-profile.md#triangular) · [重整化方程](chapters/2-6-entropy-profile.md#renormalization) · [定理 6.40](chapters/2-6-entropy-profile.md#same-profile) · [两种日程](chapters/2-6-entropy-profile.md#log-drift) · [推论 6.43](chapters/2-6-entropy-profile.md#waiting-time)
+
 分别研究沿位置变化的 $u_{k,n}$，以及沿层变化的函数 $F_k$。固定初值和观测后，先交换两张参数卡，严格验证返回间隔由 $(2,4)$ 变为 $(4,2)$。再检验只读新筛孔位、加入两段旧间隙这两种驱动手中各有多少信息。在同观测值的多个起点上，以最多数后继的频数给出任何确定性预测器的上界。拟研究的问题是用已知筛信息指定一族 $u$ 或函数，并给出误差随层数的界。逐层利用已知 $p^+$ 反求参数作为拟合基准；预测实验在知晓后继以前固定规则。[参数交换的有理区间证书（本地伴读）](source-audit.md#companion-driven-critical-returns) · [完整轮上的对照（本地伴读）](source-audit.md#companion-sieve-driven-prediction)
 
 本章也重审首篇论文的“老化”模型。对足够大的 $n$，给定 $u_n=u_c-\kappa/(\log n)^\alpha$、$\kappa,\alpha>0$，先说明初值分布和时间 $n$ 的推送测度，再计算三步词 $LRL$ 的概率。若用 $C_2$ 选定 $\kappa$，所得数值属于校准检验；从筛演化独立确定 $\kappa$ 并推出自然窗中相应统计量，则构成另一个明确的猜想。首篇校读给出了一个能检验此设想的弱收敛条件。[原式与冻结测度检验](source-audit.md)

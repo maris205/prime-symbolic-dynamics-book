@@ -29,6 +29,8 @@ $$
 
 对任意有限观测，先追踪初值区间的端点和临界轨道，再把完整词投影到实际读出的时刻。孤立的二次临界回访横截过零时，每个可达临界点的原像贡献两个新完整词，投影可能合并它们。若新词仍可见，初值长度保留平方根指数。若初值测度在中心半径 $r$ 的小区间上有质量 $\sim M r^\beta$，单个双侧分支的概率指数则为 $\beta/2$。由此可将词的允许性、可观测性和访问概率分别检验。[长度与质量](chapters/2-6-word-opening-laws.md#local-law) · [回访与投影](chapters/2-6-word-opening-laws.md#return-theorem) · [第二窗最少读哪几位](chapters/2-6-word-opening-census.md#minimum-readout)
 
+把词长 $L$ 放开以后，每两步读一位。若 $N_L$ 个词允许，$L^{-1}\log N_L$ 衡量指数增长率，$N_L/2^L$ 则衡量在全部候选词中保留的比例。两者在本书的轻漂移日程下分别趋于 $\log2$ 和零。极限带合并点的两步乘子 $\Lambda$ 决定临界参数的聚集和指数 $\gamma=\log2/\log\Lambda$。它还控制哪些趋近速度能保留正比例的词。这里给二元候选词等权，指定初值的访问频率和真实素数起点的计数还需分开求。[参数与熵](chapters/2-6-language-entropy.md#accumulation) · [非自治比例判据](chapters/2-6-driven-language-phase.md#phase-theorem) · [冻结与漂移的共同首项](chapters/2-6-entropy-profile.md#same-profile)
+
 对非自治的算术筛，固定整数起点 $c$，令 $S$ 为当前窗中幸存的偏移。加入新素数 $q\nmid M$ 的更新律为
 $$
 S'=S\setminus\{j:j\equiv-c\bmod q\}.

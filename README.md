@@ -23,6 +23,8 @@
 
 禁词变成允许词时，平方根律有多普遍？第 6.12 节证明，单次横截的二次临界回访使所有由此新增的词都按平方根增长，漏读若干位也不改变可见新词的指数。多次回访则能产生四次根、八次根。第 6.13 节查遍第二窗的 2048 种十一位词，找到三个新词，并确定每次至少要读哪七位才能看到变化。[一般定理](chapters/2-6-word-opening-laws.md#return-theorem) · [全部可能的指数](chapters/2-6-word-opening-laws.md#exact-exponents) · [全窗计数](chapters/2-6-word-opening-census.md#census) · [最少读出位置](chapters/2-6-word-opening-census.md#minimum-readout)
 
+当词长趋于无穷，最大熵能否保证多数词都允许？在本书从下方单调趋向带合并点的二次日程中，非自治拓扑熵每两步为 $\log2$。若参数缺口按 $t^{-\alpha}$ 衰减，允许词比例却只在 $\alpha>1.494471\ldots$ 时保持正值。第 6.14–6.16 节从临界参数的聚集推出这一分界，再给出冻结熵和非自治计数共享的对数周期函数。[临界参数与熵](chapters/2-6-language-entropy.md#accumulation) · [语言相变](chapters/2-6-driven-language-phase.md#phase-examples) · [重整化轮廓](chapters/2-6-entropy-profile.md#renormalization) · [原日程的词数](chapters/2-6-entropy-profile.md#log-drift)
+
 章节文件统一按 `篇号-章号-原文件名.md` 命名，章号沿用全书的 1–12，专题和附记随所属章节编号。目录链接指向带编号的当前稿，原文件名下保留此次整理前的版本。
 
 十二章均可阅读。第 1–8、10、11 章已展开，第 9、12 章是短章，给出定义、核心命题和仍需研究的问题。各章书面证明与独立 Lean 文件的对应见[形式化说明](lean/README.md)。

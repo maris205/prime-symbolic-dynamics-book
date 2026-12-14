@@ -25,6 +25,10 @@
 
 第 6.12 节画出重复经过二次临界点时，从禁止到允许的词所占的单侧初值宽度。曲线由逆支逐次计算，并从正向核对。三种斜率由式 (9) 给出。在书稿根目录运行 <code>python figures/word-opening-powers.py</code> 即可再生成。[图 6.12.1](word-opening-powers.png) · [绘图程序](word-opening-powers.py) · [分母上界与构造](../chapters/2-6-word-opening-laws.md#sharpness)
 
+第 6.14 节并列临界参数聚集与两步熵缺口，再消去层级观察幂律。在书稿根目录运行 <code>python figures/critical-entropy.py</code>，所需的根由随书整数区间程序重新包围。[图 6.14.1](critical-entropy.png) · [绘图程序](critical-entropy.py) · [参数聚集定理](../chapters/2-6-language-entropy.md#accumulation)
+
+第 6.16 节画出除去主幂后的一个对数周期。绘图程序直接迭代极限映射的正逆支和符号方向序列，并改变截断深度复核采样值。运行 <code>python figures/entropy-profile.py</code> 可再生成。[图 6.16.1](entropy-profile.png) · [绘图程序](entropy-profile.py) · [重整化方程](../chapters/2-6-entropy-profile.md#renormalization)
+
 在书稿根目录运行以下命令可生成两张中文图。脚本使用 Python 3、NumPy、Matplotlib，图 8 的程序会输出实际计数。重算图 9 的原始 notebook 还使用 SciPy。八份 notebook 保留归档的输入、输出及内核元数据，可直接在书稿目录中打开。
 
 ~~~sh
