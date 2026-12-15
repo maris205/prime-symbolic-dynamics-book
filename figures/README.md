@@ -43,6 +43,8 @@
 
 第 11.13 节以 Hénon 邻对日程的前八种距离为权重，绘制耦合趋零时的离散累计谱质量，并比较交换标记与原样返回下相关缺口的平方根首项。运行 <code>python figures/henon-return-spectrum.py</code> 可再生成。[图 11.13.1](henon-return-spectrum.png) · [绘图程序](henon-return-spectrum.py) · [矩阵与加密误差](../chapters/3-11-return-spectrum.md#heat) · [边界公式](../chapters/3-12-return-heat.md#periodic)
 
+第 11.14 节比较耦合前后同一乘积的九条频率、整数单位窗的计数分布与独立提升环境中的累计计数标准差。运行 <code>python figures/henon-crt-coupling.py</code> 可再生成。[图 11.14.1](henon-crt-coupling.png) · [绘图程序](henon-crt-coupling.py) · [频率计算](../examples/henon_crt_coupling.py) · [方差积分](../examples/henon_crt_variance.py) · [参数及读图](../chapters/3-11-crt-coupling.md#figure)
+
 在书稿根目录运行以下命令可生成两张中文图。脚本使用 Python 3、NumPy、Matplotlib，图 8 的程序会输出实际计数。重算图 9 的原始 notebook 还使用 SciPy。八份 notebook 保留归档的输入、输出及内核元数据，可直接在书稿目录中打开。
 
 ~~~sh

@@ -170,4 +170,4 @@ $$
 
 **一个可复算的例子。** 取 $\tau=t=1$，则 $L_B(1)\approx1.26601318$。对邻对日程 $u=1$，只取前八种距离并将权重重新归一化，式 (2) 的首项系数约为 $2.68079261$。这个数用一次积分和已知的间距权重算出。用反周期 Fourier 矩阵直接计算相关时，固定频率截断会漏掉接缝附近的高频成分，须随 $\varepsilon$ 减小核对加密结果。
 
-[§11.13　相关的数值复算](3-11-return-spectrum.md#heat) · [§12.33　一阶奇块](3-12-return-spectrum.md#odd) · [§12.34　频率计数](3-12-return-counting.md#count)
+[§11.13　相关的数值复算](3-11-return-spectrum.md#heat) · [§12.33　一阶奇块](3-12-return-spectrum.md#odd) · [§12.34　频率计数](3-12-return-counting.md#count) · [§12.36　跨距离耦合](3-12-crt-coupling.md#triples)

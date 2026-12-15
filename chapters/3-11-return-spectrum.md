@@ -84,4 +84,4 @@ python -c "import sys; sys.path.insert(0,'examples'); from henon_return_spectrum
 lean lean/ReturnCounting.lean
 ~~~
 
-[计算程序](../examples/henon_return_spectrum.py) · [绘图程序](../figures/henon-return-spectrum.py) · [有限分割的 Lean 证明](../lean/ReturnCounting.lean) · [§12.32　紧预解式判据](3-12-return-form.md#fock) · [§12.33　连续极限](3-12-return-spectrum.md#limit)
+[计算程序](../examples/henon_return_spectrum.py) · [绘图程序](../figures/henon-return-spectrum.py) · [有限分割的 Lean 证明](../lean/ReturnCounting.lean) · [§12.32　紧预解式判据](3-12-return-form.md#fock) · [§12.33　连续极限](3-12-return-spectrum.md#limit) · [§11.14　跨距离复算](3-11-crt-coupling.md#sample)

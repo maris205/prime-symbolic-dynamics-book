@@ -162,6 +162,8 @@
 
 第 11.13 节用 Fourier 矩阵比较两种返回规则下的谱测度与热相关，再以有理界和整数平方根复核所有距离的自由频率计数。[图 11.13.1](chapters/3-11-return-spectrum.md#figure) · [加密对照](chapters/3-11-return-spectrum.md#heat) · [计数与残差](chapters/3-11-return-spectrum.md#count)
 
+第 11.14 节核对模 1155 的共端点三元组、逐层提升数码和倒速度和。追踪原同乘积分支的移动，再按每对距离的计数跳点分段积分，复算自由计数的方差。[筛轮复算](chapters/3-11-crt-coupling.md#sample) · [图 11.14.1](chapters/3-11-crt-coupling.md#figure) · [方差积分](chapters/3-11-crt-coupling.md#variance)
+
 ### 第 12 章　谱的可辨识性与长期问题
 
 固定要恢复的读数，在允许的窗口中检验它是否由所选谱观测唯一决定。第十章的一对同谱窗口给出反例，带平移的矩阵元则恢复指定的两点计数。从有限层走向长期增长率需要指定时钟和归一化。自然筛的长期谱与素数误差项的联系仍属开放问题。[第十二章正文](chapters/3-12-spectral-identifiability.md)
@@ -202,6 +204,10 @@
 
 第 12.34–12.35 节区分全空间、乘子差所在的第一阶奇分量与单个观测的谱。推导频率的两项计数律，构造同一乘积对应的过密频率簇，再计算接缝对相关函数的平方根修正。[全空间计数](chapters/3-12-return-counting.md#all) · [两项渐近](chapters/3-12-return-counting.md#count) · [过密的可见谱点](chapters/3-12-return-counting.md#cluster) · [高频质量](chapters/3-12-return-counting.md#mass) · [返回规则的对照](chapters/3-12-return-heat.md#periodic)
 
+第 12.36–12.37 节把两种共端点的三点权重与居中提升数码引入跨距离微分算子。证明两项计数律的稳定性、典型平移的单位窗上界和固定整数起点的反例，另给出保正的距离跳跃模型。[三点权重](chapters/3-12-crt-coupling.md#triples) · [耦合与紧性](chapters/3-12-crt-coupling.md#speeds) · [单位窗定理](chapters/3-12-crt-counting.md#local) · [有限轮](chapters/3-12-crt-counting.md#finite) · [保正性](chapters/3-12-crt-counting.md#jump)
+
+第 12.38–12.39 节研究计数的方差、高斯极限和反集中界。区分独立提升造成的累计偏差与反周期返回强制产生的近配对，再用复相位返回作对照。[计数方差](chapters/3-12-crt-fluctuations.md#variance) · [反集中界](chapters/3-12-crt-fluctuations.md#smallball) · [可见性与近配对](chapters/3-12-crt-doublets.md#visible) · [四分之一圈](chapters/3-12-crt-doublets.md#quarter)
+
 ## 核心命题之间的依赖
 
 | 从已建立的事实出发 | 能推出的结论 | 继续前进所需的证据 |
@@ -213,5 +219,6 @@
 | 完整筛轮的质量缺口与常数直线 | 在绝对收敛半平面按筛层恢复欧拉乘积 | 构造独立的零点算子，说明自伴域、解析延拓与重数 |
 | 带内积的跨层线性算子 | 精确有限时间奇异值、窗口压缩与失去次序的反例 | 控制自然窗谱随层数及窗长增长，验证对目标观测的分辨率 |
 | 两层点对极限、位置导数与交换返回 | 有紧预解式的自伴算子、可见谱点与局部聚集障碍 | 从筛层推导能改变高频主项的耦合，检验局部计数与重复权重 |
+| 共端点三点计数、兼容平移与分行读数 | 典型单位窗对数上界、计数波动与返回近配对 | 检验共享素数因子造成的跨距离抵消，区分固定整数起点和整轮平均 |
 
 **选读专题。** 若要进一步研究真素数对，可固定筛深和窗长，计算模 3 分支有符号差在整轮平移下的均方，再与自然平方窗中的读数比较。它是跨篇的一个具体应用，各章的基本定律可以独立阅读。[第五章的同端点公式](chapters/2-5-exclusive-pair-history.md#mod3-endpoint) · [第十章的投影与平移](chapters/3-10-spectral-model.md#mod3-projection)
