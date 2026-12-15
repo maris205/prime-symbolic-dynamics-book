@@ -19,6 +19,8 @@
 
 **不同间距相互耦合以后，旧的频率簇能拆开吗？** 对同一起点的各层提升数码分行，用两种共端点三元组的整轮频率调节耦合强度。对均匀兼容平移，几乎处处能拆开旧频率簇并保留计数的前两项，但每个固定整数起点最终仍会出现原来的聚集。换成四分之一圈返回，极近配对显著减少，累计计数的标准差仍为 $T^{1/4}$ 量级。这一族模型尚不能给出零点谱。[三点权重与算子](chapters/3-12-crt-coupling.md#triples) · [单位窗定理与整数反例](chapters/3-12-crt-counting.md#local) · [累计计数的波动](chapters/3-12-crt-fluctuations.md#variance) · [近配对与返回相位](chapters/3-12-crt-doublets.md#doublets) · [整轮核验与图示](chapters/3-11-crt-coupling.md#figure)
 
+**同一个素数筛掉多处，能把谱计数的波动压到对数尺度吗？** 每个素数只开一个孔，把同一位置被不同素数重复命中的记录也保留下来。各行的协方差贡献可正可负。全层共享时，对均匀兼容平移，典型计数仍过不了对数余项检验。固定整数起点则有不同的行为，原来造成聚集的那些分支几乎全部远离旧窗口。[共享孔位与方差](chapters/3-12-shared-hole.md#variance) · [反集中定理](chapters/3-12-shared-full.md#full) · [整数起点](chapters/3-12-shared-integers.md#integer) · [后段方差的首项](chapters/3-12-shared-asymptotic.md#asymptotic) · [整轮复算](chapters/3-11-shared-holes.md#figure)
+
 **先读[全书主线与核心假设](framework.md)。** 其中用同一个模 30 的例子串起筛词、层间更新和谱读数，并列出把模型用于真实素数所需的额外估计。各章内容、原论文出处和图表另有索引。[全书大纲](outline.md) · [原论文对照](source-audit.md) · [图录与绘图代码](figures/README.md)
 
 | 篇 | 章节 | 从这里读各章 |

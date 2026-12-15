@@ -114,4 +114,6 @@ $$
 
 这样得到三项需要分别检验的性质。让距离速度分散可以控制单位窗。改变返回相位可以消去强制近配对。若还要把累计偏差压到对数尺度，就需解释为何不同距离的计数误差会彼此抵消。[§12.38 式 (4)](3-12-crt-fluctuations.md#variance) 指出应优先检查 $d$ 在 $\sqrt T$ 量级的那些块。
 
+[§12.40](3-12-shared-hole.md#variance)直接在同一张筛表上分解这种抵消。[§12.42](3-12-shared-full.md#survivors)说明，揭开小素数之后，仍能改变计数的一批距离会移到 $\sqrt T/\log T$ 附近。
+
 [§11.14　样本与复算](3-11-crt-coupling.md#sample) · [§12.36　算子与保正性](3-12-crt-coupling.md#markov) · [§12.37　旧谱簇](3-12-crt-counting.md#local)

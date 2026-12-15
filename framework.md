@@ -120,6 +120,8 @@ $$
 
 进一步把相邻两种间距放进同一微分算子。完整轮上可以数出两条边共端点的频率，同一平移在每次换轮时也留下提升数码。如何把数码分给不同间距、怎样组成矩阵，是新增的模型选择。倒速度和逐对不变保证了两项计数律。用均匀兼容平移，几乎处处能把每个单位窗的频率条数压在对数尺度内。对任意固定整数起点，居中提升数码最终全零，原有聚集重现。若要求保持 Markov 性，可以把速度变化与距离跳跃分开处理。[共端点与提升数码](chapters/3-12-crt-coupling.md#digits) · [最高阶耦合](chapters/3-12-crt-coupling.md#speeds) · [整数与典型起点](chapters/3-12-crt-counting.md#local) · [保正对照](chapters/3-12-crt-counting.md#jump)
 
-单位窗上界不足以检验全部计数。典型环境中，自由计数的标准差为 $T^{1/4}$ 量级，沿任意预先固定的几何阈值，和给定主式的绝对偏差除以 $\log T$ 几乎处处趋于无穷。翻号返回还保留正负谐波的近配对。四分之一圈相位能消除这种强制配对，仍留下累计偏差。下一步应检查同一批素数同时影响多个间距时，在 $d$ 约为 $\sqrt T$ 的范围内能否产生足够的负协方差。[方差与极限分布](chapters/3-12-crt-fluctuations.md#variance) · [几何阈值检验](chapters/3-12-crt-fluctuations.md#exclude) · [返回相位对照](chapters/3-12-crt-doublets.md#quarter)
+单位窗上界不足以检验全部计数。典型环境中，自由计数的标准差为 $T^{1/4}$ 量级，沿任意预先固定的几何阈值，和给定主式的绝对偏差除以 $\log T$ 几乎处处趋于无穷。翻号返回还保留正负谐波的近配对。四分之一圈相位能消除这种强制配对，仍留下累计偏差。[方差与极限分布](chapters/3-12-crt-fluctuations.md#variance) · [几何阈值检验](chapters/3-12-crt-fluctuations.md#exclude) · [返回相位对照](chapters/3-12-crt-doublets.md#quarter)
+
+现在每个素数只抽一个孔，所有距离都读同一张筛表。只读大于两个右端的素数时，行间互斥带来的方差修正比主项小一个对数因子。全部奇素数都参加时，同余重合也能让多行一起变动。在均匀兼容平移下，先揭开 $q\le T^2$ 的全部孔位。剩余条件方差的期望与 $\sqrt T/(\log T)^3$ 同阶，主要距离带移到 $\sqrt T/\log T$ 附近。即使前段产生强抵消，后段仍足以排除典型环境中的对数余项。固定整数起点的后段不再提供这批随机性。接下来要分别估计前段条件均值的方差，以及固定 $t=0$ 时其他编号能否重新填满旧窄窗。[方差分解](chapters/3-12-shared-hole.md#variance) · [大素数层](chapters/3-12-shared-late.md#lattice) · [全部素数层](chapters/3-12-shared-full.md#exclude) · [固定起点](chapters/3-12-shared-integers.md#integer) · [首项常数](chapters/3-12-shared-asymptotic.md#integral)
 
 原生成元和上述几种离散模型都未给出希尔伯特–波利亚所需的谱。仍待解决的是整轮平均差 $D_z$ 的精确渐近、临界分布的精确维数，以及自然素数窗中同一间距在奇偶序号之间的抵消强度。[两状态历史权重](chapters/3-12-henon-history.md#repeats)在 $p^2,p^3,pq$ 三处均未能给出正确的欧拉系数。仍需说明哪一种返回机制能产生这些系数。最终要独立构造自伴算子及其定义域，并证明谱与全部非平凡零点经 $\rho\mapsto(\rho-\tfrac12)/i$ 变换后的数值和重数相符。

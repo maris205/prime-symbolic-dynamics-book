@@ -164,6 +164,8 @@
 
 第 11.14 节核对模 1155 的共端点三元组、逐层提升数码和倒速度和。追踪原同乘积分支的移动，再按每对距离的计数跳点分段积分，复算自由计数的方差。[筛轮复算](chapters/3-11-crt-coupling.md#sample) · [图 11.14.1](chapters/3-11-crt-coupling.md#figure) · [方差积分](chapters/3-11-crt-coupling.md#variance)
 
+第 11.15 节从一个孔在不同距离上产生的命中字出发，整轮计算前缀方差与各行贡献之差。另用 Fourier 变换核对两点存留和相位和的二阶矩。[整轮条件均值](chapters/3-11-shared-holes.md#prefix) · [图 11.15.1](chapters/3-11-shared-holes.md#figure) · [存留数与积分](chapters/3-11-shared-holes.md#survivors)
+
 ### 第 12 章　谱的可辨识性与长期问题
 
 固定要恢复的读数，在允许的窗口中检验它是否由所选谱观测唯一决定。第十章的一对同谱窗口给出反例，带平移的矩阵元则恢复指定的两点计数。从有限层走向长期增长率需要指定时钟和归一化。自然筛的长期谱与素数误差项的联系仍属开放问题。[第十二章正文](chapters/3-12-spectral-identifiability.md)
@@ -208,6 +210,10 @@
 
 第 12.38–12.39 节研究计数的方差、高斯极限和反集中界。区分独立提升造成的累计偏差与反周期返回强制产生的近配对，再用复相位返回作对照。[计数方差](chapters/3-12-crt-fluctuations.md#variance) · [反集中界](chapters/3-12-crt-fluctuations.md#smallball) · [可见性与近配对](chapters/3-12-crt-doublets.md#visible) · [四分之一圈](chapters/3-12-crt-doublets.md#quarter)
 
+第 12.40–12.41 节让各行读取同一孔位，并保留重复命中。给出余类响应的方差公式、互斥读法的方差修正界与格点局部中心极限定理。[编码与协方差](chapters/3-12-shared-hole.md#coding) · [逐层比较](chapters/3-12-shared-hole.md#comparison) · [单位窗](chapters/3-12-shared-late.md#local) · [格点极限](chapters/3-12-shared-late.md#lattice)
+
+第 12.42–12.44 节考虑全部奇素数层。用双点存留与振荡和估计活跃行，求出给定前段之后的局部高斯律、平均条件方差首项和取整核积分。另比较两种读法在每个固定整数平移下的分支位移。[存留行](chapters/3-12-shared-full.md#survivors) · [反集中](chapters/3-12-shared-full.md#anti) · [整数与自然密度](chapters/3-12-shared-integers.md#density) · [双相位与方差](chapters/3-12-shared-asymptotic.md#asymptotic) · [取整积分](chapters/3-12-shared-asymptotic.md#integral)
+
 ## 核心命题之间的依赖
 
 | 从已建立的事实出发 | 能推出的结论 | 继续前进所需的证据 |
@@ -220,5 +226,6 @@
 | 带内积的跨层线性算子 | 精确有限时间奇异值、窗口压缩与失去次序的反例 | 控制自然窗谱随层数及窗长增长，验证对目标观测的分辨率 |
 | 两层点对极限、位置导数与交换返回 | 有紧预解式的自伴算子、可见谱点与局部聚集障碍 | 从筛层推导能改变高频主项的耦合，检验局部计数与重复权重 |
 | 共端点三点计数、兼容平移与分行读数 | 典型单位窗对数上界、计数波动与返回近配对 | 检验共享素数因子造成的跨距离抵消，区分固定整数起点和整轮平均 |
+| 共享孔位、重复命中与逐层方差分解 | 大素数互斥读法的局部极限、全层读法的反集中与后段平均方差首项 | 求前段预测值的方差，控制全层读法在固定整数起点的其他谐波 |
 
 **选读专题。** 若要进一步研究真素数对，可固定筛深和窗长，计算模 3 分支有符号差在整轮平移下的均方，再与自然平方窗中的读数比较。它是跨篇的一个具体应用，各章的基本定律可以独立阅读。[第五章的同端点公式](chapters/2-5-exclusive-pair-history.md#mod3-endpoint) · [第十章的投影与平移](chapters/3-10-spectral-model.md#mod3-projection)

@@ -45,6 +45,8 @@
 
 第 11.14 节比较耦合前后同一乘积的九条频率、整数单位窗的计数分布与独立提升环境中的累计计数标准差。运行 <code>python figures/henon-crt-coupling.py</code> 可再生成。[图 11.14.1](henon-crt-coupling.png) · [绘图程序](henon-crt-coupling.py) · [频率计算](../examples/henon_crt_coupling.py) · [方差积分](../examples/henon_crt_variance.py) · [参数及读图](../chapters/3-11-crt-coupling.md#figure)
 
+第 11.15 节在六个频率上限、五个筛深上比较前缀方差与各行贡献之和。运行 <code>python figures/henon-shared-holes.py</code> 可再生成。[图 11.15.1](henon-shared-holes.png) · [绘图程序](henon-shared-holes.py) · [整轮枚举](../examples/henon_shared_holes.py) · [图解](../chapters/3-11-shared-holes.md#figure)
+
 在书稿根目录运行以下命令可生成两张中文图。脚本使用 Python 3、NumPy、Matplotlib，图 8 的程序会输出实际计数。重算图 9 的原始 notebook 还使用 SciPy。八份 notebook 保留归档的输入、输出及内核元数据，可直接在书稿目录中打开。
 
 ~~~sh

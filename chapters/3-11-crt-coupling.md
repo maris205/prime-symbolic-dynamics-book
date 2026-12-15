@@ -94,3 +94,5 @@ lean lean/CenteredLifts.lean
 ~~~
 
 [筛轮、速度与频率](../examples/henon_crt_coupling.py) · [分段积分](../examples/henon_crt_variance.py) · [绘图程序](../figures/henon-crt-coupling.py) · [混合进位的 Lean 证明](../lean/CenteredLifts.lean) · [§12.39　返回相位对照](3-12-crt-doublets.md#quarter)
+
+下一节让不同距离读取同一张孔位表，直接计算前几层的协方差贡献。[§11.15　共享筛孔的整轮复算](3-11-shared-holes.md#prefix)
