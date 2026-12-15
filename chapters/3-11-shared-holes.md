@@ -72,3 +72,5 @@ lean lean/SharedHole.lean
 ~~~
 
 [整轮方差](../examples/henon_shared_holes.py) · [存留行与积分](../examples/henon_shared_survivors.py) · [绘图程序](../figures/henon-shared-holes.py) · [Lean 文件](../lean/SharedHole.lean) · [§12.43　与整数平移的区别](3-12-shared-integers.md#integer)
+
+下一节固定原点，比较两行相同的命中字，并对窄窗内的全部谱线分类。[§11.16　原点复算](3-11-origin.md#window)

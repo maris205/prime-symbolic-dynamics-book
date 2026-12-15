@@ -166,6 +166,8 @@
 
 第 11.15 节从一个孔在不同距离上产生的命中字出发，整轮计算前缀方差与各行贡献之差。另用 Fourier 变换核对两点存留和相位和的二阶矩。[整轮条件均值](chapters/3-11-shared-holes.md#prefix) · [图 11.15.1](chapters/3-11-shared-holes.md#figure) · [存留数与积分](chapters/3-11-shared-holes.md#survivors)
 
+第 11.16 节用相同命中字的两个距离区分端点归属和三点权重。对原点的十个窄窗作有理区间核验，另对自由谱直接求平方根相位的加权和。[图 11.16.1](chapters/3-11-origin.md#window) · [区间算法](chapters/3-11-origin.md#interval) · [两相位对照](chapters/3-11-origin.md#resonance)
+
 ### 第 12 章　谱的可辨识性与长期问题
 
 固定要恢复的读数，在允许的窗口中检验它是否由所选谱观测唯一决定。第十章的一对同谱窗口给出反例，带平移的矩阵元则恢复指定的两点计数。从有限层走向长期增长率需要指定时钟和归一化。自然筛的长期谱与素数误差项的联系仍属开放问题。[第十二章正文](chapters/3-12-spectral-identifiability.md)
@@ -214,6 +216,10 @@
 
 第 12.42–12.44 节考虑全部奇素数层。用双点存留与振荡和估计活跃行，求出给定前段之后的局部高斯律、平均条件方差首项和取整核积分。另比较两种读法在每个固定整数平移下的分支位移。[存留行](chapters/3-12-shared-full.md#survivors) · [反集中](chapters/3-12-shared-full.md#anti) · [整数与自然密度](chapters/3-12-shared-integers.md#density) · [双相位与方差](chapters/3-12-shared-asymptotic.md#asymptotic) · [取整积分](chapters/3-12-shared-asymptotic.md#integral)
 
+第 12.45–12.47 节固定一个兼容平移，从原点的素因子记录出发，证明奇周期均值逼近与确定性计数上界。用平方根相位找出每个固定倍数频段内的正负四次根偏差。[原点编码](chapters/3-12-origin-code.md#code) · [取整误差](chapters/3-12-origin-count.md#phase) · [平滑平均与驻相](chapters/3-12-origin-resonance.md#smooth) · [固定环境的下界](chapters/3-12-origin-resonance.md#omega)
+
+第 12.48–12.50 节先逐行估计余弦差，再证明任意允许强度的相邻二元组都存在累计偏差。最后返回窄窗，核验补位标签，并计算反复入窗的公共参数集维数。[逐行估计](chapters/3-12-origin-kernel.md#kernel) · [相邻配对的统一障碍](chapters/3-12-origin-universal.md#universal) · [有限窗口](chapters/3-12-origin-window.md#window) · [参数集维数](chapters/3-12-origin-window.md#dimension)
+
 ## 核心命题之间的依赖
 
 | 从已建立的事实出发 | 能推出的结论 | 继续前进所需的证据 |
@@ -227,5 +233,6 @@
 | 两层点对极限、位置导数与交换返回 | 有紧预解式的自伴算子、可见谱点与局部聚集障碍 | 从筛层推导能改变高频主项的耦合，检验局部计数与重复权重 |
 | 共端点三点计数、兼容平移与分行读数 | 典型单位窗对数上界、计数波动与返回近配对 | 检验共享素数因子造成的跨距离抵消，区分固定整数起点和整轮平均 |
 | 共享孔位、重复命中与逐层方差分解 | 大素数互斥读法的局部极限、全层读法的反集中与后段平均方差首项 | 求前段预测值的方差，控制全层读法在固定整数起点的其他谐波 |
+| 原点命中字、成对速度与平方根相位 | 固定算子的双向偏差、相邻配对的统一障碍、反复入窗的参数集维数 | 检验跨多个距离的算子，判定原参数沿 $15^m$ 是否无穷多次补位 |
 
 **选读专题。** 若要进一步研究真素数对，可固定筛深和窗长，计算模 3 分支有符号差在整轮平移下的均方，再与自然平方窗中的读数比较。它是跨篇的一个具体应用，各章的基本定律可以独立阅读。[第五章的同端点公式](chapters/2-5-exclusive-pair-history.md#mod3-endpoint) · [第十章的投影与平移](chapters/3-10-spectral-model.md#mod3-projection)

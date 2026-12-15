@@ -47,6 +47,8 @@
 
 第 11.15 节在六个频率上限、五个筛深上比较前缀方差与各行贡献之和。运行 <code>python figures/henon-shared-holes.py</code> 可再生成。[图 11.15.1](henon-shared-holes.png) · [绘图程序](henon-shared-holes.py) · [整轮枚举](../examples/henon_shared_holes.py) · [图解](../chapters/3-11-shared-holes.md#figure)
 
+第 11.16 节比较距离 45、759 的两端归属及三点权重，并标出两组参数下进入旧窄窗的第二支编号。运行 <code>python figures/henon-origin.py</code> 可再生成。[图 11.16.1](henon-origin.png) · [绘图程序](henon-origin.py) · [区间核验](../examples/henon_origin_windows.py) · [图解](../chapters/3-11-origin.md#window)
+
 在书稿根目录运行以下命令可生成两张中文图。脚本使用 Python 3、NumPy、Matplotlib，图 8 的程序会输出实际计数。重算图 9 的原始 notebook 还使用 SciPy。八份 notebook 保留归档的输入、输出及内核元数据，可直接在书稿目录中打开。
 
 ~~~sh
