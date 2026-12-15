@@ -105,3 +105,5 @@ lean lean/OriginCode.lean
 ~~~
 
 [计数](../examples/henon_origin.py) · [整窗区间核验](../examples/henon_origin_windows.py) · [两相位求和](../examples/henon_origin_resonance.py) · [绘图](../figures/henon-origin.py) · [有限字与碰撞的 Lean 验证](../lean/OriginCode.lean) · [参数集维数](3-12-origin-window.md#dimension)
+
+[下一节　共孔距离图的谱响应与复算](3-11-graph.md#figure)

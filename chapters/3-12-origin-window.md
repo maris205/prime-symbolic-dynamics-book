@@ -124,3 +124,5 @@ $$
 另一方面，所有这些参数都受[定理 12.156](3-12-origin-universal.md#universal)约束。即使旧窗口最终为空，累计计数仍有双向四次根偏差。
 
 [§11.16　原点复算](3-11-origin.md#window) · [§12.45　实际命中字](3-12-origin-code.md#code) · [§12.49　配对结构的限制](3-12-origin-universal.md#universal)
+
+[下一节　共同筛除的距离图和倒速度算子](3-12-graph-operator.md#graph)

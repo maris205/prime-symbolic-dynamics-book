@@ -23,6 +23,10 @@
 
 **如果把起点固定为零，还能排除这个模型吗？** 可以。用两个平方根相位检测同一个算子的累计计数，即使每对距离的耦合强度都能独立选择，只要仍在指定的相邻二元组内配对，正负两个方向都会出现至少四次根量级的偏差。窄窗里也找到了原有乘积族之外的补位编号。[命中字碰撞](chapters/3-12-origin-code.md#collision) · [确定性上界](chapters/3-12-origin-count.md#saving) · [固定原点的共振](chapters/3-12-origin-resonance.md#coefficient) · [相邻配对的统一障碍](chapters/3-12-origin-universal.md#universal) · [补位参数集的维数](chapters/3-12-origin-window.md#dimension) · [图与复算](chapters/3-11-origin.md#window)
 
+**从谱里能看出 3 和 5 是否同时参加了筛法吗？** 取每层边权 $q^{-2}$，相位 $\sqrt{2/15}$ 的归一化系数 $A(1/15)$ 在缺任一层时为零，两层都在时其模大于 $1.1\cdot10^{-8}$，一直保持到无穷多层。[全层判据](chapters/3-12-graph-layers.md#signal) · [常数复算](chapters/3-11-graph.md#layers)
+
+**同一筛孔能把多个距离连起来吗？** 在原点，所有奇素数的命中链合在一起得到连通图。只接一条双边链，整数谱不动。接入两个不同奇素数 $p,q$ 后，交汇处四个邻点出现四阶位移，相位 $\sqrt{2/(pq)}$ 能读出这个信号。逐边调权甚至能让上一节的两个测试同时失效。但只要仍用同孔连接、有界零对角耦合、正性下界和同一距离旋转，计重数的对数余项仍然不成立。[从图看起](chapters/3-11-graph.md#figure) · [自伴性与两项计数](chapters/3-12-graph-operator.md#operator) · [两相位同时消失](chapters/3-12-graph-cancel.md#connected) · [无周期的障碍](chapters/3-12-graph-sparse.md#sparse) · [双层交汇的四阶律](chapters/3-12-graph-interaction.md#fourth)
+
 **先读[全书主线与核心假设](framework.md)。** 其中用同一个模 30 的例子串起筛词、层间更新和谱读数，并列出把模型用于真实素数所需的额外估计。各章内容、原论文出处和图表另有索引。[全书大纲](outline.md) · [原论文对照](source-audit.md) · [图录与绘图代码](figures/README.md)
 
 | 篇 | 章节 | 从这里读各章 |

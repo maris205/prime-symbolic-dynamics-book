@@ -47,11 +47,13 @@ lean ReturnCounting.lean
 lean CenteredLifts.lean
 lean SharedHole.lean
 lean OriginCode.lean
+lean SharedGraph.lean
 lean EndpointSpectrum.lean
 ~~~
 
 | 正文位置 | Lean 声明 | 已检查的数学命题 |
 |---|---|---|
+| 第 12.51 节的共孔距离图 | <code>SharedGraph.same_hole</code>、<code>parity_flip</code>、<code>chain</code>、<code>overlap</code>、<code>to_one</code>、<code>connected</code>、<code>gap_sub</code>、<code>gap_add</code>、<code>form_bound</code>、<code>regroup</code>、<code>row_bound</code> | 原点图的游走长度界、奇偶二分及非负整数边权下的有限二次型界。孤点分类、算子极限和谱计数由正文证明。[Lean 文件](SharedGraph.lean) · [距离图](../chapters/3-12-graph-operator.md#graph) |
 | 第 12.45 节的原点编码 | <code>OriginCode.hit_classes</code>、<code>split_cell</code>、<code>ordered</code>、<code>same_code_iff</code>、<code>origin_tail</code>、<code>periodic</code>、<code>collision_prefix</code>、<code>collision_tail</code> | 两类整除、有限字的区间次序和碰撞。大于 31 的层由素数的乘积整除性质排除。无穷极限、三点权重和谱估计由正文证明。[Lean 文件](OriginCode.lean) · [原点编码](../chapters/3-12-origin-code.md#code) |
 | 第 12.40 节的筛孔方差 | <code>SharedHole.covariance</code>、<code>variance</code>、<code>hit_total</code>、<code>exclusive</code>、<code>hole_covariance</code> | 整数列表清分母后的协方差、平方差公式与单余类命中。条件概率、无穷筛层和谱渐近由正文证明。[Lean 文件](SharedHole.lean) · [逐层分解](../chapters/3-12-shared-hole.md#variance) |
 | 第 12.36 节的居中提升 | <code>CenteredLifts.decode_encode</code>、<code>encode_decode</code>、<code>prefix_mod</code>、<code>midpoint</code>、<code>centered_lift</code>、<code>signed_decode</code> | 有限混合进位数码的双向恢复、前缀取模及奇基数的居中展开。无穷展开的分布及谱估计由正文证明。[Lean 文件](CenteredLifts.lean) · [提升数码](../chapters/3-12-crt-coupling.md#digits) |
