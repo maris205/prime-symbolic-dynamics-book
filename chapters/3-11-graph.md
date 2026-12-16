@@ -111,3 +111,5 @@ lean lean/SharedGraph.lean
 ~~~
 
 [矩阵实验](../examples/henon_graph.py)用整数核对连边与孤点，用分数核对四阶系数，特征值部分使用浮点数。[相消证书](../examples/henon_graph_cancel.py)用有理数核验压缩映射与连通延拓所需的不等式。[全层估计](../examples/henon_graph_layers.py)核对上表中的三个常数及相减后的余量。[绘图程序](../figures/henon-graph.py)另对右图的十五维矩阵求谱，与显式谱代表逐个比较。[Lean 文件](../lean/SharedGraph.lean)验证同孔游走、连通、奇偶和有限加权边的二次型界。无穷维谱分析与计数下界见[§12.51–12.57](3-12-graph-operator.md#operator)的书面证明。
+
+[下一节　交换返回的谱线、交汇位置和计数波动](3-11-mixed.md#figure)

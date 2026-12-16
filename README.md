@@ -1,7 +1,7 @@
 # 素数筛的符号动力学
 
 **从筛词的算术结构到自治与非自治动力系统，再到谱分析**  
-中文数学专著 · 三篇十二章 · 初稿于 2026 年 11 月 25 日，本版更新于 12 月 15 日
+中文数学专著 · 三篇十二章 · 初稿于 2026 年 11 月 25 日，本版更新于 12 月 16 日
 
 为什么同一套筛有极简单的极限词 $RLR^\infty$，却能在越来越长的窗口中读出真正的素数？第一篇直接在整数上写出筛词，用移位比较字母、间隙和有限词的出现次数。第二篇沿用这些词作观测，问一条轨道能实现哪些词，以及加入下一道筛以后，应当怎样改变演化规则。第三篇把这些观测写成算子，研究其谱能分辨哪些素数分布信息。
 
@@ -26,6 +26,10 @@
 **从谱里能看出 3 和 5 是否同时参加了筛法吗？** 取每层边权 $q^{-2}$，相位 $\sqrt{2/15}$ 的归一化系数 $A(1/15)$ 在缺任一层时为零，两层都在时其模大于 $1.1\cdot10^{-8}$，一直保持到无穷多层。[全层判据](chapters/3-12-graph-layers.md#signal) · [常数复算](chapters/3-11-graph.md#layers)
 
 **同一筛孔能把多个距离连起来吗？** 在原点，所有奇素数的命中链合在一起得到连通图。只接一条双边链，整数谱不动。接入两个不同奇素数 $p,q$ 后，交汇处四个邻点出现四阶位移，相位 $\sqrt{2/(pq)}$ 能读出这个信号。逐边调权甚至能让上一节的两个测试同时失效。但只要仍用同孔连接、有界零对角耦合、正性下界和同一距离旋转，计重数的对数余项仍然不成立。[从图看起](chapters/3-11-graph.md#figure) · [自伴性与两项计数](chapters/3-12-graph-operator.md#operator) · [两相位同时消失](chapters/3-12-graph-cancel.md#connected) · [无周期的障碍](chapters/3-12-graph-sparse.md#sparse) · [双层交汇的四阶律](chapters/3-12-graph-interaction.md#fourth)
+
+**每次返回都换一条速度通道，能从谱中恢复筛孔吗？** 在加权端点上作酉接合，仍有自伴性和紧预解式。相邻速度互换，两段合计转过 $\pi/4$ 时，一个复数的方向就能给出 $3,5$ 两层的交汇位置。任意固定的公共扭角仍有强共振。[边界条件](chapters/3-12-mixed-boundary.md#operator) · [两段的频率](chapters/3-12-mixed-transfer.md#equation) · [相位展开](chapters/3-12-mixed-trace.md#test) · [全层判据](chapters/3-12-mixed-signal.md#signal) · [位置反演](chapters/3-12-mixed-decode.md#decode) · [图与复算](chapters/3-11-mixed.md#figure)
+
+**如果让各组独立选角呢？** 均匀角度下，期望计数经校准达到对数余项。对几乎每个抽出的算子，固定正平方根相位的测试同时趋零，计数却有平方根量级的标准差。保留组号与返回角后，余弦加权能重新分离出交汇信号。[角度平均](chapters/3-12-mixed-average.md#mean) · [独立选角的方差](chapters/3-12-mixed-random.md#variance) · [单个算子的限制](chapters/3-12-mixed-random.md#small) · [未标记与标记测试](chapters/3-12-mixed-vanishing.md#vanish)
 
 **先读[全书主线与核心假设](framework.md)。** 其中用同一个模 30 的例子串起筛词、层间更新和谱读数，并列出把模型用于真实素数所需的额外估计。各章内容、原论文出处和图表另有索引。[全书大纲](outline.md) · [原论文对照](source-audit.md) · [图录与绘图代码](figures/README.md)
 

@@ -51,6 +51,8 @@
 
 第 11.17 节画出 $3,5$ 两条链的交汇，比较等权时的四阶位移和逐边调权时的四个复数之和。运行 <code>python figures/henon-graph.py</code> 可再生成。[图 11.17.1](henon-graph.png) · [绘图程序](henon-graph.py) · [谱计算](../examples/henon_graph.py) · [有理误差界](../examples/henon_graph_cancel.py) · [图解](../chapters/3-11-graph.md#figure)
 
+第 11.18 节在复平面上画出十五种交汇位置的方向，并比较独立抽取返回角时均值误差与计数标准差。运行 <code>python figures/henon-mixed.py</code> 可再生成。[图 11.18.1](henon-mixed.png) · [绘图程序](henon-mixed.py) · [传递与孔位](../examples/henon_mixed.py) · [角度积分](../examples/henon_mixed_average.py) · [图解](../chapters/3-11-mixed.md#figure)
+
 在书稿根目录运行以下命令可生成两张中文图。脚本使用 Python 3、NumPy、Matplotlib，图 8 的程序会输出实际计数。重算图 9 的原始 notebook 还使用 SciPy。八份 notebook 保留归档的输入、输出及内核元数据，可直接在书稿目录中打开。
 
 ~~~sh

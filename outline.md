@@ -170,6 +170,8 @@
 
 第 11.17 节先核对截断图的孤点，再分别检验两条等权链的四阶信号和逐边调权的精确相消。最后核对[全层信号的下界](chapters/3-11-graph.md#layers)。[图 11.17.1](chapters/3-11-graph.md#figure) · [四步闭路](chapters/3-11-graph.md#fourth) · [相消检验](chapters/3-11-graph.md#cancel) · [复算](chapters/3-11-graph.md#run)
 
+第 11.18 节用传递矩阵和有限元交叉核对两支频率。在模 $15$ 和模 $105$ 上逐个更换孔位，再计算独立返回角下计数的均值与标准差。[图 11.18.1](chapters/3-11-mixed.md#figure) · [有限元](chapters/3-11-mixed.md#transfer) · [交汇反演](chapters/3-11-mixed.md#decode) · [角度积分](chapters/3-11-mixed.md#average) · [复算](chapters/3-11-mixed.md#run)
+
 ### 第 12 章　谱的可辨识性与长期问题
 
 固定要恢复的读数，在允许的窗口中检验它是否由所选谱观测唯一决定。第十章的一对同谱窗口给出反例，带平移的矩阵元则恢复指定的两点计数。从有限层走向长期增长率需要指定时钟和归一化。自然筛的长期谱与素数误差项的联系仍属开放问题。[第十二章正文](chapters/3-12-spectral-identifiability.md)
@@ -224,6 +226,10 @@
 
 第 12.51–12.57 节把相邻配对改为同一筛孔内的跨距离连接。先证明自伴性、紧预解式和两项计数律，再给出使两个旧相位同时失效的连通例子。无周期时通过避开小孔的行证明总体障碍，最后计算两条完整链交汇的首项，并估计其余各层的总干扰。[距离图与倒速度](chapters/3-12-graph-operator.md#graph) · [谱平均](chapters/3-12-graph-trace.md#test) · [周期逼近](chapters/3-12-graph-periods.md#periods) · [两个测试相消](chapters/3-12-graph-cancel.md#cancel) · [无周期下界](chapters/3-12-graph-sparse.md#sparse) · [四阶律](chapters/3-12-graph-interaction.md#fourth) · [全层保留乘积频率](chapters/3-12-graph-layers.md#signal)
 
+第 12.58–12.62 节在加权端值上引入不与速度对易的酉接合。两条相邻速度通道依次返回，精确频率和调和平均近似之间的偏移有一致界。固定扭角下，可以从一个复数反演两个孔位，同时检出强共振。[定义域与紧性](chapters/3-12-mixed-boundary.md#operator) · [两段传递矩阵](chapters/3-12-mixed-transfer.md#equation) · [计数与谐波](chapters/3-12-mixed-trace.md#test) · [交汇信号](chapters/3-12-mixed-signal.md#signal) · [孔位反演](chapters/3-12-mixed-decode.md#decode) · [固定扭角](chapters/3-12-mixed-decode.md#angle)
+
+第 12.63–12.65 节从角度平均转向单个算子的计数。边缘均匀足以使期望计数经校准达到对数余项。独立选角具有正的方差主项与局部中心极限定理，固定相位的测试却同时消失。另保留角度标记，可以重新选出单个谐波。[单组公式](chapters/3-12-mixed-average.md#formula) · [平均计数](chapters/3-12-mixed-average.md#mean) · [方差](chapters/3-12-mixed-random.md#variance) · [几何阈值下的排除](chapters/3-12-mixed-random.md#small) · [固定相位消失](chapters/3-12-mixed-vanishing.md#vanish) · [按角度加权](chapters/3-12-mixed-vanishing.md#mark)
+
 ## 核心命题之间的依赖
 
 | 从已建立的事实出发 | 能推出的结论 | 继续前进所需的证据 |
@@ -238,6 +244,7 @@
 | 共端点三点计数、兼容平移与分行读数 | 典型单位窗对数上界、计数波动与返回近配对 | 检验共享素数因子造成的跨距离抵消，区分固定整数起点和整轮平均 |
 | 共享孔位、重复命中与逐层方差分解 | 大素数互斥读法的局部极限、全层读法的反集中与后段平均方差首项 | 求前段预测值的方差，控制全层读法在固定整数起点的其他谐波 |
 | 原点命中字、成对速度与平方根相位 | 固定算子的双向偏差、相邻配对的统一障碍、反复入窗的参数集维数 | 判定原参数沿 $15^m$ 是否无穷多次补位 |
-| 多重筛除、共孔距离图与倒速度算子 | 连通性、两项计数、无周期的双向偏差与全层中识别两条素数链的判据 | 检验不与速度对易的返回边界能否改变乘积频率公式 |
+| 多重筛除、共孔距离图与倒速度算子 | 连通性、两项计数、无周期的双向偏差与全层中识别两条素数链的判据 | 由谱线交汇信号反推原筛的孔位 |
+| 速度通道交换、扭角与两段传递 | 共孔位置反演、平均计数的对数余项、单次计数的方差及标记谐波 | 检验有相关性的确定性选角能否同时分散共振和压低计数波动 |
 
 **选读专题。** 若要进一步研究真素数对，可固定筛深和窗长，计算模 3 分支有符号差在整轮平移下的均方，再与自然平方窗中的读数比较。它是跨篇的一个具体应用，各章的基本定律可以独立阅读。[第五章的同端点公式](chapters/2-5-exclusive-pair-history.md#mod3-endpoint) · [第十章的投影与平移](chapters/3-10-spectral-model.md#mod3-projection)
