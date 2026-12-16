@@ -55,6 +55,8 @@
 
 第 11.19 节比较十五个中点的两种排列，右图给出 $50\,625$ 个阈值中偏差达到各档的次数。运行 <code>python figures/henon-deterministic.py</code> 可再生成。[图 11.19.1](henon-deterministic.png) · [绘图程序](henon-deterministic.py) · [整数复算](../examples/henon_deterministic.py) · [图解](../chapters/3-11-deterministic.md#figure)
 
+第 11.20 节左图显示自然原点的两种组内排序，右图展示平方差在两个阈值上如何产生相反的变化。运行 <code>python figures/henon-anticorrelation.py</code> 可再生成。[图 11.20.1](henon-anticorrelation.png) · [绘图程序](henon-anticorrelation.py) · [枚举与方差](../examples/henon_anticorrelation.py) · [图解](../chapters/3-11-anticorrelation.md#figure)
+
 在书稿根目录运行以下命令可生成两张中文图。脚本使用 Python 3、NumPy、Matplotlib，图 8 的程序会输出实际计数。重算图 9 的原始 notebook 还使用 SciPy。八份 notebook 保留归档的输入、输出及内核元数据，可直接在书稿目录中打开。
 
 ~~~sh

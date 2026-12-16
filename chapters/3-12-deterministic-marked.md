@@ -105,4 +105,4 @@ $$
 
 **构造的范围。** 每批的穷举代价仍然很高。[§11.19](3-11-deterministic.md#run)只穷举第一批计数表，并另做一例逐层平移。这里不主张已经高效算出了联合规则的长前缀。主部校准、四次根乘对数的上界以及带标记的读数都没有给出黎曼零点的谱恒等式。尤其还缺少从筛本身推出这条边界规则的理由。按[命题 12.206 后的观察](3-12-deterministic-balance.md#split)，若速度固定，只改变排序用的孔位，连可选角度列的集合都不变。
 
-[§12.68　仅凭谱线的旋转反演](3-12-deterministic-phase.md#decode) · [§12.69　角格的排列](3-12-deterministic-balance.md#split) · [§12.70　单算子的计数上界](3-12-deterministic-quarter.md#quarter)
+[§12.68　仅凭谱线的旋转反演](3-12-deterministic-phase.md#decode) · [§12.69　角格的排列](3-12-deterministic-balance.md#split) · [§12.70　单算子的计数上界](3-12-deterministic-quarter.md#quarter) · [§12.72　全谱更平滑需要怎样的抵消](3-12-anticorrelation-local.md#cancel)

@@ -95,3 +95,5 @@ lean lean/DeterministicReturn.lean
 [计数复算与共振检查](../examples/henon_deterministic.py) · [绘图程序](../figures/henon-deterministic.py) · [有限编码的 Lean 证明](../lean/DeterministicReturn.lean)
 
 Lean 文件验证[§12.66 的两种原始编码](3-12-deterministic-wheel.md#digits)和任意连续窗口的单格计数。后续按表选择的置换、谱估计和极限由正文证明。另见[无理旋转的反演](3-12-deterministic-phase.md#decode)与[带标记的反演](3-12-deterministic-marked.md#marked)。
+
+[§11.20　互补交换与计数方差](3-11-anticorrelation.md#figure)

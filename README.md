@@ -33,6 +33,8 @@
 
 **能否提前选好一列角度，让同一个算子的计数波动更小？** 无理旋转会把模 $15$ 的交汇信号移到新相位，同时留下正负两个方向的四次根波动。按筛轮分层、在模素数的仿射置换中联合选角，可把第一阶符号奇分量的计数误差控制在 $O(X^{1/4}\log^{5/4}(2+X))$。联合选角后，未标记的平方根相位测试在每个正紧区间上一致趋零，保留组号和角度仍可读出交汇位置。[筛轮](chapters/3-12-deterministic-wheel.md#digits) · [旋转与新共振](chapters/3-12-deterministic-phase.md#decode) · [四次根上界](chapters/3-12-deterministic-quarter.md#quarter) · [联合选角](chapters/3-12-deterministic-marked.md#phase) · [第一批复算](chapters/3-11-deterministic.md#affine)
 
+**四次根波动能被多重筛除消去吗？** 任意选角下，一段速度组都必须留下四次根量级的均方根波动。全谱若要更平滑，其余组必须提供几乎相反的误差。用四层交汇直接决定互补交换，几乎所有孔位上的全高度上界为 $O(X^{1/4}\log X)$，且正负大偏差仍会反复出现。再让每两族共用一个反馈位，保留交汇给出的相对方向，可以在包括自然原点的任意孔位上同时控制指定高度。例如在全部 $X=j^3$ 上有 $O(X^{1/6}\log X)$，在 $X=2^{j^2}$ 上有 $O(\log X)$。全高度越过四次根仍待解决。[局部下界](chapters/3-12-anticorrelation-local.md#prefix) · [四重命中](chapters/3-12-anticorrelation-sieve.md#rule) · [方差](chapters/3-12-anticorrelation-variance.md#scale) · [典型孔位](chapters/3-12-anticorrelation-limit.md#actual) · [原点逐位编码](chapters/3-12-anticorrelation-crt.md#result) · [反馈定理](chapters/3-12-anticorrelation-feedback.md#target) · [复算](chapters/3-11-anticorrelation.md#figure)
+
 **先读[全书主线与核心假设](framework.md)。** 其中用同一个模 30 的例子串起筛词、层间更新和谱读数，并列出把模型用于真实素数所需的额外估计。各章内容、原论文出处和图表另有索引。[全书大纲](outline.md) · [原论文对照](source-audit.md) · [图录与绘图代码](figures/README.md)
 
 | 篇 | 章节 | 从这里读各章 |

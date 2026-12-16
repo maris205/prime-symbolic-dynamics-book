@@ -174,6 +174,8 @@
 
 第 11.19 节穷举第一批四个三行块的仿射置换，再比较十五行块的直接编码和逐层平移。全部阈值用整数运算核对取整点。另用双边速度图复核平移后的共振系数。[旋转反演](chapters/3-11-deterministic.md#rotation) · [第一批](chapters/3-11-deterministic.md#affine) · [图 11.19.1](chapters/3-11-deterministic.md#figure) · [复算](chapters/3-11-deterministic.md#run)
 
+第 11.20 节在自然原点按多重命中数排列各族，再穷举八行块的 $4096$ 种互补交换。用整数量逐层复核方差，另用有理数验证模三共振证明中的常数。[图 11.20.1](chapters/3-11-anticorrelation.md#figure) · [原点](chapters/3-11-anticorrelation.md#origin) · [逐层方差](chapters/3-11-anticorrelation.md#variance) · [复算](chapters/3-11-anticorrelation.md#run)
+
 ### 第 12 章　谱的可辨识性与长期问题
 
 固定要恢复的读数，在允许的窗口中检验它是否由所选谱观测唯一决定。第十章的一对同谱窗口给出反例，带平移的矩阵元则恢复指定的两点计数。从有限层走向长期增长率需要指定时钟和归一化。自然筛的长期谱与素数误差项的联系仍属开放问题。[第十二章正文](chapters/3-12-spectral-identifiability.md)
@@ -236,6 +238,10 @@
 
 第 12.69–12.71 节改用模素数的仿射置换。按角格细分跟踪仍可变的行，给出一列固定返回角及单个算子的 $O(X^{1/4}\log^{5/4}(2+X))$ 计数上界。把角度谐波同时列入选择目标，还可控制未标记极限并恢复带标记的交汇系数。[分层规则](chapters/3-12-deterministic-balance.md#split) · [同时选择](chapters/3-12-deterministic-balance.md#choose) · [仿射二阶矩](chapters/3-12-deterministic-quarter.md#variance) · [计数定理](chapters/3-12-deterministic-quarter.md#quarter) · [联合选择](chapters/3-12-deterministic-marked.md#phase) · [交汇系数](chapters/3-12-deterministic-marked.md#marked)
 
+第 12.72–12.75 节研究四次根障碍。局部能量给出全谱平滑的必要条件，四重命中给出无需计数表的交换规则。公平交换时总方差为 $\sqrt X\log X$ 量级。把角度和速度放回同一张图以后，在几乎所有孔位上证明全高度上界及双向偏差。[前缀](chapters/3-12-anticorrelation-local.md#prefix) · [负相关](chapters/3-12-anticorrelation-local.md#cancel) · [生成角度](chapters/3-12-anticorrelation-sieve.md#rule) · [精确方差](chapters/3-12-anticorrelation-variance.md#pair) · [临界细分层](chapters/3-12-anticorrelation-variance.md#scale) · [单个算子的正负偏差](chapters/3-12-anticorrelation-limit.md#actual)
+
+第 12.76–12.77 节分别考察直接读取自然原点的孔位和增加跨族反馈。直接读取的模三共振给出四次根下界。让两族共用一个反馈位，对任意给定的孔位可在同一算子上同时压低立方数与二的幂等指定高度的误差。[直接编码](chapters/3-12-anticorrelation-crt.md#result) · [曲率修正](chapters/3-12-anticorrelation-crt.md#tail) · [反馈定理](chapters/3-12-anticorrelation-feedback.md#target) · [舍入引理](chapters/3-12-anticorrelation-feedback.md#rounding) · [符号选择](chapters/3-12-anticorrelation-feedback.md#construction)
+
 ## 核心命题之间的依赖
 
 | 从已建立的事实出发 | 能推出的结论 | 继续前进所需的证据 |
@@ -252,6 +258,7 @@
 | 原点命中字、成对速度与平方根相位 | 固定算子的双向偏差、相邻配对的统一障碍、反复入窗的参数集维数 | 判定原参数沿 $15^m$ 是否无穷多次补位 |
 | 多重筛除、共孔距离图与倒速度算子 | 连通性、两项计数、无周期的双向偏差与全层中识别两条素数链的判据 | 由谱线交汇信号反推原筛的孔位 |
 | 速度通道交换、扭角与两段传递 | 共孔位置反演、平均计数的对数余项、单次计数的方差及标记谐波 | 跟踪确定性旋转后的新共振及其计数下界 |
-| 移动跳点、分层角格与仿射置换 | 单个算子的四次根乘对数上界、固定相位消失与带标记的孔位反演 | 找到直接由筛孔给出的选角律，判定四次根偏差能否进一步消去 |
+| 移动跳点、分层角格与仿射置换 | 单个算子的四次根乘对数上界、固定相位消失与带标记的孔位反演 | 比较直接余类、四重命中与计数反馈的误差 |
+| 前缀均方下界、交汇位和成对反馈 | 典型孔位的四次根障碍、原点逐位编码的模三共振、指定高度的改进 | 对原点固定连续素数对的交汇规则估计全谱，检验能否在全部高度产生跨段补偿 |
 
 **选读专题。** 若要进一步研究真素数对，可固定筛深和窗长，计算模 3 分支有符号差在整轮平移下的均方，再与自然平方窗中的读数比较。它是跨篇的一个具体应用，各章的基本定律可以独立阅读。[第五章的同端点公式](chapters/2-5-exclusive-pair-history.md#mod3-endpoint) · [第十章的投影与平移](chapters/3-10-spectral-model.md#mod3-projection)
