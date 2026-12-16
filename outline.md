@@ -172,6 +172,8 @@
 
 第 11.18 节用传递矩阵和有限元交叉核对两支频率。在模 $15$ 和模 $105$ 上逐个更换孔位，再计算独立返回角下计数的均值与标准差。[图 11.18.1](chapters/3-11-mixed.md#figure) · [有限元](chapters/3-11-mixed.md#transfer) · [交汇反演](chapters/3-11-mixed.md#decode) · [角度积分](chapters/3-11-mixed.md#average) · [复算](chapters/3-11-mixed.md#run)
 
+第 11.19 节穷举第一批四个三行块的仿射置换，再比较十五行块的直接编码和逐层平移。全部阈值用整数运算核对取整点。另用双边速度图复核平移后的共振系数。[旋转反演](chapters/3-11-deterministic.md#rotation) · [第一批](chapters/3-11-deterministic.md#affine) · [图 11.19.1](chapters/3-11-deterministic.md#figure) · [复算](chapters/3-11-deterministic.md#run)
+
 ### 第 12 章　谱的可辨识性与长期问题
 
 固定要恢复的读数，在允许的窗口中检验它是否由所选谱观测唯一决定。第十章的一对同谱窗口给出反例，带平移的矩阵元则恢复指定的两点计数。从有限层走向长期增长率需要指定时钟和归一化。自然筛的长期谱与素数误差项的联系仍属开放问题。[第十二章正文](chapters/3-12-spectral-identifiability.md)
@@ -230,6 +232,10 @@
 
 第 12.63–12.65 节从角度平均转向单个算子的计数。边缘均匀足以使期望计数经校准达到对数余项。独立选角具有正的方差主项与局部中心极限定理，固定相位的测试却同时消失。另保留角度标记，可以重新选出单个谐波。[单组公式](chapters/3-12-mixed-average.md#formula) · [平均计数](chapters/3-12-mixed-average.md#mean) · [方差](chapters/3-12-mixed-random.md#variance) · [几何阈值下的排除](chapters/3-12-mixed-random.md#small) · [固定相位消失](chapters/3-12-mixed-vanishing.md#vanish) · [按角度加权](chapters/3-12-mixed-vanishing.md#mark)
 
+第 12.66–12.68 节用中国剩余定理建立角格计数，再用无理旋转研究移动的取整端点。显式旋转把模 $15$ 的信号移至另一相位，未标记的谱仍能反演孔位，并有双向四次根偏差。[有限编码](chapters/3-12-deterministic-wheel.md#digits) · [局部偏差](chapters/3-12-deterministic-wheel.md#count) · [截层误差](chapters/3-12-deterministic-rotation.md#speed) · [旋转上界](chapters/3-12-deterministic-rotation.md#rotation) · [共振条件](chapters/3-12-deterministic-phase.md#resonance) · [孔位反演](chapters/3-12-deterministic-phase.md#decode) · [双向偏差](chapters/3-12-deterministic-phase.md#omega)
+
+第 12.69–12.71 节改用模素数的仿射置换。按角格细分跟踪仍可变的行，给出一列固定返回角及单个算子的 $O(X^{1/4}\log^{5/4}(2+X))$ 计数上界。把角度谐波同时列入选择目标，还可控制未标记极限并恢复带标记的交汇系数。[分层规则](chapters/3-12-deterministic-balance.md#split) · [同时选择](chapters/3-12-deterministic-balance.md#choose) · [仿射二阶矩](chapters/3-12-deterministic-quarter.md#variance) · [计数定理](chapters/3-12-deterministic-quarter.md#quarter) · [联合选择](chapters/3-12-deterministic-marked.md#phase) · [交汇系数](chapters/3-12-deterministic-marked.md#marked)
+
 ## 核心命题之间的依赖
 
 | 从已建立的事实出发 | 能推出的结论 | 继续前进所需的证据 |
@@ -245,6 +251,7 @@
 | 共享孔位、重复命中与逐层方差分解 | 大素数互斥读法的局部极限、全层读法的反集中与后段平均方差首项 | 求前段预测值的方差，控制全层读法在固定整数起点的其他谐波 |
 | 原点命中字、成对速度与平方根相位 | 固定算子的双向偏差、相邻配对的统一障碍、反复入窗的参数集维数 | 判定原参数沿 $15^m$ 是否无穷多次补位 |
 | 多重筛除、共孔距离图与倒速度算子 | 连通性、两项计数、无周期的双向偏差与全层中识别两条素数链的判据 | 由谱线交汇信号反推原筛的孔位 |
-| 速度通道交换、扭角与两段传递 | 共孔位置反演、平均计数的对数余项、单次计数的方差及标记谐波 | 检验有相关性的确定性选角能否同时分散共振和压低计数波动 |
+| 速度通道交换、扭角与两段传递 | 共孔位置反演、平均计数的对数余项、单次计数的方差及标记谐波 | 跟踪确定性旋转后的新共振及其计数下界 |
+| 移动跳点、分层角格与仿射置换 | 单个算子的四次根乘对数上界、固定相位消失与带标记的孔位反演 | 找到直接由筛孔给出的选角律，判定四次根偏差能否进一步消去 |
 
 **选读专题。** 若要进一步研究真素数对，可固定筛深和窗长，计算模 3 分支有符号差在整轮平移下的均方，再与自然平方窗中的读数比较。它是跨篇的一个具体应用，各章的基本定律可以独立阅读。[第五章的同端点公式](chapters/2-5-exclusive-pair-history.md#mod3-endpoint) · [第十章的投影与平移](chapters/3-10-spectral-model.md#mod3-projection)

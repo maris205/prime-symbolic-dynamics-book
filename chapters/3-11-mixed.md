@@ -91,3 +91,5 @@ lean lean/MixedReturn.lean
 [传递矩阵、有限元及交汇位置](../examples/henon_mixed.py) · [有理数常数检查](../examples/henon_mixed_bound.py) · [角度积分及方差](../examples/henon_mixed_average.py) · [绘图](../figures/henon-mixed.py) · [边界代数的 Lean 证明](../lean/MixedReturn.lean)
 
 有理数检查验证各步所需常数，浮点实验用于交叉复算。Lean 文件覆盖接合变换、Green 边界抵消和传递矩阵代数。一般自伴域、谱渐近和概率一的结论由[§12.58–12.65](3-12-mixed-boundary.md#operator)的书面证明给出。
+
+[§11.19　固定角度列的第一批复算](3-11-deterministic.md#affine) · [§12.66　从筛孔确定角度](3-12-deterministic-wheel.md#digits)

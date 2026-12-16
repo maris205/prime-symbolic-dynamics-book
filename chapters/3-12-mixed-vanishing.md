@@ -170,4 +170,4 @@ $$
 $$
 因此在同一列独立返回角上，未标记的测试趋于零，带角度标记的测试仍能识别这两层。进一步，由[§12.62 式 (5)](3-12-mixed-decode.md#decode)，乘以 $\mathrm e(l_0/15)$ 后结果恰在实轴正半轴上，交汇位置可由方向恢复。这里使用了额外的组号与角度信息。
 
-[§12.60　公共角度的谐波展开](3-12-mixed-trace.md#test) · [§12.63　平均计数](3-12-mixed-average.md#mean) · [§12.64　独立选角的计数波动](3-12-mixed-random.md#small)
+[§12.60　公共角度的谐波展开](3-12-mixed-trace.md#test) · [§12.63　平均计数](3-12-mixed-average.md#mean) · [§12.64　独立选角的计数波动](3-12-mixed-random.md#small) · [§12.66　确定性选角](3-12-deterministic-wheel.md#digits)

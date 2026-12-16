@@ -31,6 +31,8 @@
 
 **如果让各组独立选角呢？** 均匀角度下，期望计数经校准达到对数余项。对几乎每个抽出的算子，固定正平方根相位的测试同时趋零，计数却有平方根量级的标准差。保留组号与返回角后，余弦加权能重新分离出交汇信号。[角度平均](chapters/3-12-mixed-average.md#mean) · [独立选角的方差](chapters/3-12-mixed-random.md#variance) · [单个算子的限制](chapters/3-12-mixed-random.md#small) · [未标记与标记测试](chapters/3-12-mixed-vanishing.md#vanish)
 
+**能否提前选好一列角度，让同一个算子的计数波动更小？** 无理旋转会把模 $15$ 的交汇信号移到新相位，同时留下正负两个方向的四次根波动。按筛轮分层、在模素数的仿射置换中联合选角，可把第一阶符号奇分量的计数误差控制在 $O(X^{1/4}\log^{5/4}(2+X))$。联合选角后，未标记的平方根相位测试在每个正紧区间上一致趋零，保留组号和角度仍可读出交汇位置。[筛轮](chapters/3-12-deterministic-wheel.md#digits) · [旋转与新共振](chapters/3-12-deterministic-phase.md#decode) · [四次根上界](chapters/3-12-deterministic-quarter.md#quarter) · [联合选角](chapters/3-12-deterministic-marked.md#phase) · [第一批复算](chapters/3-11-deterministic.md#affine)
+
 **先读[全书主线与核心假设](framework.md)。** 其中用同一个模 30 的例子串起筛词、层间更新和谱读数，并列出把模型用于真实素数所需的额外估计。各章内容、原论文出处和图表另有索引。[全书大纲](outline.md) · [原论文对照](source-audit.md) · [图录与绘图代码](figures/README.md)
 
 | 篇 | 章节 | 从这里读各章 |

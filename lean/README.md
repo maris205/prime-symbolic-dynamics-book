@@ -49,11 +49,13 @@ lean SharedHole.lean
 lean OriginCode.lean
 lean SharedGraph.lean
 lean MixedReturn.lean
+lean DeterministicReturn.lean
 lean EndpointSpectrum.lean
 ~~~
 
 | 正文位置 | Lean 声明 | 已检查的数学命题 |
 |---|---|---|
+| 第 12.66 节的有限筛轮 | <code>DeterministicReturn.cell_append</code>、<code>prefix_cell</code>、<code>cell_eq_iff</code>、<code>one_visit</code>、<code>visits_exact</code>、<code>visits_bound</code> 及相应的 CRT 声明、<code>layers_3_5_7</code> | 两种有限编码的细分、余类唯一性、整轮与任意连续窗的单格计数。直接读取余类时要求逆元证书。未涉及后续按表选角和谱估计。[Lean 文件](DeterministicReturn.lean) · [角格与筛轮](../chapters/3-12-deterministic-wheel.md#digits) |
 | 第 12.58–12.59 节的交换返回 | <code>MixedReturn.twist_twice</code>、<code>twist_commutes_iff</code>、<code>twist_green</code>、<code>two_segments</code>、<code>preserves_inner</code>、<code>green_cancel</code>、<code>det_mul</code>、<code>det_segment</code>、<code>trace_two</code>、<code>trace_correction</code>、<code>quarter_solution</code> 等 | 保内积接合、两段消元与整数矩阵恒等式。四分之一圈取整数复坐标，通用代数适用于保内积变换。算子域、极限和谱计数见正文。[Lean 文件](MixedReturn.lean) · [交换返回](../chapters/3-12-mixed-boundary.md#boundary) · [特征方程](../chapters/3-12-mixed-transfer.md#equation) |
 | 第 12.51 节的共孔距离图 | <code>SharedGraph.same_hole</code>、<code>parity_flip</code>、<code>chain</code>、<code>overlap</code>、<code>to_one</code>、<code>connected</code>、<code>gap_sub</code>、<code>gap_add</code>、<code>form_bound</code>、<code>regroup</code>、<code>row_bound</code> | 原点图的游走长度界、奇偶二分及非负整数边权下的有限二次型界。孤点分类、算子极限和谱计数由正文证明。[Lean 文件](SharedGraph.lean) · [距离图](../chapters/3-12-graph-operator.md#graph) |
 | 第 12.45 节的原点编码 | <code>OriginCode.hit_classes</code>、<code>split_cell</code>、<code>ordered</code>、<code>same_code_iff</code>、<code>origin_tail</code>、<code>periodic</code>、<code>collision_prefix</code>、<code>collision_tail</code> | 两类整除、有限字的区间次序和碰撞。大于 31 的层由素数的乘积整除性质排除。无穷极限、三点权重和谱估计由正文证明。[Lean 文件](OriginCode.lean) · [原点编码](../chapters/3-12-origin-code.md#code) |

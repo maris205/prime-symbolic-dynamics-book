@@ -53,6 +53,8 @@
 
 第 11.18 节在复平面上画出十五种交汇位置的方向，并比较独立抽取返回角时均值误差与计数标准差。运行 <code>python figures/henon-mixed.py</code> 可再生成。[图 11.18.1](henon-mixed.png) · [绘图程序](henon-mixed.py) · [传递与孔位](../examples/henon_mixed.py) · [角度积分](../examples/henon_mixed_average.py) · [图解](../chapters/3-11-mixed.md#figure)
 
+第 11.19 节比较十五个中点的两种排列，右图给出 $50\,625$ 个阈值中偏差达到各档的次数。运行 <code>python figures/henon-deterministic.py</code> 可再生成。[图 11.19.1](henon-deterministic.png) · [绘图程序](henon-deterministic.py) · [整数复算](../examples/henon_deterministic.py) · [图解](../chapters/3-11-deterministic.md#figure)
+
 在书稿根目录运行以下命令可生成两张中文图。脚本使用 Python 3、NumPy、Matplotlib，图 8 的程序会输出实际计数。重算图 9 的原始 notebook 还使用 SciPy。八份 notebook 保留归档的输入、输出及内核元数据，可直接在书稿目录中打开。
 
 ~~~sh
