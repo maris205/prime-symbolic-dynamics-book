@@ -176,6 +176,8 @@
 
 第 11.20 节在自然原点按多重命中数排列各族，再穷举八行块的 $4096$ 种互补交换。用整数量逐层复核方差，另用有理数验证模三共振证明中的常数。[图 11.20.1](chapters/3-11-anticorrelation.md#figure) · [原点](chapters/3-11-anticorrelation.md#origin) · [逐层方差](chapters/3-11-anticorrelation.md#variance) · [复算](chapters/3-11-anticorrelation.md#run)
 
+第 11.21 节穷举同批的 $256$ 条成对交换路径，展示五个立方端点完全相同而中间相差七条谱线的例子。复核 $7875$ 个有限区间的二次式，另对协方差核求积，检查负尾与积分方差极限。[图 11.21.1](chapters/3-11-interval.md#figure) · [有限交换](chapters/3-11-interval.md#potential) · [图 11.21.2](chapters/3-11-interval.md#kernel) · [复算](chapters/3-11-interval.md#run)
+
 ### 第 12 章　谱的可辨识性与长期问题
 
 固定要恢复的读数，在允许的窗口中检验它是否由所选谱观测唯一决定。第十章的一对同谱窗口给出反例，带平移的矩阵元则恢复指定的两点计数。从有限层走向长期增长率需要指定时钟和归一化。自然筛的长期谱与素数误差项的联系仍属开放问题。[第十二章正文](chapters/3-12-spectral-identifiability.md)
@@ -242,6 +244,12 @@
 
 第 12.76–12.77 节分别考察直接读取自然原点的孔位和增加跨族反馈。直接读取的模三共振给出四次根下界。让两族共用一个反馈位，对任意给定的孔位可在同一算子上同时压低立方数与二的幂等指定高度的误差。[直接编码](chapters/3-12-anticorrelation-crt.md#result) · [曲率修正](chapters/3-12-anticorrelation-crt.md#tail) · [反馈定理](chapters/3-12-anticorrelation-feedback.md#target) · [舍入引理](chapters/3-12-anticorrelation-feedback.md#rounding) · [符号选择](chapters/3-12-anticorrelation-feedback.md#construction)
 
+第 12.78–12.82 节从立方端点走向间隔内部。先计算纯筛孔下的临界相关尺度和公平交换下的短区间方差，再构造同时控制新增计数与指定高度的反馈，比较逐点覆盖和有符号面积。[相关尺度](chapters/3-12-interval-decorrelation.md#separation) · [增量方差](chapters/3-12-interval-increments.md#increment) · [区间反馈](chapters/3-12-interval-feedback.md#uniform) · [逐点覆盖](chapters/3-12-interval-cubes.md#cover) · [子段积分](chapters/3-12-interval-primitive.md#mean)
+
+第 12.83–12.87 节先在平方根窗口得到高斯过程，求出相关核的唯一变号和长窗积分方差。再从有限角格控制面积，证明在全部立方间隔上，成对反馈的有符号平均为 $O(\log X)$，纯筛孔的有符号平均则在孔位总体上有 $X^{1/12}\sqrt{\log X}$ 尺度的非退化极限。[整条曲线](chapters/3-12-interval-process.md#process) · [零面积](chapters/3-12-interval-cancellation.md#zero) · [有限估计](chapters/3-12-interval-area.md#energy) · [立方端点](chapters/3-12-interval-priority.md#cubes) · [移动窗口](chapters/3-12-interval-priority.md#shift) · [长窗极限](chapters/3-12-interval-long.md#long)
+
+第 12.88 节估计能把多段平均同时压低的方向路径比例。纯筛孔的典型图上，平均误差绝对值不超过 $A X^{1/12}$ 的立方间隔指标只有零密度。若新规则几乎处处使所有充分大的立方间隔达到对数平均界，给定小素数孔位后，方向路径相对于公平路径的平均条件相对熵至少为 $X^\alpha\log\log X$ 的常数倍，其中 $\alpha>0$ 为某个固定数。[候选比例](chapters/3-12-interval-selection.md#fraction) · [零密度](chapters/3-12-interval-selection.md#density) · [必要信息量](chapters/3-12-interval-selection.md#rate)
+
 ## 核心命题之间的依赖
 
 | 从已建立的事实出发 | 能推出的结论 | 继续前进所需的证据 |
@@ -260,5 +268,6 @@
 | 速度通道交换、扭角与两段传递 | 共孔位置反演、平均计数的对数余项、单次计数的方差及标记谐波 | 跟踪确定性旋转后的新共振及其计数下界 |
 | 移动跳点、分层角格与仿射置换 | 单个算子的四次根乘对数上界、固定相位消失与带标记的孔位反演 | 比较直接余类、四重命中与计数反馈的误差 |
 | 前缀均方下界、交汇位和成对反馈 | 典型孔位的四次根障碍、原点逐位编码的模三共振、指定高度的改进 | 对原点固定连续素数对的交汇规则估计全谱，检验能否在全部高度产生跨段补偿 |
+| 角格面积、临界相关核与优先舍入 | 纯筛孔的长窗极限、成对反馈在立方间隔上的对数平均界 | 任意平移的矩形窗能否保持对数界，能否同时压低平方根窗口内的逐点振荡 |
 
 **选读专题。** 若要进一步研究真素数对，可固定筛深和窗长，计算模 3 分支有符号差在整轮平移下的均方，再与自然平方窗中的读数比较。它是跨篇的一个具体应用，各章的基本定律可以独立阅读。[第五章的同端点公式](chapters/2-5-exclusive-pair-history.md#mod3-endpoint) · [第十章的投影与平移](chapters/3-10-spectral-model.md#mod3-projection)

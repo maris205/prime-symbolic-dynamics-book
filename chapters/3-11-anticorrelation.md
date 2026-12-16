@@ -92,3 +92,5 @@ lean lean/HitAnticorrelation.lean
 [原点和方差程序](../examples/henon_anticorrelation.py) · [角格与方差绘图](../figures/henon-anticorrelation.py) · [实部常数的有理核算](../examples/henon_anticorrelation_bounds.py) · [命中表和能量恒等式](../lean/HitAnticorrelation.lean)
 
 第一项和绘图需要 Python 3.10 以上及 NumPy，绘图另需 Matplotlib。第二项只用标准库，对[§12.76 引理 12.221](3-12-anticorrelation-crt.md#coefficients)中的三个有限余弦和与尾部常数作有理数核算。Lean 文件覆盖筛轮计数、条件协方差的分子和有限整数能量恒等式。实际谱的下界、条件极限及[指定高度的反馈估计](3-12-anticorrelation-feedback.md#target)由正文证明。
+
+[§11.21　端点相同的两条计数曲线和负相关的面积](3-11-interval.md#figure)

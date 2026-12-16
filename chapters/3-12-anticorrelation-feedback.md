@@ -170,4 +170,6 @@ $$
 
 **这项改进用了什么信息？** 每一对的相对方向由四层交汇固定，绝对方向读取参考计数和预先指定的阈值。选择一经完成，算子不随观测高度改变。这里没有输入黎曼零点。与[定理 12.219](3-12-anticorrelation-limit.md#actual)相比，新加入的反馈破坏了独立公平交换的比较，因此该节式 (7) 的随机下界不能套用。反过来，(3) 也不能移给完全由孔位决定的规则。指定高度之间仍有很大的空隙，尚未证明全高度上的 $o(X^{1/4})$。
 
+接下来沿两条线进入相邻立方数之间。先看[纯筛孔下两个阈值的相关性](3-12-interval-decorrelation.md#separation)，再看[反馈对整个实数窗口的控制](3-12-interval-cubes.md#cubes)。[§12.86](3-12-interval-priority.md#cubes)和[§12.87](3-12-interval-long.md#cubes)在同一个整段平均量上比较两种规则。
+
 [§12.72　跨段补偿的必要条件](3-12-anticorrelation-local.md#cancel) · [§12.73　原始交汇位](3-12-anticorrelation-sieve.md#rule) · [§12.76　直接编码的障碍](3-12-anticorrelation-crt.md#result)

@@ -51,11 +51,13 @@ lean SharedGraph.lean
 lean MixedReturn.lean
 lean DeterministicReturn.lean
 lean HitAnticorrelation.lean
+lean WindowIncrements.lean
 lean EndpointSpectrum.lean
 ~~~
 
 | 正文位置 | Lean 声明 | 已检查的数学命题 |
 |---|---|---|
+| 第 12.79–12.80 节的区间计数和二次式 | <code>WindowIncrements.shell_eq_sub</code>、<code>grid_shell_error</code>、<code>potential_steps</code>、<code>four_row_scaled</code>、<code>combined_sq</code> | 半开区间计数、整数中点误差、共用符号的有限平方界。指数舍入、极限分布和谱比较由正文证明。[Lean 文件](WindowIncrements.lean) · [区间表](../chapters/3-12-interval-feedback.md#drop) |
 | 第 12.73 节的多重命中与负相关 | <code>HitAnticorrelation.wheel_table</code>、<code>covariance_numerator</code>、<code>union_table_det</code>、<code>opposite_pair</code>、<code>regroup</code>、<code>suppression_iff</code>、<code>negative_needed</code> | 从模逆恢复两孔整轮表，删去全未命中格后的行列式，有限整数贡献的平方和与正负交叉项。未形式化谱估计与反馈舍入。[Lean 文件](HitAnticorrelation.lean) · [命中与条件协方差](../chapters/3-12-anticorrelation-sieve.md#conditioning) |
 | 第 12.66 节的有限筛轮 | <code>DeterministicReturn.cell_append</code>、<code>prefix_cell</code>、<code>cell_eq_iff</code>、<code>one_visit</code>、<code>visits_exact</code>、<code>visits_bound</code> 及相应的 CRT 声明、<code>layers_3_5_7</code> | 两种有限编码的细分、余类唯一性、整轮与任意连续窗的单格计数。直接读取余类时要求逆元证书。未涉及后续按表选角和谱估计。[Lean 文件](DeterministicReturn.lean) · [角格与筛轮](../chapters/3-12-deterministic-wheel.md#digits) |
 | 第 12.58–12.59 节的交换返回 | <code>MixedReturn.twist_twice</code>、<code>twist_commutes_iff</code>、<code>twist_green</code>、<code>two_segments</code>、<code>preserves_inner</code>、<code>green_cancel</code>、<code>det_mul</code>、<code>det_segment</code>、<code>trace_two</code>、<code>trace_correction</code>、<code>quarter_solution</code> 等 | 保内积接合、两段消元与整数矩阵恒等式。四分之一圈取整数复坐标，通用代数适用于保内积变换。算子域、极限和谱计数见正文。[Lean 文件](MixedReturn.lean) · [交换返回](../chapters/3-12-mixed-boundary.md#boundary) · [特征方程](../chapters/3-12-mixed-transfer.md#equation) |

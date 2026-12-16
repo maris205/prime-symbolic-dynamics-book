@@ -35,6 +35,8 @@
 
 **四次根波动能被多重筛除消去吗？** 任意选角下，一段速度组都必须留下四次根量级的均方根波动。全谱若要更平滑，其余组必须提供几乎相反的误差。用四层交汇直接决定互补交换，几乎所有孔位上的全高度上界为 $O(X^{1/4}\log X)$，且正负大偏差仍会反复出现。再让每两族共用一个反馈位，保留交汇给出的相对方向，可以在包括自然原点的任意孔位上同时控制指定高度。例如在全部 $X=j^3$ 上有 $O(X^{1/6}\log X)$，在 $X=2^{j^2}$ 上有 $O(\log X)$。全高度越过四次根仍待解决。[局部下界](chapters/3-12-anticorrelation-local.md#prefix) · [四重命中](chapters/3-12-anticorrelation-sieve.md#rule) · [方差](chapters/3-12-anticorrelation-variance.md#scale) · [典型孔位](chapters/3-12-anticorrelation-limit.md#actual) · [原点逐位编码](chapters/3-12-anticorrelation-crt.md#result) · [反馈定理](chapters/3-12-anticorrelation-feedback.md#target) · [复算](chapters/3-11-anticorrelation.md#figure)
 
+**如果把两个立方数之间的误差累加起来呢？** 令 $X=j^3$。在整个 $[j^3,(j+1)^3]$ 上，先对谱计数误差积分，再除以区间长度。只读四重命中时，这个有符号平均在孔位总体上有 $X^{1/12}\sqrt{\log X}$ 尺度的高斯波动，相邻两段的相关系数趋于 $-1/2$。保留成对交汇的相对方向，并让反馈读取模型自身的累计计数，任意孔位都能用一个固定算子把每段的有符号平均压到 $O(\log X)$。逐点的 $O(X^{1/6}\log X)$ 界则覆盖每个立方数两侧宽 $j$ 的窗口，也覆盖预先稀疏选定的完整间隔。[两幅图](chapters/3-11-interval.md#figure) · [逐点覆盖](chapters/3-12-interval-cubes.md#cubes) · [正负相关的抵消](chapters/3-12-interval-cancellation.md#zero) · [全部立方间隔的对数界](chapters/3-12-interval-priority.md#cubes) · [纯筛孔的波动](chapters/3-12-interval-long.md#cubes) · [小平均的零密度与方向约束](chapters/3-12-interval-selection.md#density)
+
 **先读[全书主线与核心假设](framework.md)。** 其中用同一个模 30 的例子串起筛词、层间更新和谱读数，并列出把模型用于真实素数所需的额外估计。各章内容、原论文出处和图表另有索引。[全书大纲](outline.md) · [原论文对照](source-audit.md) · [图录与绘图代码](figures/README.md)
 
 | 篇 | 章节 | 从这里读各章 |

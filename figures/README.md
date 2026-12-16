@@ -57,6 +57,8 @@
 
 第 11.20 节左图显示自然原点的两种组内排序，右图展示平方差在两个阈值上如何产生相反的变化。运行 <code>python figures/henon-anticorrelation.py</code> 可再生成。[图 11.20.1](henon-anticorrelation.png) · [绘图程序](henon-anticorrelation.py) · [枚举与方差](../examples/henon_anticorrelation.py) · [图解](../chapters/3-11-anticorrelation.md#figure)
 
+第 11.21 节对照立方端点与内部计数，再画出协方差核的唯一变号及长窗积分的方差极限。运行 <code>python figures/henon-interval.py</code> 和 <code>python figures/henon-interval-kernel.py</code> 可分别再生成。[图 11.21.1](henon-interval.png) · [计数绘图](henon-interval.py) · [图 11.21.2](henon-interval-kernel.png) · [相关核绘图](henon-interval-kernel.py) · [图解与复算](../chapters/3-11-interval.md#run)
+
 在书稿根目录运行以下命令可生成两张中文图。脚本使用 Python 3、NumPy、Matplotlib，图 8 的程序会输出实际计数。重算图 9 的原始 notebook 还使用 SciPy。八份 notebook 保留归档的输入、输出及内核元数据，可直接在书稿目录中打开。
 
 ~~~sh
