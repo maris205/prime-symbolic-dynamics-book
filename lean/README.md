@@ -53,11 +53,13 @@ lean DeterministicReturn.lean
 lean HitAnticorrelation.lean
 lean WindowIncrements.lean
 lean SharedIntersections.lean
+lean AdjacentIntersections.lean
 lean EndpointSpectrum.lean
 ~~~
 
 | 正文位置 | Lean 声明 | 已检查的数学命题 |
 |---|---|---|
+| 第 12.97 节的相邻位置块 | <code>AdjacentIntersections.next_pairs</code>、<code>two_layer_change</code>、<code>combined_factor</code>、<code>concave_delta</code>、<code>convex_delta</code> | 两层交换的整数平方恒等式及离散凹凸判号。协方差核与反集中使用书面证明。[Lean 文件](AdjacentIntersections.lean) · [两层代价](../chapters/3-12-adjacent-rule.md#change) · [核恒等式](../chapters/3-12-adjacent-kernel.md#dual) |
 | 第 12.89–12.92 节的共享方向 | <code>SharedIntersections.paired_difference</code>、<code>history_reversal</code>、<code>mixed_products</code>、<code>unique_rule</code> | 有限方差与历史树，整数权重下十六种符号规则的分类。核、实数权重与最优性证书另见正文。[Lean 文件](SharedIntersections.lean) · [规则](../chapters/3-12-sharing-rule.md#rule) · [两项增益](../chapters/3-12-sharing-area.md#unique) |
 | 第 12.79–12.80 节的区间计数和二次式 | <code>WindowIncrements.shell_eq_sub</code>、<code>grid_shell_error</code>、<code>potential_steps</code>、<code>four_row_scaled</code>、<code>combined_sq</code> | 半开区间计数、整数中点误差、共用符号的有限平方界。指数舍入、极限分布和谱比较由正文证明。[Lean 文件](WindowIncrements.lean) · [区间表](../chapters/3-12-interval-feedback.md#drop) |
 | 第 12.73 节的多重命中与负相关 | <code>HitAnticorrelation.wheel_table</code>、<code>covariance_numerator</code>、<code>union_table_det</code>、<code>opposite_pair</code>、<code>regroup</code>、<code>suppression_iff</code>、<code>negative_needed</code> | 从模逆恢复两孔整轮表，删去全未命中格后的行列式，有限整数贡献的平方和与正负交叉项。未形式化谱估计与反馈舍入。[Lean 文件](HitAnticorrelation.lean) · [命中与条件协方差](../chapters/3-12-anticorrelation-sieve.md#conditioning) |

@@ -39,6 +39,8 @@
 
 **只用筛孔和交换历史，能让两种方差同时变小吗？** 对相邻父角格，两族共用一次四重命中。若相对方向只读上一层左右两次交换，十六张真值表中恰有一张同时降低单点计数和长窗积分的方差首项。上层同向，本层反向。上层反向，本层同向。若再读四行位置，以两项相对降幅的较小者为目标，每行再读一位可达约 $0.63925\%$，读取完整位置的最优值在 $0.732789\%$ 与 $0.733214\%$ 之间。把相同数量的方向约束改到相隔半块的同一父格，两种方差首项均保持不变。以上比较针对 Haar 孔位总体，逐点的四次根量级仍然存在。[共享规则](chapters/3-12-sharing-rule.md#rule) · [方差取舍图](chapters/3-11-sharing.md#figure) · [两位历史](chapters/3-12-sharing-area.md#unique) · [远距对照](chapters/3-12-sharing-far.md#far) · [有限最优表](chapters/3-12-sharing-design.md#optimal) · [完整位置的上限](chapters/3-12-sharing-optimum.md#certificate)
 
+**把共用方向的相邻位置块越接越多，能越过四次根吗？** 固定同向或反向时，沿位置配对与沿角格配对的整个临界协方差核相同。在满足单个位置位条件平衡的 $222$ 张表里，恰有一张同时降低单点和长窗的方差首项。进一步允许同一父格在至多 $C M^{1/2-\eta}$ 个相邻块间共用方向，分组与正负号均可依赖本顶层块先前各层。对任何预定规则，Haar 典型孔位的单点绝对误差仍会无穷多次超过 $X^{1/4}\sqrt{\log X}$ 的任意固定倍数，立方间隔的平均误差也有相应的 $X^{1/12}\sqrt{\log X}$ 下界。固定自然原点仍待判断。[有限转置](chapters/3-12-adjacent-rule.md#transpose) · [两层修正图](chapters/3-11-adjacent.md#figure) · [核的恒等式](chapters/3-12-adjacent-kernel.md#dual) · [四位表](chapters/3-12-adjacent-balanced.md#gain) · [孤立响应](chapters/3-12-adjacent-band.md#isolation) · [反集中定理](chapters/3-12-adjacent-barrier.md#barrier)
+
 **先读[全书主线与核心假设](framework.md)。** 其中用同一个模 30 的例子串起筛词、层间更新和谱读数，并列出把模型用于真实素数所需的额外估计。各章内容、原论文出处和图表另有索引。[全书大纲](outline.md) · [原论文对照](source-audit.md) · [图录与绘图代码](figures/README.md)
 
 | 篇 | 章节 | 从这里读各章 |

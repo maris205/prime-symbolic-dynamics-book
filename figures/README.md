@@ -61,6 +61,8 @@
 
 第 11.22 节左图把十六种共享方向按两项方差首项的降幅合并成九类，右图比较两位历史与三十二格规则。运行 <code>python figures/henon-sharing.py</code> 可再生成。[图 11.22.1](henon-sharing.png) · [绘图程序](henon-sharing.py) · [图解](../chapters/3-11-sharing.md#figure) · [最优表证书](../examples/henon_sharing_certificate.py)
 
+第 11.23 节展示相邻位置块的两层修正与相邻角格的核恒等式。运行 <code>python figures/henon-adjacent.py</code> 可再生成。[图 11.23.1](henon-adjacent.png) · [绘图程序](henon-adjacent.py) · [数值误差](../chapters/3-11-adjacent.md#figure) · [解析证明](../chapters/3-12-adjacent-kernel.md#dual)
+
 在书稿根目录运行以下命令可生成两张中文图。脚本使用 Python 3、NumPy、Matplotlib，图 8 的程序会输出实际计数。重算图 9 的原始 notebook 还使用 SciPy。八份 notebook 保留归档的输入、输出及内核元数据，可直接在书稿目录中打开。
 
 ~~~sh

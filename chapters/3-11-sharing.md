@@ -104,4 +104,4 @@ lean SharedIntersections.lean
 
 筛图上的概率比较、相关核推导、极限定理和连续最优化采用书面证明。两个计算机辅助结论另有 Python 证书。Lean 文件没有验证这两份程序。
 
-[§12.89　返回规则](3-12-sharing-rule.md#rule) · [§12.92　两种方差的取舍](3-12-sharing-area.md#unique) · [§12.95　表的最优性](3-12-sharing-design.md#optimal) · [§12.96　完整位置](3-12-sharing-optimum.md#dual)
+[§12.89　返回规则](3-12-sharing-rule.md#rule) · [§12.92　两种方差的取舍](3-12-sharing-area.md#unique) · [§12.95　表的最优性](3-12-sharing-design.md#optimal) · [§12.96　完整位置](3-12-sharing-optimum.md#dual) · [§11.23　相邻位置块与逆排列](3-11-adjacent.md#finite)
