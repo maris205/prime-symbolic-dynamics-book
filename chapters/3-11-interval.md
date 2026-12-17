@@ -99,3 +99,5 @@ lean WindowIncrements.lean
 [整数枚举](../examples/henon_interval.py) · [核的数值求积](../examples/henon_interval_kernel.py) · [计数图](../figures/henon-interval.py) · [相关核图](../figures/henon-interval-kernel.py) · [Lean 证明](../lean/WindowIncrements.lean)
 
 Lean 文件只用 Init，覆盖有限谱表上的半开区间、整数中点计数、二次式的逐步变化和至多四行共用符号时的平方界。角格的连续估计、选择符号的存在性、极限分布及实际谱的比较均由正文给出书面证明。
+
+[§11.22　共享交汇的八行复算与方差图](3-11-sharing.md#finite)

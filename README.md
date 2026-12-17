@@ -1,7 +1,7 @@
 # 素数筛的符号动力学
 
 **从筛词的算术结构到自治与非自治动力系统，再到谱分析**  
-中文数学专著 · 三篇十二章 · 初稿于 2026 年 11 月 25 日，本版更新于 12 月 16 日
+中文数学专著 · 三篇十二章 · 初稿于 2026 年 11 月 25 日，本版更新于 12 月 17 日
 
 为什么同一套筛有极简单的极限词 $RLR^\infty$，却能在越来越长的窗口中读出真正的素数？第一篇直接在整数上写出筛词，用移位比较字母、间隙和有限词的出现次数。第二篇沿用这些词作观测，问一条轨道能实现哪些词，以及加入下一道筛以后，应当怎样改变演化规则。第三篇把这些观测写成算子，研究其谱能分辨哪些素数分布信息。
 
@@ -36,6 +36,8 @@
 **四次根波动能被多重筛除消去吗？** 任意选角下，一段速度组都必须留下四次根量级的均方根波动。全谱若要更平滑，其余组必须提供几乎相反的误差。用四层交汇直接决定互补交换，几乎所有孔位上的全高度上界为 $O(X^{1/4}\log X)$，且正负大偏差仍会反复出现。再让每两族共用一个反馈位，保留交汇给出的相对方向，可以在包括自然原点的任意孔位上同时控制指定高度。例如在全部 $X=j^3$ 上有 $O(X^{1/6}\log X)$，在 $X=2^{j^2}$ 上有 $O(\log X)$。全高度越过四次根仍待解决。[局部下界](chapters/3-12-anticorrelation-local.md#prefix) · [四重命中](chapters/3-12-anticorrelation-sieve.md#rule) · [方差](chapters/3-12-anticorrelation-variance.md#scale) · [典型孔位](chapters/3-12-anticorrelation-limit.md#actual) · [原点逐位编码](chapters/3-12-anticorrelation-crt.md#result) · [反馈定理](chapters/3-12-anticorrelation-feedback.md#target) · [复算](chapters/3-11-anticorrelation.md#figure)
 
 **如果把两个立方数之间的误差累加起来呢？** 令 $X=j^3$。在整个 $[j^3,(j+1)^3]$ 上，先对谱计数误差积分，再除以区间长度。只读四重命中时，这个有符号平均在孔位总体上有 $X^{1/12}\sqrt{\log X}$ 尺度的高斯波动，相邻两段的相关系数趋于 $-1/2$。保留成对交汇的相对方向，并让反馈读取模型自身的累计计数，任意孔位都能用一个固定算子把每段的有符号平均压到 $O(\log X)$。逐点的 $O(X^{1/6}\log X)$ 界则覆盖每个立方数两侧宽 $j$ 的窗口，也覆盖预先稀疏选定的完整间隔。[两幅图](chapters/3-11-interval.md#figure) · [逐点覆盖](chapters/3-12-interval-cubes.md#cubes) · [正负相关的抵消](chapters/3-12-interval-cancellation.md#zero) · [全部立方间隔的对数界](chapters/3-12-interval-priority.md#cubes) · [纯筛孔的波动](chapters/3-12-interval-long.md#cubes) · [小平均的零密度与方向约束](chapters/3-12-interval-selection.md#density)
+
+**只用筛孔和交换历史，能让两种方差同时变小吗？** 对相邻父角格，两族共用一次四重命中。若相对方向只读上一层左右两次交换，十六张真值表中恰有一张同时降低单点计数和长窗积分的方差首项。上层同向，本层反向。上层反向，本层同向。若再读四行位置，以两项相对降幅的较小者为目标，每行再读一位可达约 $0.63925\%$，读取完整位置的最优值在 $0.732789\%$ 与 $0.733214\%$ 之间。把相同数量的方向约束改到相隔半块的同一父格，两种方差首项均保持不变。以上比较针对 Haar 孔位总体，逐点的四次根量级仍然存在。[共享规则](chapters/3-12-sharing-rule.md#rule) · [方差取舍图](chapters/3-11-sharing.md#figure) · [两位历史](chapters/3-12-sharing-area.md#unique) · [远距对照](chapters/3-12-sharing-far.md#far) · [有限最优表](chapters/3-12-sharing-design.md#optimal) · [完整位置的上限](chapters/3-12-sharing-optimum.md#certificate)
 
 **先读[全书主线与核心假设](framework.md)。** 其中用同一个模 30 的例子串起筛词、层间更新和谱读数，并列出把模型用于真实素数所需的额外估计。各章内容、原论文出处和图表另有索引。[全书大纲](outline.md) · [原论文对照](source-audit.md) · [图录与绘图代码](figures/README.md)
 

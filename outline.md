@@ -178,6 +178,8 @@
 
 第 11.21 节穷举同批的 $256$ 条成对交换路径，展示五个立方端点完全相同而中间相差七条谱线的例子。复核 $7875$ 个有限区间的二次式，另对协方差核求积，检查负尾与积分方差极限。[图 11.21.1](chapters/3-11-interval.md#figure) · [有限交换](chapters/3-11-interval.md#potential) · [图 11.21.2](chapters/3-11-interval.md#kernel) · [复算](chapters/3-11-interval.md#run)
 
+第 11.22 节在八行块上穷举共享路径，复算自然原点方向，比较单点与长窗的方差首项，并给出有限搜索和连续最优值的有理数证书。[有限枚举](chapters/3-11-sharing.md#finite) · [原点计数](chapters/3-11-sharing.md#origin) · [图 11.22.1](chapters/3-11-sharing.md#figure) · [核验范围](chapters/3-11-sharing.md#run)
+
 ### 第 12 章　谱的可辨识性与长期问题
 
 固定要恢复的读数，在允许的窗口中检验它是否由所选谱观测唯一决定。第十章的一对同谱窗口给出反例，带平移的矩阵元则恢复指定的两点计数。从有限层走向长期增长率需要指定时钟和归一化。自然筛的长期谱与素数误差项的联系仍属开放问题。[第十二章正文](chapters/3-12-spectral-identifiability.md)
@@ -250,6 +252,10 @@
 
 第 12.88 节估计能把多段平均同时压低的方向路径比例。纯筛孔的典型图上，平均误差绝对值不超过 $A X^{1/12}$ 的立方间隔指标只有零密度。若新规则几乎处处使所有充分大的立方间隔达到对数平均界，给定小素数孔位后，方向路径相对于公平路径的平均条件相对熵至少为 $X^\alpha\log\log X$ 的常数倍，其中 $\alpha>0$ 为某个固定数。[候选比例](chapters/3-12-interval-selection.md#fraction) · [零密度](chapters/3-12-interval-selection.md#density) · [必要信息量](chapters/3-12-interval-selection.md#rate)
 
+第 12.89–12.94 节让两族共用一次交汇。相邻父格方案中，只依赖上一层两个方向的十六条规则恰有一条同时降低两种方差首项。相隔半个顶层块时，即使复用同样多的方向位，两项主部也保持不变。[构造](chapters/3-12-sharing-rule.md#parents) · [条件分布](chapters/3-12-sharing-law.md#entropy) · [协方差](chapters/3-12-sharing-kernel.md#kernel) · [唯一共同改进](chapters/3-12-sharing-area.md#unique) · [实际谱极限](chapters/3-12-sharing-limits.md#actual) · [远距对照](chapters/3-12-sharing-far.md#far)
+
+第 12.95–12.96 节允许相对方向读取四行位置。用折半枚举求 $2^{32}$ 条有限规则中共同降幅最大的四张表，再用一元凸函数求完整位置规则的最优值，证明所有这类局部规则仍保留四次根波动。[距离矩](chapters/3-12-sharing-design.md#distance) · [三十二格](chapters/3-12-sharing-design.md#optimal) · [最优权重](chapters/3-12-sharing-optimum.md#dual) · [有理包围](chapters/3-12-sharing-optimum.md#certificate)
+
 ## 核心命题之间的依赖
 
 | 从已建立的事实出发 | 能推出的结论 | 继续前进所需的证据 |
@@ -269,5 +275,6 @@
 | 移动跳点、分层角格与仿射置换 | 单个算子的四次根乘对数上界、固定相位消失与带标记的孔位反演 | 比较直接余类、四重命中与计数反馈的误差 |
 | 前缀均方下界、交汇位和成对反馈 | 典型孔位的四次根障碍、原点逐位编码的模三共振、指定高度的改进 | 对原点固定连续素数对的交汇规则估计全谱，检验能否在全部高度产生跨段补偿 |
 | 角格面积、临界相关核与优先舍入 | 纯筛孔的长窗极限、成对反馈在立方间隔上的对数平均界 | 任意平移的矩形窗能否保持对数界，能否同时压低平方根窗口内的逐点振荡 |
+| 共享交汇、两组距离矩与方向选择 | 两位历史的唯一共同改进、远距复用的限制、有限与连续最优规则 | 在不同位置块之间安排同一高度可见的联合响应，检验能否改变波动阶数 |
 
 **选读专题。** 若要进一步研究真素数对，可固定筛深和窗长，计算模 3 分支有符号差在整轮平移下的均方，再与自然平方窗中的读数比较。它是跨篇的一个具体应用，各章的基本定律可以独立阅读。[第五章的同端点公式](chapters/2-5-exclusive-pair-history.md#mod3-endpoint) · [第十章的投影与平移](chapters/3-10-spectral-model.md#mod3-projection)
