@@ -54,11 +54,13 @@ lean HitAnticorrelation.lean
 lean WindowIncrements.lean
 lean SharedIntersections.lean
 lean AdjacentIntersections.lean
+lean ShearedIntersections.lean
 lean EndpointSpectrum.lean
 ~~~
 
 | 正文位置 | Lean 声明 | 已检查的数学命题 |
 |---|---|---|
+| 第 12.103–12.104 节的剪切 | <code>ShearedIntersections.lifted_area</code>、<code>shear_inverse</code>、<code>source_collision</code>、<code>same_parent_independent</code>、<code>shifted_energy</code>、<code>gains_iff_opposite</code> | 整数提升的面积式、模剪切、有限方向与给定权重下的判号。积分权重与谱的渐近结论见正文。[Lean 文件](ShearedIntersections.lean) · [构造](../chapters/3-12-shear-map.md#rule) · [距离乘积](../chapters/3-12-shear-kernel.md#gain) |
 | 第 12.97 节的相邻位置块 | <code>AdjacentIntersections.next_pairs</code>、<code>two_layer_change</code>、<code>combined_factor</code>、<code>concave_delta</code>、<code>convex_delta</code> | 两层交换的整数平方恒等式及离散凹凸判号。协方差核与反集中使用书面证明。[Lean 文件](AdjacentIntersections.lean) · [两层代价](../chapters/3-12-adjacent-rule.md#change) · [核恒等式](../chapters/3-12-adjacent-kernel.md#dual) |
 | 第 12.89–12.92 节的共享方向 | <code>SharedIntersections.paired_difference</code>、<code>history_reversal</code>、<code>mixed_products</code>、<code>unique_rule</code> | 有限方差与历史树，整数权重下十六种符号规则的分类。核、实数权重与最优性证书另见正文。[Lean 文件](SharedIntersections.lean) · [规则](../chapters/3-12-sharing-rule.md#rule) · [两项增益](../chapters/3-12-sharing-area.md#unique) |
 | 第 12.79–12.80 节的区间计数和二次式 | <code>WindowIncrements.shell_eq_sub</code>、<code>grid_shell_error</code>、<code>potential_steps</code>、<code>four_row_scaled</code>、<code>combined_sq</code> | 半开区间计数、整数中点误差、共用符号的有限平方界。指数舍入、极限分布和谱比较由正文证明。[Lean 文件](WindowIncrements.lean) · [区间表](../chapters/3-12-interval-feedback.md#drop) |

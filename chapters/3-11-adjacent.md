@@ -70,4 +70,4 @@ lean AdjacentIntersections.lean
 
 四位表的唯一性还需要[条件分布的归纳](3-12-adjacent-balanced.md#balance)。[增长分组的反集中定理](3-12-adjacent-barrier.md#barrier)使用逐层概率估计，不依赖本节的有限实验。两项分析均未在 Lean 中形式化。
 
-[§11.22　相邻角格](3-11-sharing.md#figure) · [§12.97　有限转置](3-12-adjacent-rule.md#transpose) · [§12.100　位置规则的分类](3-12-adjacent-balanced.md#certificate) · [§12.102　四次根下界](3-12-adjacent-barrier.md#cubes)
+[§11.22　相邻角格](3-11-sharing.md#figure) · [§12.97　有限转置](3-12-adjacent-rule.md#transpose) · [§12.100　位置规则的分类](3-12-adjacent-balanced.md#certificate) · [§12.102　四次根下界](3-12-adjacent-barrier.md#cubes) · [§11.24　剪切轨迹](3-11-shear.md#figure)
