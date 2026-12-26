@@ -104,4 +104,4 @@ lean HenonFold.lean
 
 [Lean 文件](../lean/HenonFold.lean)核验奇数祖格、延迟唯一性、任意有限步的可逆性，以及 $M=1024$ 给定方向表下四行的秩、整数边界和相消等式。完整方向表与返回规则的对应、全块其他行与最近距离由程序检查。单行均匀计数另见[前节的 Lean 文件](../lean/DelayMatching.lean)。无限尺度的结论由正文证明。
 
-[§11.27　错开复用](3-11-memory.md#figure) · [§12.128　谱计数](3-12-fold-spectrum.md#actual) · [§12.130　送给全部后代](3-12-fold-copies.md#balanced)
+[§11.27　错开复用](3-11-memory.md#figure) · [§12.128　谱计数](3-12-fold-spectrum.md#actual) · [§12.130　送给全部后代](3-12-fold-copies.md#balanced) · [§11.29　沿筛轮对齐](3-11-align.md#figure)

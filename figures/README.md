@@ -73,6 +73,8 @@
 
 第 11.28 节左图给出一次交汇沿两步 Hénon 映射造成的相反变化，右图按方块边长统计同时触及的比例。运行 <code>python figures/henon-fold.py</code> 可再生成。[图 11.28.1](henon-fold.png) · [绘图程序](henon-fold.py) · [相消例](../chapters/3-11-fold.md#witness) · [整数触及表](../examples/henon_fold_contact.py)
 
+第 11.29 节展示筛轮双命中选出的三个角格及两项总方差同时下降的规则。运行 <code>python figures/henon-align.py</code> 可再生成。[图 11.29.1](henon-align.png) · [绘图程序](henon-align.py) · [逐行读数](../chapters/3-11-align.md#figure) · [区间证书](../examples/henon_align_certificate.py)
+
 在书稿根目录运行以下命令可生成两张中文图。脚本使用 Python 3、NumPy、Matplotlib，图 8 的程序会输出实际计数。重算图 9 的原始 notebook 还使用 SciPy。八份 notebook 保留归档的输入、输出及内核元数据，可直接在书稿目录中打开。
 
 ~~~sh

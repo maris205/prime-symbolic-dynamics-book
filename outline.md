@@ -194,6 +194,8 @@
 
 第 11.28 节逐行给出两个孤立响应完全相消的有限例子，在一对四的设置下测量两端同时触及跳点的机会。另把自然原点的整数计数核对到高度 $2300$。[图 11.28.1](chapters/3-11-fold.md#figure) · [两处变化](chapters/3-11-fold.md#witness) · [四目标对照](chapters/3-11-fold.md#contact) · [自然原点](chapters/3-11-fold.md#origin) · [复算](chapters/3-11-fold.md#run)
 
+第 11.29 节用一次双命中标出同一跳点曲线经过的三个角格，统计七种尺度的对齐机会，并用 Walsh 展开核验有限块总方差。[图 11.29.1](chapters/3-11-align.md#figure) · [位置组](chapters/3-11-align.md#contact) · [整数方差](chapters/3-11-align.md#walsh) · [自然原点](chapters/3-11-align.md#origin) · [复算](chapters/3-11-align.md#run)
+
 ### 第 12 章　谱的可辨识性与长期问题
 
 固定要恢复的读数，在允许的窗口中检验它是否由所选谱观测唯一决定。第十章的一对同谱窗口给出反例，带平移的矩阵元则恢复指定的两点计数。从有限层走向长期增长率需要指定时钟和归一化。自然筛的长期谱与素数误差项的联系仍属开放问题。[第十二章正文](chapters/3-12-spectral-identifiability.md)
@@ -295,6 +297,12 @@
 第 12.127–12.128 节按角格传递方向分开揭示独立输入，证明双端触及稀少时的协方差比较，转回实际二通道计数和三通道高编号组。[两种顺序](chapters/3-12-fold-variance.md#order) · [方差比较](chapters/3-12-fold-variance.md#comparison) · [实际谱](chapters/3-12-fold-spectrum.md#actual) · [三通道](chapters/3-12-fold-spectrum.md#triple)
 
 第 12.129–12.130 节不限制一对一置换的移动距离，按目标与源的响应行数估计未能相消的比例。再把每个源送往一个祖格的全部后代，区分响应总数和实际能相遇的配对数。[任意远配对](chapters/3-12-fold-average.md#average) · [翻转概率](chapters/3-12-fold-average.md#pulse) · [多次复用](chapters/3-12-fold-copies.md#copies) · [全覆盖下界](chapters/3-12-fold-copies.md#balanced)
+
+第 12.131–12.132 节用筛轮命中重数指定面包师映射的分支。证明单行均匀、三个格同时触及的正比例下界，求出分成三项的临界协方差。[分支](chapters/3-12-align-rule.md#baker) · [方向](chapters/3-12-align-rule.md#wheel) · [几何对齐](chapters/3-12-align-kernel.md#contact) · [逐组平方和](chapters/3-12-align-kernel.md#pair) · [临界核](chapters/3-12-align-kernel.md#kernel)
+
+第 12.133–12.134 节按单点和长窗积分分别计算跨层及同层贡献，比较 $512$ 张表，将主例和双源对照转到实际谱。[降幅](chapters/3-12-align-gains.md#parts) · [选择准则](chapters/3-12-align-gains.md#choice) · [两项对照](chapters/3-12-align-gains.md#collapse) · [实际计数](chapters/3-12-align-spectrum.md#actual)
+
+第 12.135–12.136 节先给定源行，再反过来给定目标行，两种条件化分别控制固定延迟的任意置换和仍有独用地址的长记忆扩展。[路径概率](chapters/3-12-align-isolation.md#bits) · [孤立比例](chapters/3-12-align-isolation.md#isolation) · [反查源行](chapters/3-12-align-private.md#private) · [长程复用例](chapters/3-12-align-private.md#example)
 
 ## 核心命题之间的依赖
 
