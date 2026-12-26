@@ -83,6 +83,8 @@
 
 第 11.33 节展示临界偏移的同频符号，四种速度分配的均方误差及混合方差。运行 <code>python figures/henon-twoway.py</code> 生成。[图 11.33.1](henon-twoway.png) · [绘图程序](henon-twoway.py) · [读数说明](../chapters/3-11-twoway.md#controls)
 
+第 11.34 节比较三种组长的均方根指数，并展示主部偏差的周期极限和临界系数优化。运行 <code>python figures/henon-merge.py</code> 生成。[图 11.34.1](henon-merge.png) · [绘图程序](henon-merge.py) · [读数说明](../chapters/3-11-merge.md#figure)
+
 在书稿根目录运行以下命令可生成两张中文图。脚本使用 Python 3、NumPy、Matplotlib，图 8 的程序会输出实际计数。重算图 9 的原始 notebook 还使用 SciPy。八份 notebook 保留归档的输入、输出及内核元数据，可直接在书稿目录中打开。
 
 ~~~sh

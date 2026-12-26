@@ -158,4 +158,6 @@ $$
 
 改变速度分配后，先核对倒速度差之和、加权接合的自伴性及单行角度的边缘分布。给定一部分输入时须重新计算剩余角位的条件分布。两个单独的条件均值都不变时，联合条件均值仍可有正方差。若通过等速配对合并角格，还要检验合并后的最低几阶与主部偏差。[双向反馈](chapters/3-12-twoway-rule.md#input) · [混合方差](chapters/3-12-twoway-bound.md#main) · [返回表的限制](chapters/3-12-twoway-four.md#main) · [等速配对](chapters/3-12-twoway-pairs.md#cancel)
 
+让每个等速组用遍整个角区间，按相邻格的正反顺序折叠，就能使最低谐波随宽度增长。组长达到行号平方根时，取整波动与连续平均的起点偏差同阶。若希望在保持条件均匀的模型中改善指数，窗口中段的组数必须多于平方根量级，还须耦合各组的后续相位。[折叠关系](chapters/3-12-merge-fold.md#harmonics) · [两组反馈](chapters/3-12-merge-return.md#moments) · [必要条件](chapters/3-12-merge-irregular.md#scope) · [固定相位检验](chapters/3-12-merge-fixed.md#vary)
+
 原生成元和上述几种离散模型都未给出希尔伯特–波利亚所需的谱。仍待解决的是整轮平均差 $D_z$ 的精确渐近、临界分布的精确维数，以及自然素数窗中同一间距在奇偶序号之间的抵消强度。[两状态历史权重](chapters/3-12-henon-history.md#repeats)在 $p^2,p^3,pq$ 三处均未能给出正确的欧拉系数。仍需说明哪一种返回机制能产生这些系数。最终要独立构造自伴算子及其定义域，并证明谱与全部非平凡零点经 $\rho\mapsto(\rho-\tfrac12)/i$ 变换后的数值和重数相符。

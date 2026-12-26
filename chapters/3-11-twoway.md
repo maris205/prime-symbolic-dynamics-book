@@ -91,4 +91,4 @@ lean lean/TwoWayReturn.lean
 
 两份计数程序使用 Python 3.10 或更新版本及 NumPy，绘图另用 Matplotlib 和中文字体。请保留断言。[基本反馈](../examples/henon_two_way.py) · [等速配对](../examples/henon_two_way_pairs.py) · [局部表及常数](../examples/henon_two_way_checks.py) · [绘图程序](../figures/henon-twoway.py) · [有限代数的 Lean 验证](../lean/TwoWayReturn.lean)
 
-[§11.32　同源对照](3-11-common.md#figure) · [§12.160　构造](3-12-twoway-rule.md#input) · [§12.167　合并角格](3-12-twoway-pairs.md#cancel)
+[§11.32　同源对照](3-11-common.md#figure) · [§12.160　构造](3-12-twoway-rule.md#input) · [§12.167　合并角格](3-12-twoway-pairs.md#cancel) · [§11.34　组长增长](3-11-merge.md#figure)

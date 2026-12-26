@@ -204,6 +204,8 @@
 
 第 11.33 节用相同角字比较原行速度、仅重排、双向反馈与等速配对，区分方差和主部偏差。[图 11.33.1](chapters/3-11-twoway.md#figure) · [混合投影](chapters/3-11-twoway.md#pairs) · [整数复算](chapters/3-11-twoway.md#run)
 
+第 11.34 节比较三种增长指数，叠加起点偏差的极限波形，再比较独立相位与两组反馈的临界常数。[图 11.34.1](chapters/3-11-merge.md#figure) · [波形复算](chapters/3-11-merge.md#profile) · [临界优化](chapters/3-11-merge.md#optimum)
+
 ### 第 12 章　谱的可辨识性与长期问题
 
 固定要恢复的读数，在允许的窗口中检验它是否由所选谱观测唯一决定。第十章的一对同谱窗口给出反例，带平移的矩阵元则恢复指定的两点计数。从有限层走向长期增长率需要指定时钟和归一化。自然筛的长期谱与素数误差项的联系仍属开放问题。[第十二章正文](chapters/3-12-spectral-identifiability.md)
@@ -325,6 +327,10 @@
 第 12.160–12.164 节构造角位与速度相互作用的八行模型，保留自伴性和角格排列，分离单独观测与联合观测。[构造](chapters/3-12-twoway-rule.md#speed) · [共孔边](chapters/3-12-twoway-operator.md#edges) · [精确分解](chapters/3-12-twoway-mixed.md#zero) · [频率选择](chapters/3-12-twoway-frequency.md#separation) · [混合下界](chapters/3-12-twoway-bound.md#main)
 
 第 12.165–12.167 节允许各块自行改写第三位，考察四格的间距条件，并构造整族谐波相消的等速对。[强制同号](chapters/3-12-twoway-four.md#tables) · [四格判据](chapters/3-12-twoway-gap.md#main) · [第二谐波](chapters/3-12-twoway-pairs.md#second)
+
+第 12.168–12.171 节把等速组推广到任意宽度。先逐条重排谱标号，再推导速度合并的起点偏差和二进重整化不动点。[精确折叠](chapters/3-12-merge-fold.md#fold) · [跨组反馈](chapters/3-12-merge-return.md#couple) · [偏差估计](chapters/3-12-merge-bias.md#bound) · [极限波形](chapters/3-12-merge-profile.md#shape)
+
+第 12.172–12.175 节计算均方根指数，推广到不规则分组，并在特定宽度下直接处理固定相位。最后求临界宽度的最优比例和位置函数。[幂次分界](chapters/3-12-merge-balance.md#main) · [组数下界](chapters/3-12-merge-irregular.md#main) · [不平均相位](chapters/3-12-merge-fixed.md#main) · [宽度优化](chapters/3-12-merge-optimal.md#width)
 
 ## 核心命题之间的依赖
 

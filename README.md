@@ -61,6 +61,8 @@
 
 **让角度选择速度，速度再决定下一角位，会发生什么？** 八行反馈使首字和第三位各自的投影严格归零。三个混合观测仍分别留下四次根波动。等速配对能消去连续角格响应中所有四倍阶，第二谐波仍有下界。[图与四种对照](chapters/3-11-twoway.md#figure) · [反馈律](chapters/3-12-twoway-rule.md#input) · [自伴实现](chapters/3-12-twoway-operator.md#operator) · [同频相加](chapters/3-12-twoway-four.md#tables) · [消去四倍阶](chapters/3-12-twoway-pairs.md#cancel)
 
+**等速组随筛层增长，能否突破四次根？** 正反交替的角格把最低保留谐波推到组长。组越大，越多速度支同时越过计数起点。两组反馈下，平方根组长使总均方根指数最小。对两种优化宽度，即使完全固定组相位，也有四次根下界。[图与复算](chapters/3-11-merge.md#figure) · [逐条折叠](chapters/3-12-merge-fold.md#fold) · [重整化波形](chapters/3-12-merge-profile.md#rg) · [任意组长](chapters/3-12-merge-irregular.md#main) · [固定相位](chapters/3-12-merge-fixed.md#main) · [最优宽度](chapters/3-12-merge-optimal.md#width)
+
 **先读[全书主线与核心假设](framework.md)。** 其中用同一个模 30 的例子串起筛词、层间更新和谱读数，并列出把模型用于真实素数所需的额外估计。各章内容、原论文出处和图表另有索引。[全书大纲](outline.md) · [原论文对照](source-audit.md) · [图录与绘图代码](figures/README.md)
 
 | 篇 | 章节 | 从这里读各章 |
