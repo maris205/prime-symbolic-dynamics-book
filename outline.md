@@ -192,6 +192,8 @@
 
 第 11.27 节把等待层数和逐项方差降幅并排画出。用路径约束和距离公式分别计算所有两行联合概率的修正，核对自然原点的三列参考计数，给出延迟无穷和的区间。[图 11.27.1](chapters/3-11-memory.md#figure) · [矩阵核验](chapters/3-11-memory.md#matrix) · [自然原点](chapters/3-11-memory.md#origin) · [区间和复算](chapters/3-11-memory.md#run)
 
+第 11.28 节逐行给出两个孤立响应完全相消的有限例子，在一对四的设置下测量两端同时触及跳点的机会。另把自然原点的整数计数核对到高度 $2300$。[图 11.28.1](chapters/3-11-fold.md#figure) · [两处变化](chapters/3-11-fold.md#witness) · [四目标对照](chapters/3-11-fold.md#contact) · [自然原点](chapters/3-11-fold.md#origin) · [复算](chapters/3-11-fold.md#run)
+
 ### 第 12 章　谱的可辨识性与长期问题
 
 固定要恢复的读数，在允许的窗口中检验它是否由所选谱观测唯一决定。第十章的一对同谱窗口给出反例，带平移的矩阵元则恢复指定的两点计数。从有限层走向长期增长率需要指定时钟和归一化。自然筛的长期谱与素数误差项的联系仍属开放问题。[第十二章正文](chapters/3-12-spectral-identifiability.md)
@@ -288,6 +290,12 @@
 
 第 12.122–12.124 节不再要求各行同时重置。先留下能翻转读数的配对，再按需查询更晚的方向，最后直接截断角格，分别处理单次、重复和多个输入共同影响一次返回的规则。[单次复用](chapters/3-12-memory-barrier.md#barrier) · [按需取位](chapters/3-12-memory-tail.md#defer) · [作用范围](chapters/3-12-memory-cone.md#cone) · [截断](chapters/3-12-memory-cone.md#cut) · [下一步](chapters/3-12-memory-cone.md#meaning)
 
+第 12.125–12.126 节把保面积 Hénon 演化作用到位置和角格高位。用祖格奇偶保证单行均匀，给出同层正交失效的例子，再从有限步多项式的次数控制两端同时触及跳点的数量。[旧模型的坐标](chapters/3-12-fold-rule.md#henon) · [非局部配对](chapters/3-12-fold-rule.md#match) · [同层反例](chapters/3-12-fold-rule.md#cycle) · [网格重数](chapters/3-12-fold-contact.md#fold) · [触及估计](chapters/3-12-fold-contact.md#touch)
+
+第 12.127–12.128 节按角格传递方向分开揭示独立输入，证明双端触及稀少时的协方差比较，转回实际二通道计数和三通道高编号组。[两种顺序](chapters/3-12-fold-variance.md#order) · [方差比较](chapters/3-12-fold-variance.md#comparison) · [实际谱](chapters/3-12-fold-spectrum.md#actual) · [三通道](chapters/3-12-fold-spectrum.md#triple)
+
+第 12.129–12.130 节不限制一对一置换的移动距离，按目标与源的响应行数估计未能相消的比例。再把每个源送往一个祖格的全部后代，区分响应总数和实际能相遇的配对数。[任意远配对](chapters/3-12-fold-average.md#average) · [翻转概率](chapters/3-12-fold-average.md#pulse) · [多次复用](chapters/3-12-fold-copies.md#copies) · [全覆盖下界](chapters/3-12-fold-copies.md#balanced)
+
 ## 核心命题之间的依赖
 
 | 从已建立的事实出发 | 能推出的结论 | 继续前进所需的证据 |
@@ -312,6 +320,7 @@
 | 保面积剪切、距离矩乘积与任意角格的组合估计 | 一类非自治日程的最优共同降幅、受限跨度下的四次根障碍 | 检验同一轨迹在一个位置块内多次返回的影响 |
 | 筛轮反射、三通道接合、角格前缀 | 同密度驱动可改变反演对称性，固定跨度的重复返回仍有四次根障碍 | 区分单行均匀与给定所有旧位后的均匀 |
 | 四重交汇复用、邻格借位、层组条件均匀 | 负交叉项可同时压低两个方差首项，局部有界层组仍有四次根下界 | 检查各行错开借位且无共同分组的规则 |
-| 错开复用、角路径首次分岔、深层截断 | 每种延迟可有负贡献，独立源位向局部奇格传播仍有四次根下界 | 改变角格作用范围或允许回到源格，另行检验自然原点 |
+| 错开复用、角路径首次分岔、深层截断 | 每种延迟可有负贡献，独立源位向局部奇格传播仍有四次根下界 | 改变角格作用范围或允许回到源格 |
+| 非局部保面积返回、折叠重数与响应行数 | 远处的孤立响应可以相消，两步 Hénon 返回仍保留四次根波动 | 增加相遇机会并检验符号与幅度，另行检验自然原点 |
 
 **选读专题。** 若要进一步研究真素数对，可固定筛深和窗长，计算模 3 分支有符号差在整轮平移下的均方，再与自然平方窗中的读数比较。它是跨篇的一个具体应用，各章的基本定律可以独立阅读。[第五章的同端点公式](chapters/2-5-exclusive-pair-history.md#mod3-endpoint) · [第十章的投影与平移](chapters/3-10-spectral-model.md#mod3-projection)

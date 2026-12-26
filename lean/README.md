@@ -59,11 +59,13 @@ lean SieveReversal.lean
 lean HenonTiles.lean
 lean CrossLayer.lean
 lean DelayMatching.lean
+lean HenonFold.lean
 lean EndpointSpectrum.lean
 ~~~
 
 | 正文位置 | Lean 声明 | 已检查的数学命题 |
 |---|---|---|
+| 第 11.28、12.125 节的非局部返回 | <code>HenonFold.target_parent</code>、<code>target_unique</code>、<code>drive_inverse</code>、<code>orbit4</code>、<code>row_counts</code>、<code>cancellation</code> | 祖格、延迟、任意有限步可逆及给定方向下的四行计数与完全相消。[Lean 文件](HenonFold.lean) · [地址](../chapters/3-12-fold-rule.md#match) · [算例](../chapters/3-11-fold.md#witness) |
 | 第 12.119–12.120 节的错开复用 | <code>DelayMatching.target_unique</code>、<code>link_unique</code>、<code>path_distinct</code>、<code>uniform_rank</code>、<code>distance_sum</code> | 角格字、单路径输入、两路径的连接限制、等概率计数与整数距离求和。[Lean 文件](DelayMatching.lean) · [匹配](../chapters/3-12-memory-rule.md#match) · [距离](../chapters/3-12-memory-kernel.md#kernel) |
 | 第 12.114–12.115 节的两层共用 | <code>CrossLayer.checkerboard</code>、<code>rank_permutation</code>、<code>mixed_uniform</code>、<code>packet_energy</code>、<code>negative_example</code> | 四行置换、平衡条件、邻格供位的均匀性、整数能量等式与相消例。渐近常数及下界见书面证明。[Lean 文件](CrossLayer.lean) · [四行](../chapters/3-12-cross-fair.md#example) · [借位](../chapters/3-12-cross-rule.md#borrow) |
 | 第 6.21 节的两种筛词 | <code>SieveReversal.same_counts</code>、<code>support_plus</code>、<code>support_minus</code>、<code>cuts_plus</code>、<code>cuts_minus</code> | 模 3、5、7 局部计数，整轮 105 的脉冲与反射切口。[Lean 文件](SieveReversal.lean) · [筛词](../chapters/2-6-henon-reversal.md#pair) |

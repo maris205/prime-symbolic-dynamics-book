@@ -87,4 +87,4 @@ lean DelayMatching.lean
 
 Lean 核验配对编码、路径输入不重复、单路径的等概率计数和原块距离求和的整数版。协方差极限、实际谱转移和反集中下界使用书面证明。
 
-[§11.26　两层相消](3-11-cross.md#figure) · [§12.121　实际谱](3-12-memory-spectrum.md#actual) · [§12.124　同时读取许多旧位](3-12-memory-cone.md#cone)
+[§11.26　两层相消](3-11-cross.md#figure) · [§12.121　实际谱](3-12-memory-spectrum.md#actual) · [§12.124　同时读取许多旧位](3-12-memory-cone.md#cone) · [§11.28　非局部相消](3-11-fold.md#figure)

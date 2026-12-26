@@ -49,6 +49,8 @@
 
 **取消同步重置，让不同位置隔不同层数再用同一次交汇，能否继续相消？** 令第 $p$ 个位置块等待 $1+v_2(p+1)$ 层，把旧方向交给兄弟格的后代。同一路径只会遇到配对的一端，所以单行仍然均匀。向前一个位置块反向传递时，每个固定延迟对二通道的两种方差首项都有负贡献。累加全部延迟，单点方差下降约 $0.1570\%$，长窗积分方差下降约 $4.9767\%$。两列降幅都可求和。即使后续方向能同时读取许多旧位，在独立源位与局部传播等条件下仍有四次根下界。[延迟图](chapters/3-11-memory.md#figure) · [单行公平](chapters/3-12-memory-rule.md#match) · [衰减律](chapters/3-12-memory-kernel.md#cost) · [实际谱](chapters/3-12-memory-spectrum.md#actual) · [翻转一位](chapters/3-12-memory-barrier.md#pivots) · [多次复用](chapters/3-12-memory-tail.md#many) · [多输入下界](chapters/3-12-memory-cone.md#cone)
 
+**非局部的 Hénon 返回能让孤立响应找到伙伴吗？** 能。在一个 $1024$ 行的参考表中，翻转同一次交汇，第 $1346$ 行多一条，第 $1875$ 行少一条，整块计数不变。但将位置和角格高位一起折叠时，源、目标两端都能影响读数的配对太少。两步规则在二通道实际谱上的单点和长窗积分方差首项都回到独立基准。即使按角格宽度给每个源补足全部后代，在规定的非局部配对中仍有四次根下界。[相消例和对照图](chapters/3-11-fold.md#figure) · [格点规则](chapters/3-12-fold-rule.md#match) · [折叠重数](chapters/3-12-fold-contact.md#fold) · [方差比较](chapters/3-12-fold-variance.md#comparison) · [实际谱](chapters/3-12-fold-spectrum.md#actual) · [任意远配对](chapters/3-12-fold-average.md#average) · [全部后代](chapters/3-12-fold-copies.md#balanced)
+
 **先读[全书主线与核心假设](framework.md)。** 其中用同一个模 30 的例子串起筛词、层间更新和谱读数，并列出把模型用于真实素数所需的额外估计。各章内容、原论文出处和图表另有索引。[全书大纲](outline.md) · [原论文对照](source-audit.md) · [图录与绘图代码](figures/README.md)
 
 | 篇 | 章节 | 从这里读各章 |
