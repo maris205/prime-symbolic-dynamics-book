@@ -188,6 +188,8 @@
 
 第 11.25 节检查两套三阶酉矩阵在全部 $105$ 个切口的方向差，枚举两种格点运动的循环，再对自然原点逐行核验 $512$ 个高度的二通道参考计数。[图 11.25.1](chapters/3-11-henon-tiles.md#drive) · [整数证书](chapters/3-11-henon-tiles.md#certificate) · [循环](chapters/3-11-henon-tiles.md#grid) · [原点](chapters/3-11-henon-tiles.md#origin)
 
+第 11.26 节画出四行完全相消的四种排列，穷举邻格借位的 $256$ 条路径，逐项核对协方差矩阵。另在自然原点比较三列计数，用有理区间核验两种方差降幅。[图 11.26.1](chapters/3-11-cross.md#figure) · [有限矩阵](chapters/3-11-cross.md#finite) · [自然原点](chapters/3-11-cross.md#origin) · [复算](chapters/3-11-cross.md#run)
+
 ### 第 12 章　谱的可辨识性与长期问题
 
 固定要恢复的读数，在允许的窗口中检验它是否由所选谱观测唯一决定。第十章的一对同谱窗口给出反例，带平移的矩阵元则恢复指定的两点计数。从有限层走向长期增长率需要指定时钟和归一化。自然筛的长期谱与素数误差项的联系仍属开放问题。[第十二章正文](chapters/3-12-spectral-identifiability.md)
@@ -276,6 +278,10 @@
 
 第 12.112–12.113 节用前缀排斥找出孤立响应，再由倒速度截断和至多六次的边界行列式控制低速组。二通道交换及固定三通道矩阵在规定跨度内均有单点反集中下界。[前缀排斥](chapters/3-12-tile-isolation.md#prefix) · [临界层](chapters/3-12-tile-isolation.md#isolated) · [实际谱定理](chapters/3-12-tile-spectrum.md#actual) · [小组号的处理](chapters/3-12-tile-spectrum.md#polynomial)
 
+第 12.114–12.116 节从四重交汇精确读取公平方向，刻画同格的两层分配。向相邻父格借位可在保持两层各自协方差的同时改变跨层项。由两种宽度的三角折线求交叉积分，算出单点和长窗积分的方差首项。[均匀条件](chapters/3-12-cross-fair.md#four) · [两种借位](chapters/3-12-cross-rule.md#borrow) · [交叉核](chapters/3-12-cross-kernel.md#kernel) · [折中比例](chapters/3-12-cross-kernel.md#optimum)
+
+第 12.117–12.118 节将交叉核的两个降幅传到二通道实际计数，计算三通道高编号组的单点修正。再允许多层同时借位，利用层组边界上的条件均匀和孤立行给出实际计数的反集中下界。[二通道](chapters/3-12-cross-spectrum.md#actual) · [三通道](chapters/3-12-cross-spectrum.md#triple) · [宽度与下界](chapters/3-12-cross-barrier.md#barrier) · [孤立行](chapters/3-12-cross-barrier.md#isolation) · [区间概率](chapters/3-12-cross-barrier.md#chain) · [必要层数](chapters/3-12-cross-barrier.md#depth) · [不重试的代价](chapters/3-12-cross-barrier.md#retry)
+
 ## 核心命题之间的依赖
 
 | 从已建立的事实出发 | 能推出的结论 | 继续前进所需的证据 |
@@ -298,6 +304,7 @@
 | 共享交汇、两组距离矩与方向选择 | 两位历史的唯一共同改进、远距复用的限制、有限与连续最优规则 | 比较沿位置和沿角格共享的共同结构 |
 | 位置配对的两层修正、孤立响应及有条件的正态近似 | 临界核恒等式、平衡表的分类与增长分组的四次根障碍 | 考察共享轨迹上的角格如何随位置移动 |
 | 保面积剪切、距离矩乘积与任意角格的组合估计 | 一类非自治日程的最优共同降幅、受限跨度下的四次根障碍 | 检验同一轨迹在一个位置块内多次返回的影响 |
-| 筛轮反射、三通道接合、角格前缀 | 同密度驱动可改变反演对称性，固定跨度的重复返回仍有四次根障碍 | 估计跨层复用时的相消，另行检验自然原点 |
+| 筛轮反射、三通道接合、角格前缀 | 同密度驱动可改变反演对称性，固定跨度的重复返回仍有四次根障碍 | 区分单行均匀与给定所有旧位后的均匀 |
+| 四重交汇复用、邻格借位、层组条件均匀 | 负交叉项可同时压低两个方差首项，局部有界层组仍有四次根下界 | 检查各行错开借位且无共同分组的规则，另行检验自然原点 |
 
 **选读专题。** 若要进一步研究真素数对，可固定筛深和窗长，计算模 3 分支有符号差在整轮平移下的均方，再与自然平方窗中的读数比较。它是跨篇的一个具体应用，各章的基本定律可以独立阅读。[第五章的同端点公式](chapters/2-5-exclusive-pair-history.md#mod3-endpoint) · [第十章的投影与平移](chapters/3-10-spectral-model.md#mod3-projection)

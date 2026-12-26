@@ -89,4 +89,4 @@ lean HenonTiles.lean
 
 两份 Lean 文件覆盖有限筛和离散结构。三阶矩阵的区间误差在本节第二部分证明。[实际算子的下界](3-12-tile-spectrum.md#actual)还要用条件概率与传递矩阵，不能从这张自然原点表推得。
 
-[§11.24　剪切轨迹](3-11-shear.md#figure) · [§12.110　循环取位](3-12-henon-tiles.md#rule) · [§12.111　实际边界](3-12-henon-unitary.md#operator)
+[§11.24　剪切轨迹](3-11-shear.md#figure) · [§12.110　循环取位](3-12-henon-tiles.md#rule) · [§12.111　实际边界](3-12-henon-unitary.md#operator) · [§11.26　跨层相消](3-11-cross.md#figure)

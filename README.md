@@ -45,6 +45,8 @@
 
 **保持每层筛除数不变，能否用筛词的次序改变边界对称性？** 两种四格 AND 在每个奇素数上排除相同数量的余类。到模 $105$ 时，连四段间距都相同，只有一种次序允许回文。把这一轮驱动的 Hénon 分裂演化接入三条速度通道，另一种次序能排除所有二通道酉返回都保留的一类反演对称。带组号的实际谱能区分这两种安排，却无法区分同一轮的正放和倒放。去掉组号后，允许一条轨道在同一位置块内多次返回，固定跨度下的典型筛图仍有四次根波动。[反射判据](chapters/2-6-henon-reversal.md#reflection) · [105 个切口的图](chapters/3-11-henon-tiles.md#drive) · [二维循环](chapters/3-12-henon-tiles.md#cycles) · [三通道边界](chapters/3-12-henon-unitary.md#test) · [计数前两项](chapters/3-12-henon-unitary.md#operator) · [反序等谱](chapters/3-12-henon-unitary.md#reverse) · [孤立响应](chapters/3-12-tile-isolation.md#isolated) · [实际谱下界](chapters/3-12-tile-spectrum.md#actual)
 
+**同一次多重筛除能让两层的误差相消吗？** 四行就能做到。每行落在四个角格的概率都相同，粗层与细层计数的协方差却是 $-1/8$，合计方差为零。把粗层方向借给相邻父格，负交叉项还能保留到二通道实际谱。在两种借位规则的最佳折中下，单点与长窗积分的方差首项比独立交换都低约 $0.5392\%$。但只要每隔有界层数就恢复对全部过去的条件均匀，且位置和角格的依赖范围有界，Haar 典型筛图仍有四次根波动。[图和复算](chapters/3-11-cross.md#figure) · [四行相消](chapters/3-12-cross-fair.md#example) · [邻格借位](chapters/3-12-cross-rule.md#borrow) · [降幅的精确式](chapters/3-12-cross-kernel.md#constants) · [实际谱](chapters/3-12-cross-spectrum.md#actual) · [多层下界](chapters/3-12-cross-barrier.md#barrier)
+
 **先读[全书主线与核心假设](framework.md)。** 其中用同一个模 30 的例子串起筛词、层间更新和谱读数，并列出把模型用于真实素数所需的额外估计。各章内容、原论文出处和图表另有索引。[全书大纲](outline.md) · [原论文对照](source-audit.md) · [图录与绘图代码](figures/README.md)
 
 | 篇 | 章节 | 从这里读各章 |

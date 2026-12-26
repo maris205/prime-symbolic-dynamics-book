@@ -67,6 +67,8 @@
 
 第 11.25 节用两张筛轮和全部切口的方向差比较两个同密度日程。运行 <code>python figures/henon-tiles.py</code> 可再生成。[图 11.25.1](henon-tiles.png) · [绘图程序](henon-tiles.py) · [图解](../chapters/3-11-henon-tiles.md#drive) · [整数证书](../examples/henon_drive.py)
 
+第 11.26 节左图逐行展示四种角秩排列和相反的两层增量，右图比较两种借位规则混用时的单点与长窗积分方差降幅。运行 <code>python figures/cross-layer.py</code> 可再生成。[图 11.26.1](cross-layer.png) · [绘图程序](cross-layer.py) · [图解](../chapters/3-11-cross.md#figure) · [有理区间](../examples/henon_cross_certificate.py)
+
 在书稿根目录运行以下命令可生成两张中文图。脚本使用 Python 3、NumPy、Matplotlib，图 8 的程序会输出实际计数。重算图 9 的原始 notebook 还使用 SciPy。八份 notebook 保留归档的输入、输出及内核元数据，可直接在书稿目录中打开。
 
 ~~~sh
