@@ -69,6 +69,8 @@
 
 第 11.26 节左图逐行展示四种角秩排列和相反的两层增量，右图比较两种借位规则混用时的单点与长窗积分方差降幅。运行 <code>python figures/cross-layer.py</code> 可再生成。[图 11.26.1](cross-layer.png) · [绘图程序](cross-layer.py) · [图解](../chapters/3-11-cross.md#figure) · [有理区间](../examples/henon_cross_certificate.py)
 
+第 11.27 节左图用位置号给出每个源位的等待层数，右图展示前块反向复用在不同延迟下的方差降幅。运行 <code>python figures/delayed-returns.py</code> 可再生成。[图 11.27.1](delayed-returns.png) · [绘图程序](delayed-returns.py) · [图解](../chapters/3-11-memory.md#figure) · [无穷和区间](../examples/henon_memory_certificate.py)
+
 在书稿根目录运行以下命令可生成两张中文图。脚本使用 Python 3、NumPy、Matplotlib，图 8 的程序会输出实际计数。重算图 9 的原始 notebook 还使用 SciPy。八份 notebook 保留归档的输入、输出及内核元数据，可直接在书稿目录中打开。
 
 ~~~sh

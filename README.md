@@ -47,6 +47,8 @@
 
 **同一次多重筛除能让两层的误差相消吗？** 四行就能做到。每行落在四个角格的概率都相同，粗层与细层计数的协方差却是 $-1/8$，合计方差为零。把粗层方向借给相邻父格，负交叉项还能保留到二通道实际谱。在两种借位规则的最佳折中下，单点与长窗积分的方差首项比独立交换都低约 $0.5392\%$。但只要每隔有界层数就恢复对全部过去的条件均匀，且位置和角格的依赖范围有界，Haar 典型筛图仍有四次根波动。[图和复算](chapters/3-11-cross.md#figure) · [四行相消](chapters/3-12-cross-fair.md#example) · [邻格借位](chapters/3-12-cross-rule.md#borrow) · [降幅的精确式](chapters/3-12-cross-kernel.md#constants) · [实际谱](chapters/3-12-cross-spectrum.md#actual) · [多层下界](chapters/3-12-cross-barrier.md#barrier)
 
+**取消同步重置，让不同位置隔不同层数再用同一次交汇，能否继续相消？** 令第 $p$ 个位置块等待 $1+v_2(p+1)$ 层，把旧方向交给兄弟格的后代。同一路径只会遇到配对的一端，所以单行仍然均匀。向前一个位置块反向传递时，每个固定延迟对二通道的两种方差首项都有负贡献。累加全部延迟，单点方差下降约 $0.1570\%$，长窗积分方差下降约 $4.9767\%$。两列降幅都可求和。即使后续方向能同时读取许多旧位，在独立源位与局部传播等条件下仍有四次根下界。[延迟图](chapters/3-11-memory.md#figure) · [单行公平](chapters/3-12-memory-rule.md#match) · [衰减律](chapters/3-12-memory-kernel.md#cost) · [实际谱](chapters/3-12-memory-spectrum.md#actual) · [翻转一位](chapters/3-12-memory-barrier.md#pivots) · [多次复用](chapters/3-12-memory-tail.md#many) · [多输入下界](chapters/3-12-memory-cone.md#cone)
+
 **先读[全书主线与核心假设](framework.md)。** 其中用同一个模 30 的例子串起筛词、层间更新和谱读数，并列出把模型用于真实素数所需的额外估计。各章内容、原论文出处和图表另有索引。[全书大纲](outline.md) · [原论文对照](source-audit.md) · [图录与绘图代码](figures/README.md)
 
 | 篇 | 章节 | 从这里读各章 |

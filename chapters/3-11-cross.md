@@ -87,4 +87,4 @@ lean CrossLayer.lean
 
 Lean 核验四行的置换、单行公平、平衡条件和有限能量恒等式。跨层核、实际谱极限与多层下界由正文证明。上述有限检验没有判定自然原点的无穷渐近行为。
 
-[§11.25　筛轮方向差](3-11-henon-tiles.md#drive) · [§12.117　实际谱](3-12-cross-spectrum.md#actual) · [§12.118　多层耦合的限制](3-12-cross-barrier.md#barrier)
+[§11.25　筛轮方向差](3-11-henon-tiles.md#drive) · [§12.117　实际谱](3-12-cross-spectrum.md#actual) · [§12.118　多层耦合的限制](3-12-cross-barrier.md#barrier) · [§11.27　延迟与方差](3-11-memory.md#figure)

@@ -190,6 +190,8 @@
 
 第 11.26 节画出四行完全相消的四种排列，穷举邻格借位的 $256$ 条路径，逐项核对协方差矩阵。另在自然原点比较三列计数，用有理区间核验两种方差降幅。[图 11.26.1](chapters/3-11-cross.md#figure) · [有限矩阵](chapters/3-11-cross.md#finite) · [自然原点](chapters/3-11-cross.md#origin) · [复算](chapters/3-11-cross.md#run)
 
+第 11.27 节把等待层数和逐项方差降幅并排画出。用路径约束和距离公式分别计算所有两行联合概率的修正，核对自然原点的三列参考计数，给出延迟无穷和的区间。[图 11.27.1](chapters/3-11-memory.md#figure) · [矩阵核验](chapters/3-11-memory.md#matrix) · [自然原点](chapters/3-11-memory.md#origin) · [区间和复算](chapters/3-11-memory.md#run)
+
 ### 第 12 章　谱的可辨识性与长期问题
 
 固定要恢复的读数，在允许的窗口中检验它是否由所选谱观测唯一决定。第十章的一对同谱窗口给出反例，带平移的矩阵元则恢复指定的两点计数。从有限层走向长期增长率需要指定时钟和归一化。自然筛的长期谱与素数误差项的联系仍属开放问题。[第十二章正文](chapters/3-12-spectral-identifiability.md)
@@ -282,6 +284,10 @@
 
 第 12.117–12.118 节将交叉核的两个降幅传到二通道实际计数，计算三通道高编号组的单点修正。再允许多层同时借位，利用层组边界上的条件均匀和孤立行给出实际计数的反集中下界。[二通道](chapters/3-12-cross-spectrum.md#actual) · [三通道](chapters/3-12-cross-spectrum.md#triple) · [宽度与下界](chapters/3-12-cross-barrier.md#barrier) · [孤立行](chapters/3-12-cross-barrier.md#isolation) · [区间概率](chapters/3-12-cross-barrier.md#chain) · [必要层数](chapters/3-12-cross-barrier.md#depth) · [不重试的代价](chapters/3-12-cross-barrier.md#retry)
 
+第 12.119–12.121 节由位置号决定等待层数，用角格字的首次分岔证明单行均匀和二阶分解。计算两种错开复用规则的方差首项、衰减与无穷和，再用逆角格次序控制四阶矩，转到实际谱。[配对](chapters/3-12-memory-rule.md#match) · [路径](chapters/3-12-memory-rule.md#pair) · [协方差核](chapters/3-12-memory-kernel.md#kernel) · [两个符号](chapters/3-12-memory-kernel.md#cost) · [揭示次序](chapters/3-12-memory-spectrum.md#moments) · [实际谱](chapters/3-12-memory-spectrum.md#actual)
+
+第 12.122–12.124 节不再要求各行同时重置。先留下能翻转读数的配对，再按需查询更晚的方向，最后直接截断角格，分别处理单次、重复和多个输入共同影响一次返回的规则。[单次复用](chapters/3-12-memory-barrier.md#barrier) · [按需取位](chapters/3-12-memory-tail.md#defer) · [作用范围](chapters/3-12-memory-cone.md#cone) · [截断](chapters/3-12-memory-cone.md#cut) · [下一步](chapters/3-12-memory-cone.md#meaning)
+
 ## 核心命题之间的依赖
 
 | 从已建立的事实出发 | 能推出的结论 | 继续前进所需的证据 |
@@ -305,6 +311,7 @@
 | 位置配对的两层修正、孤立响应及有条件的正态近似 | 临界核恒等式、平衡表的分类与增长分组的四次根障碍 | 考察共享轨迹上的角格如何随位置移动 |
 | 保面积剪切、距离矩乘积与任意角格的组合估计 | 一类非自治日程的最优共同降幅、受限跨度下的四次根障碍 | 检验同一轨迹在一个位置块内多次返回的影响 |
 | 筛轮反射、三通道接合、角格前缀 | 同密度驱动可改变反演对称性，固定跨度的重复返回仍有四次根障碍 | 区分单行均匀与给定所有旧位后的均匀 |
-| 四重交汇复用、邻格借位、层组条件均匀 | 负交叉项可同时压低两个方差首项，局部有界层组仍有四次根下界 | 检查各行错开借位且无共同分组的规则，另行检验自然原点 |
+| 四重交汇复用、邻格借位、层组条件均匀 | 负交叉项可同时压低两个方差首项，局部有界层组仍有四次根下界 | 检查各行错开借位且无共同分组的规则 |
+| 错开复用、角路径首次分岔、深层截断 | 每种延迟可有负贡献，独立源位向局部奇格传播仍有四次根下界 | 改变角格作用范围或允许回到源格，另行检验自然原点 |
 
 **选读专题。** 若要进一步研究真素数对，可固定筛深和窗长，计算模 3 分支有符号差在整轮平移下的均方，再与自然平方窗中的读数比较。它是跨篇的一个具体应用，各章的基本定律可以独立阅读。[第五章的同端点公式](chapters/2-5-exclusive-pair-history.md#mod3-endpoint) · [第十章的投影与平移](chapters/3-10-spectral-model.md#mod3-projection)
