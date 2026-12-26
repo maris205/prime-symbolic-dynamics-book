@@ -154,6 +154,6 @@ $$
 
 将全部预留交汇位按块作异或，再将各块的结果累积成公共串。三角递推保证单行均匀，同时允许一条路径恢复其他行同深度的路径。新的障碍出现在第一位。若固定速度和掩码后公共串仍公平独立，相邻反号足以控制高次谐波，逐行检验再合并就得到计数方差下界。即使一切固定前缀的平方根相位投影在正紧频段上一致消失，该下界仍在。[有限对照](chapters/3-11-full.md#figure) · [三角递推](chapters/3-12-full-path.md#entropy) · [位对消去](chapters/3-12-full-pairs.md#uniform) · [适用范围](chapters/3-12-full-energy.md#scope)
 
-允许在半组处留下两种选择，就能让不同重数的行读取不同的公平位，同时在组末恢复整个公共字。接下来要观察首个公共字所有条件均值的方差。保持零字的表可用同一个事件检验。若只按零次、一次、两次命中选两位表，三种符号的投影涵盖全部置换。允许行号高位决定平移后，各固定前缀的紧频段投影可以同时消失。剩下的问题是能否在速度与角度同源时，把按行分离谐波的方法用于这种随位置变化的平移。[路径选择数](chapters/3-12-grouped-rule.md#bounded) · [同源速度](chapters/3-12-grouped-trace.md#projection) · [三类选表](chapters/3-12-grouped-all.md#bound) · [逐行频率](chapters/3-12-grouped-local.md#tail) · [候选规则](chapters/3-12-grouped-shift.md#shift)
+允许在半组处留下两种选择，就能让不同重数的行读取不同的公平位，同时在组末恢复整个公共字。接下来要观察首个公共字所有条件均值的方差。保持零字的表可用同一个事件检验。若只按零次、一次、两次命中选两位表，三种符号的投影涵盖全部置换。允许行号高位决定平移后，各固定前缀的紧频段投影可以同时消失。在两位分组中，把同源速度按角格深度逐步加入，再合并不同的行频率，就能证明随位置换表仍留下四次根波动。[路径选择数](chapters/3-12-grouped-rule.md#bounded) · [同源速度](chapters/3-12-grouped-trace.md#projection) · [三类选表](chapters/3-12-grouped-all.md#bound) · [逐行频率](chapters/3-12-grouped-local.md#tail) · [候选规则](chapters/3-12-grouped-shift.md#shift) · [同源的逐层分解](chapters/3-12-common-cut.md#tower) · [扣除逐图均值](chapters/3-12-common-window.md#center)
 
 原生成元和上述几种离散模型都未给出希尔伯特–波利亚所需的谱。仍待解决的是整轮平均差 $D_z$ 的精确渐近、临界分布的精确维数，以及自然素数窗中同一间距在奇偶序号之间的抵消强度。[两状态历史权重](chapters/3-12-henon-history.md#repeats)在 $p^2,p^3,pq$ 三处均未能给出正确的欧拉系数。仍需说明哪一种返回机制能产生这些系数。最终要独立构造自伴算子及其定义域，并证明谱与全部非平凡零点经 $\rho\mapsto(\rho-\tfrac12)/i$ 变换后的数值和重数相符。

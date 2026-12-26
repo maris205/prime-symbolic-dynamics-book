@@ -79,6 +79,8 @@
 
 第 11.31 节比较三种首位读法、任意两位置换的投影证书与首组方差。运行 <code>python figures/henon-grouped.py</code> 生成。[图 11.31.1](henon-grouped.png) · [绘图程序](henon-grouped.py) · [投影证书](../examples/henon_grouped_certificate.py) · [读数说明](../chapters/3-11-grouped.md#figure)
 
+第 11.32 节比较同源与独立重配的局部变化、三个连续倍增窗及渐近振幅界。运行 <code>python figures/henon-common.py</code> 生成。[图 11.32.1](henon-common.png) · [绘图程序](henon-common.py) · [整窗积分](../examples/henon_common_window.py) · [读数说明](../chapters/3-11-common.md#figure)
+
 在书稿根目录运行以下命令可生成两张中文图。脚本使用 Python 3、NumPy、Matplotlib，图 8 的程序会输出实际计数。重算图 9 的原始 notebook 还使用 SciPy。八份 notebook 保留归档的输入、输出及内核元数据，可直接在书稿目录中打开。
 
 ~~~sh

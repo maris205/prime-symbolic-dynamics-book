@@ -57,6 +57,8 @@
 
 **让筛除重数选择首位，能否避开四次根下界？** 零次、一次和两次命中分别读取 $u,v,u\oplus v$。单行均匀，组末唯一解码，半组最多两种选择。统一的首位控制被打破，首组仍可留下波动。在速度与角度同源的模型中，固定宽度的线性变换都有共同零字下界。首组只按三类重数选两位置换时，即使允许平移也有下界。[图与复算](chapters/3-11-grouped.md#figure) · [分组规则](chapters/3-12-grouped-rule.md#rule) · [同源估计](chapters/3-12-grouped-trace.md#cut) · [共同原像](chapters/3-12-grouped-zero.md#anchor) · [有限证书](chapters/3-12-grouped-all.md#certificate) · [随位置平移](chapters/3-12-grouped-shift.md#open)
 
+**同一次筛除同时改变速度和角度，能抵消多少？** 有限参考模型出现局部抵消和放大。对无穷常权链的实际计数，任意允许的两位逐位置置换都有首组方差下界。即使扣除每张图在独立公平输入下的均值，联合均方根仍至少为四次根尺度。[三个整窗的对照](chapters/3-11-common.md#windows) · [保留相关性的分解](chapters/3-12-common-cut.md#tower) · [同源位移界](chapters/3-12-common-drift.md#sum) · [下界与适用范围](chapters/3-12-common-window.md#main)
+
 **先读[全书主线与核心假设](framework.md)。** 其中用同一个模 30 的例子串起筛词、层间更新和谱读数，并列出把模型用于真实素数所需的额外估计。各章内容、原论文出处和图表另有索引。[全书大纲](outline.md) · [原论文对照](source-audit.md) · [图录与绘图代码](figures/README.md)
 
 | 篇 | 章节 | 从这里读各章 |

@@ -200,6 +200,8 @@
 
 第 11.31 节从四行的三张读位表出发，比较自然原点和公共输入平均，核对三种首位方向的方差分解。[图 11.31.1](chapters/3-11-grouped.md#figure) · [自然原点](chapters/3-11-grouped.md#origin) · [联合方差](chapters/3-11-grouped.md#variance) · [适用范围](chapters/3-11-grouped.md#scope)
 
+第 11.32 节固定速度和角度的边缘分布，比较同源与独立重配的首组方差，逐次包住整窗内的全部跳变。[图 11.32.1](chapters/3-11-common.md#figure) · [局部变号](chapters/3-11-common.md#local) · [整窗积分](chapters/3-11-common.md#windows) · [区间验证](chapters/3-11-common.md#check)
+
 ### 第 12 章　谱的可辨识性与长期问题
 
 固定要恢复的读数，在允许的窗口中检验它是否由所选谱观测唯一决定。第十章的一对同谱窗口给出反例，带平移的矩阵元则恢复指定的两点计数。从有限层走向长期增长率需要指定时钟和归一化。自然筛的长期谱与素数误差项的联系仍属开放问题。[第十二章正文](chapters/3-12-spectral-identifiability.md)
@@ -314,7 +316,9 @@
 
 第 12.148–12.151 节用筛除重数选择可逆变换，在路径间留下有界选择。按谐波截断素数层，得到同源速度的扰动界，分别处理公共零字与任意两位置换。[分组规则](chapters/3-12-grouped-rule.md#rule) · [截层](chapters/3-12-grouped-trace.md#cut) · [共同原像](chapters/3-12-grouped-zero.md#resonance) · [有限证书](chapters/3-12-grouped-all.md#certificate)
 
-第 12.152–12.154 节放宽为逐位置选表，分离首个公共字的全部谐波，给出固定速度的联合下界和一个同源速度下的待检验模型。[向量尾界](chapters/3-12-grouped-local.md#tail) · [目标谐波](chapters/3-12-grouped-separate.md#power) · [可数例外](chapters/3-12-grouped-separate.md#generic) · [位置平移](chapters/3-12-grouped-shift.md#uniform)
+第 12.152–12.154 节放宽为逐位置选表，分离首个公共字的全部谐波，给出固定速度的联合下界和一个同源速度下的位置平移模型。[向量尾界](chapters/3-12-grouped-local.md#tail) · [目标谐波](chapters/3-12-grouped-separate.md#power) · [可数例外](chapters/3-12-grouped-separate.md#generic) · [位置平移](chapters/3-12-grouped-shift.md#uniform)
+
+第 12.155–12.159 节解决两位逐位置置换在速度与角度同源时的下界问题。先按公共字截层，再按行检验第一谐波，最后回到实际计数。[条件角格](chapters/3-12-common-cut.md#model) · [尾界](chapters/3-12-common-tail.md#tails) · [频率格](chapters/3-12-common-grid.md#grid) · [同源位移](chapters/3-12-common-drift.md#sum) · [首组方差](chapters/3-12-common-window.md#main) · [扣除均值](chapters/3-12-common-window.md#center)
 
 ## 核心命题之间的依赖
 

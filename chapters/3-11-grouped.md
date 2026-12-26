@@ -76,7 +76,7 @@ $$
 | 同一张筛图给出速度与公共串，组宽固定 | 若首组各表把同一个字送到零，首组均方根至少为四次根尺度。包括全部线性表 | [定理 12.379](3-12-grouped-zero.md#resonance) |
 | 同源，首组只按三类重数选两位置换 | 允许仿射平移。至少一个固定字符留下信号 | [定理 12.381](3-12-grouped-all.md#bound) |
 | 给定速度与表后，输入仍独立公平 | 在指定速度条件下，每个位置换表仍有首组下界。无位移时允许任意固定组宽 | [定理 12.384](3-12-grouped-separate.md#power) |
-| 同源，按行号位对再作平移 | 紧频段上的有限前缀投影一致趋零。非零耦合下首组高度均方的下界尚未确定 | [定理 12.387 及问题](3-12-grouped-shift.md#open) |
+| 同源，按行号位对再作平移 | 紧频段上的有限前缀投影一致趋零。非零耦合下三个方向各有首组均方下界 | [定理 12.387](3-12-grouped-shift.md#uniform) 与 [定理 12.395](3-12-common-window.md#main) |
 
 这里的理论下界都涉及连续高度窗和相应的概率平均。单独指定自然原点不在这些概率下界的保证之内。
 
@@ -95,4 +95,4 @@ lean lean/GroupedReturn.lean
 
 [枚举与计数](../examples/henon_grouped.py)按整数门槛累计每个输入字的计数，在自然原点另按逐条谱线进入的首个整数高度核对。[独立证书](../examples/henon_grouped_certificate.py)对全部 $8640$ 种情形作有理区间估计。[绘图程序](../figures/henon-grouped.py)从表和计数重画三幅图。[Lean 文件](../lean/GroupedReturn.lean)验证两位循环和有限路径的离散结论。渐近谱分析为书面证明。
 
-[§11.30　单个首位](3-11-full.md#figure) · [§12.148　多位分组](3-12-grouped-rule.md#rule) · [§12.149　同源速度的处理](3-12-grouped-trace.md#cut)
+[§11.30　单个首位](3-11-full.md#figure) · [§12.148　多位分组](3-12-grouped-rule.md#rule) · [§12.149　同源速度的处理](3-12-grouped-trace.md#cut) · [§11.32　同源与独立重配](3-11-common.md#figure)
