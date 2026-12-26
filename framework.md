@@ -160,4 +160,6 @@ $$
 
 让每个等速组用遍整个角区间，按相邻格的正反顺序折叠，就能使最低谐波随宽度增长。组长达到行号平方根时，取整波动与连续平均的起点偏差同阶。若希望在保持条件均匀的模型中改善指数，窗口中段的组数必须多于平方根量级，还须耦合各组的后续相位。[折叠关系](chapters/3-12-merge-fold.md#harmonics) · [两组反馈](chapters/3-12-merge-return.md#moments) · [必要条件](chapters/3-12-merge-irregular.md#scope) · [固定相位检验](chapters/3-12-merge-fixed.md#vary)
 
+把每个对齐位置段的角前缀铺满后，沿组号的门槛差与角格宽度在 $D\asymp N/\sqrt R$ 相遇。该层决定每块的剩余取整波动。对相邻倍宽块，先求两个前缀相同的概率，再估计各层协方差之和。若进一步允许所有块相关，检验第一谐波能否由其他组的高阶逼近，以及逼近时高度频率是否仍对齐。[临界层](chapters/3-12-phase-scale.md#linear) · [前缀递推](chapters/3-12-phase-cross.md#kernel) · [净抵消](chapters/3-12-phase-gain.md#gain) · [必要条件](chapters/3-12-phase-residual.md#main) · [奇次共振](chapters/3-12-phase-winding.md#odd)
+
 原生成元和上述几种离散模型都未给出希尔伯特–波利亚所需的谱。仍待解决的是整轮平均差 $D_z$ 的精确渐近、临界分布的精确维数，以及自然素数窗中同一间距在奇偶序号之间的抵消强度。[两状态历史权重](chapters/3-12-henon-history.md#repeats)在 $p^2,p^3,pq$ 三处均未能给出正确的欧拉系数。仍需说明哪一种返回机制能产生这些系数。最终要独立构造自伴算子及其定义域，并证明谱与全部非平凡零点经 $\rho\mapsto(\rho-\tfrac12)/i$ 变换后的数值和重数相符。

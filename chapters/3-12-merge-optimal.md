@@ -67,4 +67,4 @@ $$
 
 数值上两个方案十分接近，见[§11.34](3-11-merge.md#optimum)。下一步若要改进指数，可以在 $K_R/\sqrt R\to\infty$ 的较细分组上，对保留下来的折叠相位本身做跨组耦合。要同时检验[条件方差](3-12-merge-irregular.md#scope)与[起点波形](3-12-merge-profile.md#shape)。只加大等速组不再有余量。
 
-[§12.174　不平均相位](3-12-merge-fixed.md#main) · [§12.168　谐波折叠](3-12-merge-fold.md#fold) · [§11.34　数值检验](3-11-merge.md#figure)
+[§12.174　不平均相位](3-12-merge-fixed.md#main) · [§12.168　谐波折叠](3-12-merge-fold.md#fold) · [§11.34　数值检验](3-11-merge.md#figure) · [§12.176　细分组的公共相位](3-12-phase-tree.md#rule)

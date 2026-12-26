@@ -206,6 +206,8 @@
 
 第 11.34 节比较三种增长指数，叠加起点偏差的极限波形，再比较独立相位与两组反馈的临界常数。[图 11.34.1](chapters/3-11-merge.md#figure) · [波形复算](chapters/3-11-merge.md#profile) · [临界优化](chapters/3-11-merge.md#optimum)
 
+第 11.35 节在同一速度列上比较独立相位与公共方向，逐层定位剩余方差，再展示同一对块的抵消随窗变成放大。[图 11.35.1](chapters/3-11-phase-memory.md#figure) · [跨块开关](chapters/3-11-phase-memory.md#cross) · [复算范围](chapters/3-11-phase-memory.md#run)
+
 ### 第 12 章　谱的可辨识性与长期问题
 
 固定要恢复的读数，在允许的窗口中检验它是否由所选谱观测唯一决定。第十章的一对同谱窗口给出反例，带平移的矩阵元则恢复指定的两点计数。从有限层走向长期增长率需要指定时钟和归一化。自然筛的长期谱与素数误差项的联系仍属开放问题。[第十二章正文](chapters/3-12-spectral-identifiability.md)
@@ -332,6 +334,10 @@
 
 第 12.172–12.175 节计算均方根指数，推广到不规则分组，并在特定宽度下直接处理固定相位。最后求临界宽度的最优比例和位置函数。[幂次分界](chapters/3-12-merge-balance.md#main) · [组数下界](chapters/3-12-merge-irregular.md#main) · [不平均相位](chapters/3-12-merge-fixed.md#main) · [宽度优化](chapters/3-12-merge-optimal.md#width)
 
+第 12.176–12.180 节用公共二进方向给细分组分配连续角度，计算临界层的方差，并证明相邻倍宽块的跨层负相关能消去固定比例的剩余方差。[公共相位](chapters/3-12-phase-tree.md#rule) · [逐对协方差](chapters/3-12-phase-energy.md#pair) · [临界层](chapters/3-12-phase-scale.md#scale) · [历史递推](chapters/3-12-phase-cross.md#kernel) · [跨块净抵消](chapters/3-12-phase-gain.md#main)
+
+第 12.181–12.183 节允许全体速度块共用一个连续角。控制晚期入口的高频能量，检验第一谐波的剩余分量，再处理允许混阶的有界整数绕数。[频带估计](chapters/3-12-phase-band.md#band) · [全局公共角](chapters/3-12-phase-residual.md#main) · [混阶递推](chapters/3-12-phase-winding.md#odd)
+
 ## 核心命题之间的依赖
 
 | 从已建立的事实出发 | 能推出的结论 | 继续前进所需的证据 |
@@ -358,5 +364,6 @@
 | 四重交汇复用、邻格借位、层组条件均匀 | 负交叉项可同时压低两个方差首项，局部有界层组仍有四次根下界 | 检查各行错开借位且无共同分组的规则 |
 | 错开复用、角路径首次分岔、深层截断 | 每种延迟可有负贡献，独立源位向局部奇格传播仍有四次根下界 | 改变角格作用范围或允许回到源格 |
 | 非局部保面积返回、折叠重数与响应行数 | 远处的孤立响应可以相消，两步 Hénon 返回仍保留四次根波动 | 增加相遇机会并检验符号与幅度，另行检验自然原点 |
+| 细分速度组、连续角度与成对反号 | 跨块净抵消、第一谐波的必要条件、有界绕数下界 | 寻找能同时消去早期组第一谐波和对应高度频率的返回规则 |
 
 **选读专题。** 若要进一步研究真素数对，可固定筛深和窗长，计算模 3 分支有符号差在整轮平移下的均方，再与自然平方窗中的读数比较。它是跨篇的一个具体应用，各章的基本定律可以独立阅读。[第五章的同端点公式](chapters/2-5-exclusive-pair-history.md#mod3-endpoint) · [第十章的投影与平移](chapters/3-10-spectral-model.md#mod3-projection)

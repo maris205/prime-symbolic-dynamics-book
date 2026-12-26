@@ -76,4 +76,4 @@ lean lean/ScaleMerge.lean
 
 [折叠与幂次表](../examples/henon_scale_merge.py)在有理端点上逐谱线核对折叠，另用整数平方根复核小尺度的连续角度矩。[波形与最优宽度](../examples/henon_merge_profile.py)核对两组反馈的条件二阶矩，给出两种采样密度下的读数。大窗表使用浮点数，展示有限尺度的量级。[绘图程序](../figures/henon-merge.py)与[Lean 文件](../lean/ScaleMerge.lean)分别负责重画与整数标号验证。渐近极限和谱算子结论为书面证明。
 
-[§11.33　八行反馈](3-11-twoway.md#figure) · [§12.168　逐条折叠](3-12-merge-fold.md#fold) · [§12.175　宽度优化](3-12-merge-optimal.md#width)
+[§11.33　八行反馈](3-11-twoway.md#figure) · [§12.168　逐条折叠](3-12-merge-fold.md#fold) · [§12.175　宽度优化](3-12-merge-optimal.md#width) · [§11.35　共享相位](3-11-phase-memory.md#figure)

@@ -67,11 +67,13 @@ lean GroupedReturn.lean
 lean CommonSource.lean
 lean TwoWayReturn.lean
 lean ScaleMerge.lean
+lean PhaseMemory.lean
 lean EndpointSpectrum.lean
 ~~~
 
 | 正文位置 | Lean 声明 | 已检查的数学命题 |
 |---|---|---|
+| 第 11.35、12.176–12.177 节的共享相位 | <code>walsh_diag</code>、<code>walsh_off</code>、<code>mean_zero</code>、<code>layer_energy</code>、<code>opposite_cost</code>、<code>opposite_pair</code> | [有限公共方向的正交性与反号配对能量](PhaseMemory.lean)。[连续角度协方差](../chapters/3-12-phase-energy.md#pair)与[跨块渐近](../chapters/3-12-phase-gain.md#main)见书面证明。 |
 | 第 11.34、12.168 节的多尺度合并 | <code>decode_encode</code>、<code>encode_decode</code>、<code>folded_threshold</code>、<code>unique_preimage</code>、<code>merge_mass</code> | [标号双射、有理门槛及倒速度总量](ScaleMerge.lean)。[实角折叠](../chapters/3-12-merge-fold.md#fold)与[临界指数](../chapters/3-12-merge-balance.md#main)见书面证明。 |
 | 第 11.33、12.160–12.165 节的反馈 | <code>input_roundtrip</code>、<code>paired_balance</code>、<code>mixed_probe</code>、<code>forced_reinforcement</code> | [八行双射、配对守恒、零投影与同频符号](TwoWayReturn.lean)。[自伴性](../chapters/3-12-twoway-operator.md#operator)与[混合方差下界](../chapters/3-12-twoway-bound.md#main)见书面证明。 |
 | 第 11.32 节的同源对照 | <code>walsh_energy</code>、<code>polarization</code>、<code>window_reduction_iff</code>、<code>binary_product_gap</code> | [四字均值表与有限窗](CommonSource.lean)的整数恒等式和抵消判据。[谱下界](../chapters/3-12-common-window.md#main)为书面证明。 |
