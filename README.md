@@ -55,6 +55,8 @@
 
 **一条角路径就能推出其余路径，还能有四次根波动吗？** 所有预留交汇位按块取奇偶，再跨块累积。三角递推使单行均匀，两行等长路径的条件熵为零。按行号位对和模十五双命中选方向，可以让整个正紧频段的有限前缀投影一致消失。给定速度与掩码后输入若仍独立公平，仅第一位的计数差就有四次根均方根下界。速度和角度同源时另有三个显式模型的下界。[图与复算](chapters/3-11-full.md#figure) · [路径互解](chapters/3-12-full-path.md#entropy) · [移动频率](chapters/3-12-full-drift.md#drift) · [位对规则](chapters/3-12-full-pairs.md#pairs) · [第一位下界](chapters/3-12-full-energy.md#main)
 
+**让筛除重数选择首位，能否避开四次根下界？** 零次、一次和两次命中分别读取 $u,v,u\oplus v$。单行均匀，组末唯一解码，半组最多两种选择。统一的首位控制被打破，首组仍可留下波动。在速度与角度同源的模型中，固定宽度的线性变换都有共同零字下界。首组只按三类重数选两位置换时，即使允许平移也有下界。[图与复算](chapters/3-11-grouped.md#figure) · [分组规则](chapters/3-12-grouped-rule.md#rule) · [同源估计](chapters/3-12-grouped-trace.md#cut) · [共同原像](chapters/3-12-grouped-zero.md#anchor) · [有限证书](chapters/3-12-grouped-all.md#certificate) · [随位置平移](chapters/3-12-grouped-shift.md#open)
+
 **先读[全书主线与核心假设](framework.md)。** 其中用同一个模 30 的例子串起筛词、层间更新和谱读数，并列出把模型用于真实素数所需的额外估计。各章内容、原论文出处和图表另有索引。[全书大纲](outline.md) · [原论文对照](source-audit.md) · [图录与绘图代码](figures/README.md)
 
 | 篇 | 章节 | 从这里读各章 |

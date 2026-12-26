@@ -113,4 +113,4 @@ lean lean/TriangularReturn.lean
 
 [离散枚举](../examples/henon_full.py)和[位对程序](../examples/henon_full_pairs.py)核验至块长 $256$。[积分程序](../examples/henon_full_trace.py)输出两种步长的复数。[分层程序](../examples/henon_full_energy.py)输出精确分数。[绘图程序](../figures/henon-full.py)从规则重新计算三幅图。[相位圆 Lean 文件](../lean/FullCoupling.lean)与[路径 Lean 文件](../lean/TriangularReturn.lean)覆盖格点折回、有限排列、编码互逆和前缀传递。概率、谱估计与渐近下界使用书面证明。
 
-[§11.29　几何对齐](3-11-align.md#figure) · [§12.137　公共输入](3-12-full-rule.md#input) · [§12.138　零条件熵](3-12-full-path.md#entropy) · [§12.147　第一位下界的范围](3-12-full-energy.md#scope)
+[§11.29　几何对齐](3-11-align.md#figure) · [§12.137　公共输入](3-12-full-rule.md#input) · [§12.138　零条件熵](3-12-full-path.md#entropy) · [§12.147　第一位下界的范围](3-12-full-energy.md#scope) · [§11.31　重数选表](3-11-grouped.md#figure)
