@@ -75,6 +75,8 @@
 
 第 11.29 节展示筛轮双命中选出的三个角格及两项总方差同时下降的规则。运行 <code>python figures/henon-align.py</code> 可再生成。[图 11.29.1](henon-align.png) · [绘图程序](henon-align.py) · [逐行读数](../chapters/3-11-align.md#figure) · [区间证书](../examples/henon_align_certificate.py)
 
+第 11.30 节展示八行路径互解、首层掩码的离散 Fourier 峰值及整数高度窗的方差分解。运行 <code>python figures/henon-full.py</code> 生成。[图 11.30.1](henon-full.png) · [绘图程序](henon-full.py) · [图解](../chapters/3-11-full.md#figure) · [精确方差](../examples/henon_full_energy.py)
+
 在书稿根目录运行以下命令可生成两张中文图。脚本使用 Python 3、NumPy、Matplotlib，图 8 的程序会输出实际计数。重算图 9 的原始 notebook 还使用 SciPy。八份 notebook 保留归档的输入、输出及内核元数据，可直接在书稿目录中打开。
 
 ~~~sh

@@ -61,11 +61,14 @@ lean CrossLayer.lean
 lean DelayMatching.lean
 lean HenonFold.lean
 lean SieveAlignment.lean
+lean FullCoupling.lean
+lean TriangularReturn.lean
 lean EndpointSpectrum.lean
 ~~~
 
 | 正文位置 | Lean 声明 | 已检查的数学命题 |
 |---|---|---|
+| 第 11.30、12.137–12.138 节的共同输入 | <code>four_prefixes</code>、<code>block_permutation</code>、<code>decode_encode</code>、<code>prefix_determined</code>、<code>sibling_previous</code> | [相位圆](FullCoupling.lean)的格点与排列，[三角递推](TriangularReturn.lean)的逐位互逆、前缀传递和兄弟方向。概率和谱估计见[正文](../chapters/3-12-full-path.md#entropy)。 |
 | 第 11.29、12.131–12.136 节的几何对齐 | <code>SieveAlignment.wheel</code>、<code>baker_inverse</code>、<code>destination_unique</code>、<code>contact_unique</code>、<code>free_address</code> | 筛轮频数、离散对合、角字分岔与独用地址。渐近方差及概率界为书面证明。[Lean 文件](SieveAlignment.lean) · [映射](../chapters/3-12-align-rule.md#baker) · [独用位](../chapters/3-12-align-isolation.md#bits) |
 | 第 11.28、12.125 节的非局部返回 | <code>HenonFold.target_parent</code>、<code>target_unique</code>、<code>drive_inverse</code>、<code>orbit4</code>、<code>row_counts</code>、<code>cancellation</code> | 祖格、延迟、任意有限步可逆及给定方向下的四行计数与完全相消。[Lean 文件](HenonFold.lean) · [地址](../chapters/3-12-fold-rule.md#match) · [算例](../chapters/3-11-fold.md#witness) |
 | 第 12.119–12.120 节的错开复用 | <code>DelayMatching.target_unique</code>、<code>link_unique</code>、<code>path_distinct</code>、<code>uniform_rank</code>、<code>distance_sum</code> | 角格字、单路径输入、两路径的连接限制、等概率计数与整数距离求和。[Lean 文件](DelayMatching.lean) · [匹配](../chapters/3-12-memory-rule.md#match) · [距离](../chapters/3-12-memory-kernel.md#kernel) |

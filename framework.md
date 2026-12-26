@@ -150,6 +150,8 @@ $$
 
 用保面积 Hénon 映射同时改变位置与角格高位，可以让相距很远的两行正好抵消。估计总量时要依次检查三件事。第一，目标端能改变计数的行是否足够多。第二，同一次交汇的两个地址能否同时触及跳点。第三，翻转方向时读数变化能否异号且大小相称。在本书的一对一日程里，延迟 $k$ 层，临界层上目标响应数与源响应数的期望之比至多趋近 $2^{-k}$。给每个源配上全部 $2^k$ 个后代可以补足数量。两步 Hénon 的折叠仍使同时触及的比例趋零。[有限相消](chapters/3-11-fold.md#witness) · [跳点相交](chapters/3-12-fold-contact.md#touch) · [实际谱](chapters/3-12-fold-spectrum.md#actual) · [响应数量](chapters/3-12-fold-average.md#pulse) · [补足数量后](chapters/3-12-fold-copies.md#balanced)
 
-沿筛轮规定的角带拉伸两倍，再将竖条叠成横条，能使正比例的位置组同时触及三个角格。将两条跨层修正与目标之间的同层修正分开后，可以选择同时降低单点、长窗积分方差的规则。剩下的限制来自路径。目标行进入相应角格以后，源行仍需单独确定一些方向。沿着这一条件概率可以证明一类长记忆系统的四次根下界。下一步可检验把独用地址也跨层关联以后，两条相容路径间还剩多少独立选择。[几何构造](chapters/3-12-align-rule.md#wheel) · [跨层贡献](chapters/3-12-align-gains.md#parts) · [谱极限](chapters/3-12-align-spectrum.md#actual) · [独用位转移矩阵](chapters/3-12-align-isolation.md#bits) · [长记忆判据](chapters/3-12-align-private.md#private)
+沿筛轮规定的角带拉伸两倍，再将竖条叠成横条，能使正比例的位置组同时触及三个角格。将两条跨层修正与目标之间的同层修正分开后，可以选择同时降低单点、长窗积分方差的规则。剩下的限制来自路径。目标行进入相应角格以后，源行仍需单独确定一些方向。沿着这一条件概率可以证明一类长记忆系统的四次根下界。[几何构造](chapters/3-12-align-rule.md#wheel) · [跨层贡献](chapters/3-12-align-gains.md#parts) · [谱极限](chapters/3-12-align-spectrum.md#actual) · [独用位转移矩阵](chapters/3-12-align-isolation.md#bits) · [长记忆判据](chapters/3-12-align-private.md#private)
+
+将全部预留交汇位按块作异或，再将各块的结果累积成公共串。三角递推保证单行均匀，同时允许一条路径恢复其他行同深度的路径。新的障碍出现在第一位。若固定速度和掩码后公共串仍公平独立，相邻反号足以控制高次谐波，逐行检验再合并就得到计数方差下界。即使一切固定前缀的平方根相位投影在正紧频段上一致消失，该下界仍在。需要进一步研究速度与输入同源时的条件分布，以及允许少量未定选择以后，第一层是否一定共享同一个可观测符号。[有限对照](chapters/3-11-full.md#figure) · [三角递推](chapters/3-12-full-path.md#entropy) · [位对消去](chapters/3-12-full-pairs.md#uniform) · [适用范围](chapters/3-12-full-energy.md#scope)
 
 原生成元和上述几种离散模型都未给出希尔伯特–波利亚所需的谱。仍待解决的是整轮平均差 $D_z$ 的精确渐近、临界分布的精确维数，以及自然素数窗中同一间距在奇偶序号之间的抵消强度。[两状态历史权重](chapters/3-12-henon-history.md#repeats)在 $p^2,p^3,pq$ 三处均未能给出正确的欧拉系数。仍需说明哪一种返回机制能产生这些系数。最终要独立构造自伴算子及其定义域，并证明谱与全部非平凡零点经 $\rho\mapsto(\rho-\tfrac12)/i$ 变换后的数值和重数相符。

@@ -104,4 +104,4 @@ lean SieveAlignment.lean
 
 [有限实验](../examples/henon_align.py)检验坐标逆、筛轮权重、闭格和 Walsh 方差。[自然原点程序](../examples/henon_align_origin.py)逐个频率计算首次被计入的整数高度，并用直接计数交叉检查。[区间证书](../examples/henon_align_certificate.py)比较全部 $512$ 张规则表。[绘图程序](../figures/henon-align.py)重算三个格的归属和两个坐标。[Lean 文件](../lean/SieveAlignment.lean)核验权重、离散坐标的对合、目标地址唯一性、二进路径分岔和独用地址的算术条件。连续保面积、协方差极限及反集中下界由正文证明。
 
-[§11.28　非局部折叠](3-11-fold.md#figure) · [§12.133　规则比较](3-12-align-gains.md#choice) · [§12.135　双端响应](3-12-align-isolation.md#isolation) · [§12.136　长记忆](3-12-align-private.md#private)
+[§11.28　非局部折叠](3-11-fold.md#figure) · [§12.133　规则比较](3-12-align-gains.md#choice) · [§12.135　双端响应](3-12-align-isolation.md#isolation) · [§12.136　长记忆](3-12-align-private.md#private) · [§11.30　共同输入](3-11-full.md#figure)

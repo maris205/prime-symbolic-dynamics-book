@@ -53,6 +53,8 @@
 
 **沿角带对齐跳点能留下负相关吗？** 用模 $3,5$ 的命中重数决定如何摆放两个横条，保留单行均匀。在 $512$ 张规则表中，$40$ 张使单点和长窗积分的总方差与跨层部分同时改善。主例的两个方差首项分别下降约 $0.429\%$、$0.604\%$。但即使允许任意预定置换，固定延迟的全后代规则仍受两行能否同时到达的限制。只要保留一类独用地址，规定的长记忆扩展也仍有四次根下界。[图与核验](chapters/3-11-align.md#figure) · [自然原点第 78 行](chapters/3-11-align.md#origin) · [保面积映射](chapters/3-12-align-rule.md#baker) · [三处触及](chapters/3-12-align-kernel.md#contact) · [规则选择](chapters/3-12-align-gains.md#choice) · [实际谱](chapters/3-12-align-spectrum.md#actual) · [孤立比例](chapters/3-12-align-isolation.md#isolation) · [反查源行](chapters/3-12-align-private.md#private)
 
+**一条角路径就能推出其余路径，还能有四次根波动吗？** 所有预留交汇位按块取奇偶，再跨块累积。三角递推使单行均匀，两行等长路径的条件熵为零。按行号位对和模十五双命中选方向，可以让整个正紧频段的有限前缀投影一致消失。给定速度与掩码后输入若仍独立公平，仅第一位的计数差就有四次根均方根下界。速度和角度同源时另有三个显式模型的下界。[图与复算](chapters/3-11-full.md#figure) · [路径互解](chapters/3-12-full-path.md#entropy) · [移动频率](chapters/3-12-full-drift.md#drift) · [位对规则](chapters/3-12-full-pairs.md#pairs) · [第一位下界](chapters/3-12-full-energy.md#main)
+
 **先读[全书主线与核心假设](framework.md)。** 其中用同一个模 30 的例子串起筛词、层间更新和谱读数，并列出把模型用于真实素数所需的额外估计。各章内容、原论文出处和图表另有索引。[全书大纲](outline.md) · [原论文对照](source-audit.md) · [图录与绘图代码](figures/README.md)
 
 | 篇 | 章节 | 从这里读各章 |

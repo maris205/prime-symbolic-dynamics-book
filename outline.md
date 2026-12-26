@@ -196,6 +196,8 @@
 
 第 11.29 节用一次双命中标出同一跳点曲线经过的三个角格，统计七种尺度的对齐机会，并用 Walsh 展开核验有限块总方差。[图 11.29.1](chapters/3-11-align.md#figure) · [位置组](chapters/3-11-align.md#contact) · [整数方差](chapters/3-11-align.md#walsh) · [自然原点](chapters/3-11-align.md#origin) · [复算](chapters/3-11-align.md#run)
 
+第 11.30 节用八行表演示路径互解，在有限频率网格上扫描第一层掩码，并精确分解计数方差。[图 11.30.1](chapters/3-11-full.md#figure) · [相位](chapters/3-11-full.md#probe) · [方差](chapters/3-11-full.md#energy)
+
 ### 第 12 章　谱的可辨识性与长期问题
 
 固定要恢复的读数，在允许的窗口中检验它是否由所选谱观测唯一决定。第十章的一对同谱窗口给出反例，带平移的矩阵元则恢复指定的两点计数。从有限层走向长期增长率需要指定时钟和归一化。自然筛的长期谱与素数误差项的联系仍属开放问题。[第十二章正文](chapters/3-12-spectral-identifiability.md)
@@ -303,6 +305,10 @@
 第 12.133–12.134 节按单点和长窗积分分别计算跨层及同层贡献，比较 $512$ 张表，将主例和双源对照转到实际谱。[降幅](chapters/3-12-align-gains.md#parts) · [选择准则](chapters/3-12-align-gains.md#choice) · [两项对照](chapters/3-12-align-gains.md#collapse) · [实际计数](chapters/3-12-align-spectrum.md#actual)
 
 第 12.135–12.136 节先给定源行，再反过来给定目标行，两种条件化分别控制固定延迟的任意置换和仍有独用地址的长记忆扩展。[路径概率](chapters/3-12-align-isolation.md#bits) · [孤立比例](chapters/3-12-align-isolation.md#isolation) · [反查源行](chapters/3-12-align-private.md#private) · [长程复用例](chapters/3-12-align-private.md#example)
+
+第 12.137–12.142 节从所有预留交汇位构造共同输入，分别考察可重抽单块、全体块共用输入和预先固定随机掩码时的波动。[相位圆](chapters/3-12-full-rule.md#fold) · [零条件熵](chapters/3-12-full-path.md#entropy) · [单块下界](chapters/3-12-full-block.md#actual) · [投影尾界](chapters/3-12-full-circle.md#tail) · [共同输入的共振](chapters/3-12-full-resonance.md#trace) · [固定掩码](chapters/3-12-full-masks.md#window)
+
+第 12.143–12.147 节区分固定频率、移动频率与许多行共同贡献的高度均方。固定速度且输入独立时，任何三角掩码都留下第一位下界。[中间位](chapters/3-12-full-middle.md#mask) · [移动频率](chapters/3-12-full-drift.md#drift) · [双命中与位对](chapters/3-12-full-pairs.md#uniform) · [配对尾界](chapters/3-12-full-first.md#tail) · [第一位下界](chapters/3-12-full-energy.md#main)
 
 ## 核心命题之间的依赖
 
