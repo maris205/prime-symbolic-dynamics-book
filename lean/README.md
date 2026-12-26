@@ -65,11 +65,13 @@ lean FullCoupling.lean
 lean TriangularReturn.lean
 lean GroupedReturn.lean
 lean CommonSource.lean
+lean TwoWayReturn.lean
 lean EndpointSpectrum.lean
 ~~~
 
 | 正文位置 | Lean 声明 | 已检查的数学命题 |
 |---|---|---|
+| 第 11.33、12.160–12.165 节的反馈 | <code>input_roundtrip</code>、<code>paired_balance</code>、<code>mixed_probe</code>、<code>forced_reinforcement</code> | [八行双射、配对守恒、零投影与同频符号](TwoWayReturn.lean)。[自伴性](../chapters/3-12-twoway-operator.md#operator)与[混合方差下界](../chapters/3-12-twoway-bound.md#main)见书面证明。 |
 | 第 11.32 节的同源对照 | <code>walsh_energy</code>、<code>polarization</code>、<code>window_reduction_iff</code>、<code>binary_product_gap</code> | [四字均值表与有限窗](CommonSource.lean)的整数恒等式和抵消判据。[谱下界](../chapters/3-12-common-window.md#main)为书面证明。 |
 | 第 11.31、12.148 节的分组读取 | <code>rotate_cycle</code>、<code>four_rows</code>、<code>no_common_bit</code>、<code>transfer_prefix</code>、<code>odd_different</code> | [两位字的循环与反解](GroupedReturn.lean)、四行排列、不同重数下半组的两种选择。条件熵和谱下界见[书面证明](../chapters/3-12-grouped-rule.md#rule)。 |
 | 第 11.30、12.137–12.138 节的共同输入 | <code>four_prefixes</code>、<code>block_permutation</code>、<code>decode_encode</code>、<code>prefix_determined</code>、<code>sibling_previous</code> | [相位圆](FullCoupling.lean)的格点与排列，[三角递推](TriangularReturn.lean)的逐位互逆、前缀传递和兄弟方向。概率和谱估计见[正文](../chapters/3-12-full-path.md#entropy)。 |

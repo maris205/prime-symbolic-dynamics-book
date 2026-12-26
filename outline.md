@@ -202,6 +202,8 @@
 
 第 11.32 节固定速度和角度的边缘分布，比较同源与独立重配的首组方差，逐次包住整窗内的全部跳变。[图 11.32.1](chapters/3-11-common.md#figure) · [局部变号](chapters/3-11-common.md#local) · [整窗积分](chapters/3-11-common.md#windows) · [区间验证](chapters/3-11-common.md#check)
 
+第 11.33 节用相同角字比较原行速度、仅重排、双向反馈与等速配对，区分方差和主部偏差。[图 11.33.1](chapters/3-11-twoway.md#figure) · [混合投影](chapters/3-11-twoway.md#pairs) · [整数复算](chapters/3-11-twoway.md#run)
+
 ### 第 12 章　谱的可辨识性与长期问题
 
 固定要恢复的读数，在允许的窗口中检验它是否由所选谱观测唯一决定。第十章的一对同谱窗口给出反例，带平移的矩阵元则恢复指定的两点计数。从有限层走向长期增长率需要指定时钟和归一化。自然筛的长期谱与素数误差项的联系仍属开放问题。[第十二章正文](chapters/3-12-spectral-identifiability.md)
@@ -319,6 +321,10 @@
 第 12.152–12.154 节放宽为逐位置选表，分离首个公共字的全部谐波，给出固定速度的联合下界和一个同源速度下的位置平移模型。[向量尾界](chapters/3-12-grouped-local.md#tail) · [目标谐波](chapters/3-12-grouped-separate.md#power) · [可数例外](chapters/3-12-grouped-separate.md#generic) · [位置平移](chapters/3-12-grouped-shift.md#uniform)
 
 第 12.155–12.159 节解决两位逐位置置换在速度与角度同源时的下界问题。先按公共字截层，再按行检验第一谐波，最后回到实际计数。[条件角格](chapters/3-12-common-cut.md#model) · [尾界](chapters/3-12-common-tail.md#tails) · [频率格](chapters/3-12-common-grid.md#grid) · [同源位移](chapters/3-12-common-drift.md#sum) · [首组方差](chapters/3-12-common-window.md#main) · [扣除均值](chapters/3-12-common-window.md#center)
+
+第 12.160–12.164 节构造角位与速度相互作用的八行模型，保留自伴性和角格排列，分离单独观测与联合观测。[构造](chapters/3-12-twoway-rule.md#speed) · [共孔边](chapters/3-12-twoway-operator.md#edges) · [精确分解](chapters/3-12-twoway-mixed.md#zero) · [频率选择](chapters/3-12-twoway-frequency.md#separation) · [混合下界](chapters/3-12-twoway-bound.md#main)
+
+第 12.165–12.167 节允许各块自行改写第三位，考察四格的间距条件，并构造整族谐波相消的等速对。[强制同号](chapters/3-12-twoway-four.md#tables) · [四格判据](chapters/3-12-twoway-gap.md#main) · [第二谐波](chapters/3-12-twoway-pairs.md#second)
 
 ## 核心命题之间的依赖
 

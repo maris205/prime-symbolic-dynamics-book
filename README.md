@@ -59,6 +59,8 @@
 
 **同一次筛除同时改变速度和角度，能抵消多少？** 有限参考模型出现局部抵消和放大。对无穷常权链的实际计数，任意允许的两位逐位置置换都有首组方差下界。即使扣除每张图在独立公平输入下的均值，联合均方根仍至少为四次根尺度。[三个整窗的对照](chapters/3-11-common.md#windows) · [保留相关性的分解](chapters/3-12-common-cut.md#tower) · [同源位移界](chapters/3-12-common-drift.md#sum) · [下界与适用范围](chapters/3-12-common-window.md#main)
 
+**让角度选择速度，速度再决定下一角位，会发生什么？** 八行反馈使首字和第三位各自的投影严格归零。三个混合观测仍分别留下四次根波动。等速配对能消去连续角格响应中所有四倍阶，第二谐波仍有下界。[图与四种对照](chapters/3-11-twoway.md#figure) · [反馈律](chapters/3-12-twoway-rule.md#input) · [自伴实现](chapters/3-12-twoway-operator.md#operator) · [同频相加](chapters/3-12-twoway-four.md#tables) · [消去四倍阶](chapters/3-12-twoway-pairs.md#cancel)
+
 **先读[全书主线与核心假设](framework.md)。** 其中用同一个模 30 的例子串起筛词、层间更新和谱读数，并列出把模型用于真实素数所需的额外估计。各章内容、原论文出处和图表另有索引。[全书大纲](outline.md) · [原论文对照](source-audit.md) · [图录与绘图代码](figures/README.md)
 
 | 篇 | 章节 | 从这里读各章 |

@@ -156,4 +156,6 @@ $$
 
 允许在半组处留下两种选择，就能让不同重数的行读取不同的公平位，同时在组末恢复整个公共字。接下来要观察首个公共字所有条件均值的方差。保持零字的表可用同一个事件检验。若只按零次、一次、两次命中选两位表，三种符号的投影涵盖全部置换。允许行号高位决定平移后，各固定前缀的紧频段投影可以同时消失。在两位分组中，把同源速度按角格深度逐步加入，再合并不同的行频率，就能证明随位置换表仍留下四次根波动。[路径选择数](chapters/3-12-grouped-rule.md#bounded) · [同源速度](chapters/3-12-grouped-trace.md#projection) · [三类选表](chapters/3-12-grouped-all.md#bound) · [逐行频率](chapters/3-12-grouped-local.md#tail) · [候选规则](chapters/3-12-grouped-shift.md#shift) · [同源的逐层分解](chapters/3-12-common-cut.md#tower) · [扣除逐图均值](chapters/3-12-common-window.md#center)
 
+改变速度分配后，先核对倒速度差之和、加权接合的自伴性及单行角度的边缘分布。给定一部分输入时须重新计算剩余角位的条件分布。两个单独的条件均值都不变时，联合条件均值仍可有正方差。若通过等速配对合并角格，还要检验合并后的最低几阶与主部偏差。[双向反馈](chapters/3-12-twoway-rule.md#input) · [混合方差](chapters/3-12-twoway-bound.md#main) · [返回表的限制](chapters/3-12-twoway-four.md#main) · [等速配对](chapters/3-12-twoway-pairs.md#cancel)
+
 原生成元和上述几种离散模型都未给出希尔伯特–波利亚所需的谱。仍待解决的是整轮平均差 $D_z$ 的精确渐近、临界分布的精确维数，以及自然素数窗中同一间距在奇偶序号之间的抵消强度。[两状态历史权重](chapters/3-12-henon-history.md#repeats)在 $p^2,p^3,pq$ 三处均未能给出正确的欧拉系数。仍需说明哪一种返回机制能产生这些系数。最终要独立构造自伴算子及其定义域，并证明谱与全部非平凡零点经 $\rho\mapsto(\rho-\tfrac12)/i$ 变换后的数值和重数相符。

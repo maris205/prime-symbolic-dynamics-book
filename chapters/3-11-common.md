@@ -138,4 +138,4 @@ lean lean/CommonSource.lean
 
 [独立 Lean 文件](../lean/CommonSource.lean)验证整数表上的方差分解、交叉项恒等式、单点和有限列表的抵消充要条件。矩阵区间由上述程序验算。连续高度积分与无穷谱的证明见正文。
 
-[§11.31　重数与读位](3-11-grouped.md#figure) · [§12.155　共同来源](3-12-common-cut.md#model) · [§12.159　四次根下界](3-12-common-window.md#scope)
+[§11.31　重数与读位](3-11-grouped.md#figure) · [§12.155　共同来源](3-12-common-cut.md#model) · [§12.159　四次根下界](3-12-common-window.md#scope) · [§11.33　双向反馈](3-11-twoway.md#figure)
