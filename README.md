@@ -65,6 +65,8 @@
 
 **相位记得更久，负相关能持续吗？** 细分速度组共用整串方向，能在保持单行均匀和条件均值的同时抵掉独立取整方差的首项。相邻倍宽块再共享方向，可继续消去固定比例的剩余方差。均方根仍有四次根乘根号对数的量级。另对全局公共角和有界整数绕数给出下界。[图与复算](chapters/3-11-phase-memory.md#figure) · [相位构造](chapters/3-12-phase-tree.md#rule) · [方差尺度](chapters/3-12-phase-scale.md#scale) · [跨块净抵消](chapters/3-12-phase-gain.md#main) · [第一谐波检验](chapters/3-12-phase-residual.md#main) · [绕数下界](chapters/3-12-phase-winding.md#main)
 
+**无界绕数能把低阶消去变成总误差的改进吗？** 让二次踢动决定不同组能否相遇，用分条重排保留绕圈时的原像编号。六组例子把局部方差从 1 压到 13/30。更大的筛轮能同时削弱越来越多的低阶读数，却仍有移动的高阶和无伙伴的第一谐波。[图与复算](chapters/3-11-winding.md#figure) · [二维返回](chapters/3-12-wind-return.md#map) · [六组极值](chapters/3-12-wind-six.md#optimum) · [筛轮乘积](chapters/3-12-wind-product.md#product) · [必要条件](chapters/3-12-wind-escape.md#necessary) · [重数下界](chapters/3-12-wind-density.md#main)
+
 **先读[全书主线与核心假设](framework.md)。** 其中用同一个模 30 的例子串起筛词、层间更新和谱读数，并列出把模型用于真实素数所需的额外估计。各章内容、原论文出处和图表另有索引。[全书大纲](outline.md) · [原论文对照](source-audit.md) · [图录与绘图代码](figures/README.md)
 
 | 篇 | 章节 | 从这里读各章 |

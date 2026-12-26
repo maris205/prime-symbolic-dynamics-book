@@ -67,4 +67,4 @@ lean lean/PhaseMemory.lean
 - [块间程序](../examples/henon_phase_cross.py)另取两个四组块，人工启用两层，穷举 4096 种输入，按四种开关概率分别用整数权重核对前缀概率、各层协方差与总方差。大窗表使用浮点数。
 - [绘图程序](../figures/henon-phase-memory.py)从两个程序直接读数。[Lean 文件](../lean/PhaseMemory.lean)只验证有限方向表的代数恒等式。连续高度窗、[全局公共角](3-12-phase-residual.md#main)和[有界绕数](3-12-phase-winding.md#main)的下界采用书面证明。
 
-[§11.34　多尺度速度合并](3-11-merge.md#figure) · [§12.176　公共输入](3-12-phase-tree.md#rule) · [§12.180　持续的负相关](3-12-phase-gain.md#main)
+[§11.34　多尺度速度合并](3-11-merge.md#figure) · [§12.176　公共输入](3-12-phase-tree.md#rule) · [§12.180　持续的负相关](3-12-phase-gain.md#main) · [§11.36　跨阶共振](3-11-winding.md#figure)

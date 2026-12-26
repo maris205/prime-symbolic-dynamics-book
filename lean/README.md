@@ -68,11 +68,13 @@ lean CommonSource.lean
 lean TwoWayReturn.lean
 lean ScaleMerge.lean
 lean PhaseMemory.lean
+lean SieveWinding.lean
 lean EndpointSpectrum.lean
 ~~~
 
 | 正文位置 | Lean 声明 | 已检查的数学命题 |
 |---|---|---|
+| 第 11.36、12.184、12.187 节的无界绕数 | <code>unbaker_baker</code>、<code>baker_unbaker</code>、<code>angle_alias</code>、<code>height_alias</code>、<code>joint_alias</code>、<code>factor_alias</code>、<code>phase_alias</code> | [有限条带双射、频率相遇与模平移](SieveWinding.lean)。[连续面积](../chapters/3-12-wind-return.md#map)、[实谱误差](../chapters/3-12-wind-product.md#product)与[渐近下界](../chapters/3-12-wind-escape.md#total)见书面证明。 |
 | 第 11.35、12.176–12.177 节的共享相位 | <code>walsh_diag</code>、<code>walsh_off</code>、<code>mean_zero</code>、<code>layer_energy</code>、<code>opposite_cost</code>、<code>opposite_pair</code> | [有限公共方向的正交性与反号配对能量](PhaseMemory.lean)。[连续角度协方差](../chapters/3-12-phase-energy.md#pair)与[跨块渐近](../chapters/3-12-phase-gain.md#main)见书面证明。 |
 | 第 11.34、12.168 节的多尺度合并 | <code>decode_encode</code>、<code>encode_decode</code>、<code>folded_threshold</code>、<code>unique_preimage</code>、<code>merge_mass</code> | [标号双射、有理门槛及倒速度总量](ScaleMerge.lean)。[实角折叠](../chapters/3-12-merge-fold.md#fold)与[临界指数](../chapters/3-12-merge-balance.md#main)见书面证明。 |
 | 第 11.33、12.160–12.165 节的反馈 | <code>input_roundtrip</code>、<code>paired_balance</code>、<code>mixed_probe</code>、<code>forced_reinforcement</code> | [八行双射、配对守恒、零投影与同频符号](TwoWayReturn.lean)。[自伴性](../chapters/3-12-twoway-operator.md#operator)与[混合方差下界](../chapters/3-12-twoway-bound.md#main)见书面证明。 |

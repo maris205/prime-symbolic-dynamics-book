@@ -87,6 +87,8 @@
 
 第 11.35 节比较共享相位的方差降幅、主导角格深度及两块协方差随高度窗的变号。运行 <code>python figures/henon-phase-memory.py</code> 生成。[图 11.35.1](henon-phase-memory.png) · [绘图程序](henon-phase-memory.py) · [读数说明](../chapters/3-11-phase-memory.md#figure)
 
+第 11.36 节比较六组共振的平移极值、实际速度下的窗方差及三阶筛轮乘积。运行 <code>python figures/henon-winding.py</code> 生成。[图 11.36.1](henon-winding.png) · [绘图程序](henon-winding.py) · [读数说明](../chapters/3-11-winding.md#figure)
+
 在书稿根目录运行以下命令可生成两张中文图。脚本使用 Python 3、NumPy、Matplotlib，图 8 的程序会输出实际计数。重算图 9 的原始 notebook 还使用 SciPy。八份 notebook 保留归档的输入、输出及内核元数据，可直接在书稿目录中打开。
 
 ~~~sh
