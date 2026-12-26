@@ -93,4 +93,4 @@ lean ShearedIntersections.lean
 
 临界核、距离积分、符号列最优性、增长分组下界和极限分布使用书面证明。有限检验和 Lean 声明都没有验证这些渐近推导。
 
-[§11.23　位置配对](3-11-adjacent.md#finite) · [§12.103　保面积映射](3-12-shear-map.md#map) · [§12.108　轨迹长度增长](3-12-shear-barrier.md#barrier) · [§12.109　角格任意重排](3-12-shear-placements.md#placement)
+[§11.23　位置配对](3-11-adjacent.md#finite) · [§12.103　保面积映射](3-12-shear-map.md#map) · [§12.108　轨迹长度增长](3-12-shear-barrier.md#barrier) · [§12.109　角格任意重排](3-12-shear-placements.md#placement) · [§11.25　筛轮和三通道方向差](3-11-henon-tiles.md#drive)

@@ -65,6 +65,8 @@
 
 第 11.24 节给出四块剪切的轨迹及改变顶层块比例时的两个方差降幅。运行 <code>python figures/henon-shear.py</code> 可再生成。[图 11.24.1](henon-shear.png) · [绘图程序](henon-shear.py) · [图解](../chapters/3-11-shear.md#figure) · [区间复算](../examples/henon_shear_certificate.py)
 
+第 11.25 节用两张筛轮和全部切口的方向差比较两个同密度日程。运行 <code>python figures/henon-tiles.py</code> 可再生成。[图 11.25.1](henon-tiles.png) · [绘图程序](henon-tiles.py) · [图解](../chapters/3-11-henon-tiles.md#drive) · [整数证书](../examples/henon_drive.py)
+
 在书稿根目录运行以下命令可生成两张中文图。脚本使用 Python 3、NumPy、Matplotlib，图 8 的程序会输出实际计数。重算图 9 的原始 notebook 还使用 SciPy。八份 notebook 保留归档的输入、输出及内核元数据，可直接在书稿目录中打开。
 
 ~~~sh

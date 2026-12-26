@@ -86,6 +86,8 @@
 
 第 6.20 节在单位圆的复振幅空间求相位更新的固定点，沿实际筛层给出相对坐标中的精确线性化，并求单层与多层的谱。[固定点](chapters/2-6-phase-fixed-points.md#fixed) · [微分](chapters/2-6-phase-fixed-points.md#tangent) · [谱与强收敛](chapters/2-6-phase-fixed-points.md#spectrum)
 
+第 6.21 节用逐个素数的反射判据，构造同局部计数、同掩码熵而时间方向不同的两种驱动。在实平面上从整轮多项式恢复原参数词。[反射判据](chapters/2-6-henon-reversal.md#reflection) · [同熵对照](chapters/2-6-henon-reversal.md#pair) · [参数次序](chapters/2-6-henon-reversal.md#faithful)
+
 分别研究沿位置变化的 $u_{k,n}$，以及沿层变化的函数 $F_k$。固定初值和观测后，先交换两张参数卡，严格验证返回间隔由 $(2,4)$ 变为 $(4,2)$。再检验只读新筛孔位、加入两段旧间隙这两种驱动手中各有多少信息。在同观测值的多个起点上，以最多数后继的频数给出任何确定性预测器的上界。拟研究的问题是用已知筛信息指定一族 $u$ 或函数，并给出误差随层数的界。逐层利用已知 $p^+$ 反求参数作为拟合基准；预测实验在知晓后继以前固定规则。[参数交换的有理区间证书（本地伴读）](source-audit.md#companion-driven-critical-returns) · [完整轮上的对照（本地伴读）](source-audit.md#companion-sieve-driven-prediction)
 
 本章也重审首篇论文的“老化”模型。对足够大的 $n$，给定 $u_n=u_c-\kappa/(\log n)^\alpha$、$\kappa,\alpha>0$，先说明初值分布和时间 $n$ 的推送测度，再计算三步词 $LRL$ 的概率。若用 $C_2$ 选定 $\kappa$，所得数值属于校准检验；从筛演化独立确定 $\kappa$ 并推出自然窗中相应统计量，则构成另一个明确的猜想。首篇校读给出了一个能检验此设想的弱收敛条件。[原式与冻结测度检验](source-audit.md)
@@ -184,6 +186,8 @@
 
 第 11.24 节检查四块轨迹在早先各层使用的方向编号。用同一张自然原点筛图复算五种规则，另以有理区间验证方差常数和最优混合比例。[图 11.24.1](chapters/3-11-shear.md#figure) · [方向碰撞](chapters/3-11-shear.md#collision) · [原点计数](chapters/3-11-shear.md#origin) · [程序](chapters/3-11-shear.md#run)
 
+第 11.25 节检查两套三阶酉矩阵在全部 $105$ 个切口的方向差，枚举两种格点运动的循环，再对自然原点逐行核验 $512$ 个高度的二通道参考计数。[图 11.25.1](chapters/3-11-henon-tiles.md#drive) · [整数证书](chapters/3-11-henon-tiles.md#certificate) · [循环](chapters/3-11-henon-tiles.md#grid) · [原点](chapters/3-11-henon-tiles.md#origin)
+
 ### 第 12 章　谱的可辨识性与长期问题
 
 固定要恢复的读数，在允许的窗口中检验它是否由所选谱观测唯一决定。第十章的一对同谱窗口给出反例，带平移的矩阵元则恢复指定的两点计数。从有限层走向长期增长率需要指定时钟和归一化。自然筛的长期谱与素数误差项的联系仍属开放问题。[第十二章正文](chapters/3-12-spectral-identifiability.md)
@@ -268,6 +272,10 @@
 
 第 12.108–12.109 节允许分组与方向读取更早各层。轨迹长度增长时，用移动父格的孤立响应给出反集中下界。位置跨度有界时，角格可任意重排，单点仍有条件正态极限。追踪组合数后，跨度缓慢增长的下界也成立。[有限斜率的长窗](chapters/3-12-shear-barrier.md#windows) · [反集中](chapters/3-12-shear-barrier.md#barrier) · [任意角格](chapters/3-12-shear-placements.md#placement) · [缓慢增长](chapters/3-12-shear-placements.md#slow)
 
+第 12.110–12.111 节让同一交汇在同一位置块中多次返回，引入线性双曲与 Hénon 格点置换。把第 6.21 节的日程放入三通道酉接合，证明通道数的限制、两项计数律和带组号的谱分辨。[格点周期](chapters/3-12-henon-tiles.md#cycles) · [最少通道数](chapters/3-12-henon-unitary.md#test) · [计数律](chapters/3-12-henon-unitary.md#operator) · [迹的恢复](chapters/3-12-henon-unitary.md#visible) · [反序等谱](chapters/3-12-henon-unitary.md#reverse)
+
+第 12.112–12.113 节用前缀排斥找出孤立响应，再由倒速度截断和至多六次的边界行列式控制低速组。二通道交换及固定三通道矩阵在规定跨度内均有单点反集中下界。[前缀排斥](chapters/3-12-tile-isolation.md#prefix) · [临界层](chapters/3-12-tile-isolation.md#isolated) · [实际谱定理](chapters/3-12-tile-spectrum.md#actual) · [小组号的处理](chapters/3-12-tile-spectrum.md#polynomial)
+
 ## 核心命题之间的依赖
 
 | 从已建立的事实出发 | 能推出的结论 | 继续前进所需的证据 |
@@ -289,6 +297,7 @@
 | 角格面积、临界相关核与优先舍入 | 纯筛孔的长窗极限、成对反馈在立方间隔上的对数平均界 | 任意平移的矩形窗能否保持对数界，能否同时压低平方根窗口内的逐点振荡 |
 | 共享交汇、两组距离矩与方向选择 | 两位历史的唯一共同改进、远距复用的限制、有限与连续最优规则 | 比较沿位置和沿角格共享的共同结构 |
 | 位置配对的两层修正、孤立响应及有条件的正态近似 | 临界核恒等式、平衡表的分类与增长分组的四次根障碍 | 考察共享轨迹上的角格如何随位置移动 |
-| 保面积剪切、距离矩乘积与任意角格的组合估计 | 一类非自治日程的最优共同降幅、受限跨度下的四次根障碍 | 允许同一轨迹在一个位置块内多次返回，另行检验自然原点 |
+| 保面积剪切、距离矩乘积与任意角格的组合估计 | 一类非自治日程的最优共同降幅、受限跨度下的四次根障碍 | 检验同一轨迹在一个位置块内多次返回的影响 |
+| 筛轮反射、三通道接合、角格前缀 | 同密度驱动可改变反演对称性，固定跨度的重复返回仍有四次根障碍 | 估计跨层复用时的相消，另行检验自然原点 |
 
 **选读专题。** 若要进一步研究真素数对，可固定筛深和窗长，计算模 3 分支有符号差在整轮平移下的均方，再与自然平方窗中的读数比较。它是跨篇的一个具体应用，各章的基本定律可以独立阅读。[第五章的同端点公式](chapters/2-5-exclusive-pair-history.md#mod3-endpoint) · [第十章的投影与平移](chapters/3-10-spectral-model.md#mod3-projection)
