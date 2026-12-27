@@ -100,4 +100,4 @@ lean lean/ResonanceChain.lean
 - [实际窗程序](../examples/henon_chain_windows.py)先用周期 Bernoulli 多项式精确积掉角度。$r\le60$ 时逐组算调和平均，对慢差频取高度中点，对快项分部积分。更大的窗把包内倒速度展开到一次项，对平方根保留第一项曲率修正，另计余项和越过整数格点的代价。程序保留直接求和与两种近似的交叠检查。默认 131073 个中点。上面选出的七个窗加密到 262147 个，三列方差与差值的改变量均小于 $3\cdot10^{-9}$。
 - [绘图程序](../figures/henon-chain.py)从两个脚本取数。[独立 Lean 文件](../lean/ResonanceChain.lean)验证严格下降链、幂次共振和有限重数恒等式。窗积分与渐近方差的推导见第十二章，未做形式化验证。
 
-[§11.36　六组与筛轮](3-11-winding.md#figure) · [§12.191　严格下降](3-12-chain-descent.md#path) · [§12.194　重数下界](3-12-chain-bound.md#main) · [§12.197　全谱首项](3-12-chain-total.md#main)
+[§11.36　六组与筛轮](3-11-winding.md#figure) · [§12.191　严格下降](3-12-chain-descent.md#path) · [§12.194　重数下界](3-12-chain-bound.md#main) · [§12.197　全谱首项](3-12-chain-total.md#main) · [§11.38　近邻选角](3-11-nearby.md#figure)

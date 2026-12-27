@@ -91,6 +91,8 @@
 
 第 11.37 节比较四包窗方差、长链极限和入口附近的协方差上界。运行 <code>python figures/henon-chain.py</code> 生成。[图 11.37.1](henon-chain.png) · [绘图程序](henon-chain.py) · [读数说明](../chapters/3-11-chain.md#figure)
 
+第 11.38 节比较全包分散的层积分和端部平滑在三个高度窗里的方差。运行 <code>python figures/henon-nearby.py</code> 生成。[图 11.38.1](henon-nearby.png) · [绘图程序](henon-nearby.py) · [读数说明](../chapters/3-11-nearby.md#figure)
+
 在书稿根目录运行以下命令可生成两张中文图。脚本使用 Python 3、NumPy、Matplotlib，图 8 的程序会输出实际计数。重算图 9 的原始 notebook 还使用 SciPy。八份 notebook 保留归档的输入、输出及内核元数据，可直接在书稿目录中打开。
 
 ~~~sh

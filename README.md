@@ -69,6 +69,8 @@
 
 **几乎每组都有伙伴，为什么还会留下波动？** 先数一个活跃组平均和多少组共用第一谐波。重复次数太少时，任意长的跨阶共振链也有方差下界。构造中一条长链在对齐窗里能省约 6.97% 的方差，换到全部速度组时，包间共享的收益在首项里消失。[两个高度窗](chapters/3-11-chain.md#figure) · [重复次数下界](chapters/3-12-chain-bound.md#main) · [链的构造](chapters/3-12-chain-packets.md#rule) · [单链极限](chapters/3-12-chain-transfer.md#limit) · [全谱首项](chapters/3-12-chain-total.md#main)
 
+**近邻组同频，怎样去掉四次根旁边的对数？** 全包逐位分散时，临界长度和整块长度有相同的方差首项。改为中间同角、两端逐位平滑，在筛孔驱动的二维返回里，联合均方根从 $R^{1/4}\sqrt{\log R}$ 降至 $R^{1/4}$ 量级。相应下界把剩余波动定位到组数约为 $\sqrt R$ 的块。[三窗实验](chapters/3-11-nearby.md#figure) · [保面积剪切](chapters/3-12-near-return.md#map) · [首项常数](chapters/3-12-near-constant.md#main) · [端部选角](chapters/3-12-near-taper.md#rule) · [全谱定理](chapters/3-12-near-floor.md#main) · [局部包下界](chapters/3-12-near-packets.md#main)
+
 **先读[全书主线与核心假设](framework.md)。** 其中用同一个模 30 的例子串起筛词、层间更新和谱读数，并列出把模型用于真实素数所需的额外估计。各章内容、原论文出处和图表另有索引。[全书大纲](outline.md) · [原论文对照](source-audit.md) · [图录与绘图代码](figures/README.md)
 
 | 篇 | 章节 | 从这里读各章 |

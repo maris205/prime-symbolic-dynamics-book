@@ -70,11 +70,13 @@ lean ScaleMerge.lean
 lean PhaseMemory.lean
 lean SieveWinding.lean
 lean ResonanceChain.lean
+lean NearbyPhase.lean
 lean EndpointSpectrum.lean
 ~~~
 
 | 正文位置 | Lean 声明 | 已检查的数学命题 |
 |---|---|---|
+| 第 11.38、12.198 节的近邻角格 | <code>complementary</code>、<code>code_bound</code>、<code>code_injective</code>、<code>code_surjective</code>、<code>code_bijection</code>、<code>unshift</code>、<code>shifted_injective</code>、<code>shifted_bijection</code> | [前缀覆盖、互补和循环平移](NearbyPhase.lean)。[连续余项](../chapters/3-12-near-taper.md#noise)及[全谱定理](../chapters/3-12-near-floor.md#main)见书面证明。 |
 | 第 11.37、12.191、12.195 节的共振链与重数 | <code>chain_bound</code>、<code>length_bound</code>、<code>no_infinite_descent</code>、<code>doubling_sharp</code>、<code>product_invariant</code>、<code>power_alias</code>、<code>power_edges</code>、<code>support_once</code>、<code>collision_identity</code> | [严格链长、幂次标号和有限计数](ResonanceChain.lean)。[方差下界](../chapters/3-12-chain-bound.md#main)和[全谱首项](../chapters/3-12-chain-total.md#main)见书面证明。 |
 | 第 11.36、12.184、12.187 节的无界绕数 | <code>unbaker_baker</code>、<code>baker_unbaker</code>、<code>angle_alias</code>、<code>height_alias</code>、<code>joint_alias</code>、<code>factor_alias</code>、<code>phase_alias</code> | [有限条带双射、频率相遇与模平移](SieveWinding.lean)。[连续面积](../chapters/3-12-wind-return.md#map)、[实谱误差](../chapters/3-12-wind-product.md#product)与[渐近下界](../chapters/3-12-wind-escape.md#total)见书面证明。 |
 | 第 11.35、12.176–12.177 节的共享相位 | <code>walsh_diag</code>、<code>walsh_off</code>、<code>mean_zero</code>、<code>layer_energy</code>、<code>opposite_cost</code>、<code>opposite_pair</code> | [有限公共方向的正交性与反号配对能量](PhaseMemory.lean)。[连续角度协方差](../chapters/3-12-phase-energy.md#pair)与[跨块渐近](../chapters/3-12-phase-gain.md#main)见书面证明。 |
