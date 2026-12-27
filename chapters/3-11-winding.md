@@ -82,4 +82,4 @@ lean lean/SieveWinding.lean
 
 [六组程序](../examples/henon_winding_six.py)用有理数逐项比较 Bernoulli 公式和 30 格跳点累计，并在小例上直接数谱线。[筛轮程序](../examples/henon_winding_product.py)检查 2436 个有理点的正反变换和角度读出，另查 6804 个同频项的整数条件与模相位，并将复数和与有限乘积比对。[绘图程序](../figures/henon-winding.py)直接调用两者。[Lean 文件](../lean/SieveWinding.lean)验证有限格点双射和共振标号恒等式。它没有形式化连续窗的积分与渐近下界。
 
-[§11.35　共享相位](3-11-phase-memory.md#figure) · [§12.184　非自治保面积返回](3-12-wind-return.md#map) · [§12.190　只用重数](3-12-wind-density.md#main)
+[§11.35　共享相位](3-11-phase-memory.md#figure) · [§12.184　非自治保面积返回](3-12-wind-return.md#map) · [§12.190　只用重数](3-12-wind-density.md#main) · [§11.37　长链的两个高度窗](3-11-chain.md#figure)

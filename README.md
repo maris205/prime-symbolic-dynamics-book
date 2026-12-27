@@ -67,6 +67,8 @@
 
 **无界绕数能把低阶消去变成总误差的改进吗？** 让二次踢动决定不同组能否相遇，用分条重排保留绕圈时的原像编号。六组例子把局部方差从 1 压到 13/30。更大的筛轮能同时削弱越来越多的低阶读数，却仍有移动的高阶和无伙伴的第一谐波。[图与复算](chapters/3-11-winding.md#figure) · [二维返回](chapters/3-12-wind-return.md#map) · [六组极值](chapters/3-12-wind-six.md#optimum) · [筛轮乘积](chapters/3-12-wind-product.md#product) · [必要条件](chapters/3-12-wind-escape.md#necessary) · [重数下界](chapters/3-12-wind-density.md#main)
 
+**几乎每组都有伙伴，为什么还会留下波动？** 先数一个活跃组平均和多少组共用第一谐波。重复次数太少时，任意长的跨阶共振链也有方差下界。构造中一条长链在对齐窗里能省约 6.97% 的方差，换到全部速度组时，包间共享的收益在首项里消失。[两个高度窗](chapters/3-11-chain.md#figure) · [重复次数下界](chapters/3-12-chain-bound.md#main) · [链的构造](chapters/3-12-chain-packets.md#rule) · [单链极限](chapters/3-12-chain-transfer.md#limit) · [全谱首项](chapters/3-12-chain-total.md#main)
+
 **先读[全书主线与核心假设](framework.md)。** 其中用同一个模 30 的例子串起筛词、层间更新和谱读数，并列出把模型用于真实素数所需的额外估计。各章内容、原论文出处和图表另有索引。[全书大纲](outline.md) · [原论文对照](source-audit.md) · [图录与绘图代码](figures/README.md)
 
 | 篇 | 章节 | 从这里读各章 |

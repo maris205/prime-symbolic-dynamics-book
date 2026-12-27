@@ -89,6 +89,8 @@
 
 第 11.36 节比较六组共振的平移极值、实际速度下的窗方差及三阶筛轮乘积。运行 <code>python figures/henon-winding.py</code> 生成。[图 11.36.1](henon-winding.png) · [绘图程序](henon-winding.py) · [读数说明](../chapters/3-11-winding.md#figure)
 
+第 11.37 节比较四包窗方差、长链极限和入口附近的协方差上界。运行 <code>python figures/henon-chain.py</code> 生成。[图 11.37.1](henon-chain.png) · [绘图程序](henon-chain.py) · [读数说明](../chapters/3-11-chain.md#figure)
+
 在书稿根目录运行以下命令可生成两张中文图。脚本使用 Python 3、NumPy、Matplotlib，图 8 的程序会输出实际计数。重算图 9 的原始 notebook 还使用 SciPy。八份 notebook 保留归档的输入、输出及内核元数据，可直接在书稿目录中打开。
 
 ~~~sh

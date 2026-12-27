@@ -210,6 +210,8 @@
 
 第 11.36 节穷举六个组的平移选择，比较极限方差和真实速度下的有限窗，再复算筛轮乘积前三阶的振幅。[图 11.36.1](chapters/3-11-winding.md#figure) · [有限窗](chapters/3-11-winding.md#height) · [复算](chapters/3-11-winding.md#run)
 
+第 11.37 节对同一套相位规则比较四包、长链及靠近入口的两包，分别检查真实门槛、旋转平均和协方差上界。[图 11.37.1](chapters/3-11-chain.md#figure) · [长链常数](chapters/3-11-chain.md#limit) · [复算](chapters/3-11-chain.md#run)
+
 ### 第 12 章　谱的可辨识性与长期问题
 
 固定要恢复的读数，在允许的窗口中检验它是否由所选谱观测唯一决定。第十章的一对同谱窗口给出反例，带平移的矩阵元则恢复指定的两点计数。从有限层走向长期增长率需要指定时钟和归一化。自然筛的长期谱与素数误差项的联系仍属开放问题。[第十二章正文](chapters/3-12-spectral-identifiability.md)
@@ -344,6 +346,10 @@
 
 第 12.187–12.190 节让多重筛除记录决定绕数之比和模平移。证明低阶读数的乘积衰减与高阶增强，给出总误差的子列指数及直接用重数增长时的下界。[固定日程](chapters/3-12-wind-wheel.md#schedule) · [低阶乘积](chapters/3-12-wind-product.md#product) · [总误差](chapters/3-12-wind-escape.md#total) · [无伙伴计数](chapters/3-12-wind-escape.md#necessary) · [直接使用重数](chapters/3-12-wind-density.md#main)
 
+第 12.191–12.194 节由整数绕数的严格下降转向第一谐波的重复次数。用平方根门槛的曲率、各阶同频的带权计数和 Fejér 核，给出允许任意大绕数的窗方差下界。[链长](chapters/3-12-chain-descent.md#path) · [曲率](chapters/3-12-chain-curve.md#estimate) · [带权计数](chapters/3-12-chain-collisions.md#count) · [一般下界](chapters/3-12-chain-bound.md#main)
+
+第 12.195–12.197 节用筛孔和奇标号构造越来越长的十一倍共振链，算出单链的净负相关，再对全部块证明方差首项。[地址与相位](chapters/3-12-chain-packets.md#rule) · [旋转平均](chapters/3-12-chain-transfer.md#limit) · [全谱首项](chapters/3-12-chain-total.md#main)
+
 ## 核心命题之间的依赖
 
 | 从已建立的事实出发 | 能推出的结论 | 继续前进所需的证据 |
@@ -372,5 +378,6 @@
 | 非局部保面积返回、折叠重数与响应行数 | 远处的孤立响应可以相消，两步 Hénon 返回仍保留四次根波动 | 增加相遇机会并检验符号与幅度，另行检验自然原点 |
 | 细分速度组、连续角度与成对反号 | 跨块净抵消、第一谐波的必要条件、有界绕数下界 | 寻找能同时消去早期组第一谐波和对应高度频率的返回规则 |
 | 多重筛除、无界绕数、二次踢动与角度读出 | 六组极值、筛轮的低阶消去与高阶增强、无伙伴第一谐波下界 | 减少没有伙伴的第一谐波，同时控制所有移动频段的能量 |
+| 同阶标号重数、门槛曲率与长链共振 | 方差下界、单链降幅与全谱方差的首项 | 增加重复次数，同时在正比例的晚期包上检查真实高度内积 |
 
 **选读专题。** 若要进一步研究真素数对，可固定筛深和窗长，计算模 3 分支有符号差在整轮平移下的均方，再与自然平方窗中的读数比较。它是跨篇的一个具体应用，各章的基本定律可以独立阅读。[第五章的同端点公式](chapters/2-5-exclusive-pair-history.md#mod3-endpoint) · [第十章的投影与平移](chapters/3-10-spectral-model.md#mod3-projection)
