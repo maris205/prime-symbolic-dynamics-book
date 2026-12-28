@@ -214,6 +214,8 @@
 
 第 11.38 节比较三种近邻选角，在三个高度窗里分开同角项和端部余项，复算全包分散的极限积分。[图 11.38.1](chapters/3-11-nearby.md#figure) · [三窗数据](chapters/3-11-nearby.md#windows) · [复算](chapters/3-11-nearby.md#run)
 
+第 11.39 节区分同一高度频带的投影、两阶合计方差与全谱方差首项。以真实调和速度计算五对相邻块，再以两组截断复算对数周期曲线。[图 11.39.1](chapters/3-11-joint.md#figure) · [数据](chapters/3-11-joint.md#windows) · [全谱曲线](chapters/3-11-joint.md#profile) · [复算](chapters/3-11-joint.md#run)
+
 ### 第 12 章　谱的可辨识性与长期问题
 
 固定要恢复的读数，在允许的窗口中检验它是否由所选谱观测唯一决定。第十章的一对同谱窗口给出反例，带平移的矩阵元则恢复指定的两点计数。从有限层走向长期增长率需要指定时钟和归一化。自然筛的长期谱与素数误差项的联系仍属开放问题。[第十二章正文](chapters/3-12-spectral-identifiability.md)
@@ -356,6 +358,8 @@
 
 第 12.201–12.205 节用中段同角与两端平滑去掉对数因子，证明相应的四次根下界。再以谐波与高度联合平均，给出有协方差条件的局部包子列下界。[权重的实现](chapters/3-12-near-taper.md#rule) · [正弦奇延拓](chapters/3-12-near-early.md#integral) · [晚期入口](chapters/3-12-near-late.md#entrance) · [精确量级](chapters/3-12-near-floor.md#main) · [固定平移表](chapters/3-12-near-floor.md#fixed) · [局部包](chapters/3-12-near-packets.md#main)
 
+第 12.206–12.212 节联合调节非单调绕数与二次踢动。由驻相展开得到全谱首项，以相邻尺度二倍共振证明一致的方差收益，给出整块及小幂次分段的四次根下界。[三种频率](chapters/3-12-joint-scale.md#setup) · [格点对偶波](chapters/3-12-joint-poisson.md#main) · [首项公式](chapters/3-12-joint-energy.md#main) · [两带下界](chapters/3-12-joint-floor.md#main) · [相邻配对](chapters/3-12-joint-pair.md#rule) · [全周期检验](chapters/3-12-joint-gain.md#main) · [踢动失配](chapters/3-12-joint-gain.md#detune) · [四带下界](chapters/3-12-joint-finite.md#four)
+
 ## 核心命题之间的依赖
 
 | 从已建立的事实出发 | 能推出的结论 | 继续前进所需的证据 |
@@ -386,5 +390,6 @@
 | 多重筛除、无界绕数、二次踢动与角度读出 | 六组极值、筛轮的低阶消去与高阶增强、无伙伴第一谐波下界 | 减少没有伙伴的第一谐波，同时控制所有移动频段的能量 |
 | 同阶标号重数、门槛曲率与长链共振 | 方差下界、单链降幅与全谱方差的首项 | 增加重复次数，同时在正比例的晚期包上检查真实高度内积 |
 | 逐位剪切、近邻同频和端部平滑 | 消去全谱均方根的对数因子，给出四次根下界的适用范围 | 在组数与 $\sqrt R$ 同阶的块上同时耦合绕数、二次踢动与高度相位 |
+| 非单调绕数、二次踢动与乘积频率 | 全谱方差的首项可下降，倍角关系仍给出四次根下界 | 让角度在驻相区间内变化，重新估计振幅和端部误差 |
 
 **选读专题。** 若要进一步研究真素数对，可固定筛深和窗长，计算模 3 分支有符号差在整轮平移下的均方，再与自然平方窗中的读数比较。它是跨篇的一个具体应用，各章的基本定律可以独立阅读。[第五章的同端点公式](chapters/2-5-exclusive-pair-history.md#mod3-endpoint) · [第十章的投影与平移](chapters/3-10-spectral-model.md#mod3-projection)

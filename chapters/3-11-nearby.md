@@ -53,4 +53,4 @@ lean lean/NearbyPhase.lean
 - [单块模拟](../examples/henon_nearby_window.py)按角度跳点排序并对每一格精确积分，仍有浮点舍入误差。利用单块公共角与翻转表独立的事实直接抽样逐位表。将归一高度分成 64 个等长区间，各自独立抽取四组高度与翻转表，种子为 120198。端部方案的读数按条件均值与余项的平方和估计，交叉项期望为零。标准误由各高度小区间内的样本方差给出。程序还用有理格点直接数谱线，检查角积分、前缀分层和条件均值。
 - [绘图程序](../figures/henon-nearby.py)复用以上两个脚本。[独立 Lean 文件](../lean/NearbyPhase.lean)核对任意固定翻转表下的互补、前缀双射与整数循环平移。连续积分、概率估计和全谱渐近仍为书面证明。
 
-[§11.37　长链](3-11-chain.md#figure) · [§12.198　二维返回](3-12-near-return.md#map) · [§12.204　去掉对数](3-12-near-floor.md#main) · [§12.205　局部包的下界](3-12-near-packets.md#main)
+[§11.37　长链](3-11-chain.md#figure) · [§12.198　二维返回](3-12-near-return.md#map) · [§12.204　去掉对数](3-12-near-floor.md#main) · [§12.205　局部包的下界](3-12-near-packets.md#main) · [§11.39　跨阶相遇](3-11-joint.md#figure)

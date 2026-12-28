@@ -71,6 +71,8 @@
 
 **近邻组同频，怎样去掉四次根旁边的对数？** 全包逐位分散时，临界长度和整块长度有相同的方差首项。改为中间同角、两端逐位平滑，在筛孔驱动的二维返回里，联合均方根从 $R^{1/4}\sqrt{\log R}$ 降至 $R^{1/4}$ 量级。相应下界把剩余波动定位到组数约为 $\sqrt R$ 的块。[三窗实验](chapters/3-11-nearby.md#figure) · [保面积剪切](chapters/3-12-near-return.md#map) · [首项常数](chapters/3-12-near-constant.md#main) · [端部选角](chapters/3-12-near-taper.md#rule) · [全谱定理](chapters/3-12-near-floor.md#main) · [局部包下界](chapters/3-12-near-packets.md#main)
 
+**三种频率对齐以后，方差能降多少？** 后块的绕数与二次踢动标号同时减半，第二谐波便能抵消前块第一谐波的一部分。在 $0<\alpha<1/3$ 时，一套固定配对使全谱方差相对原递增绕数的渐近降幅超过 $1\%$。在整块或小幂次分段共角、两端平滑的模型中，均方根仍为四次根量级。[双块与全谱对照](chapters/3-11-joint.md#figure) · [驻相展开](chapters/3-12-joint-poisson.md#main) · [配对日程](chapters/3-12-joint-pair.md#rule) · [全周期证明](chapters/3-12-joint-gain.md#main) · [四条频带的限制](chapters/3-12-joint-finite.md#four)
+
 **先读[全书主线与核心假设](framework.md)。** 其中用同一个模 30 的例子串起筛词、层间更新和谱读数，并列出把模型用于真实素数所需的额外估计。各章内容、原论文出处和图表另有索引。[全书大纲](outline.md) · [原论文对照](source-audit.md) · [图录与绘图代码](figures/README.md)
 
 | 篇 | 章节 | 从这里读各章 |
