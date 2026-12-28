@@ -89,4 +89,4 @@ lean lean/JointReturn.lean
 - [全周期检验](../examples/henon_joint_certificate.py)只用整数和有理数作判定，独立于图中曲线。程序中的断言须开启。
 - [Lean 文件](../lean/JointReturn.lean)核对低阶因数分解、整数踢动的匹配、重复层邻接关系及[四带下界](3-12-joint-finite.md#four)中的整数比较。驻相、级数极限、范数递推及全周期检验的正确性论证见正文。
 
-[§11.38　近邻选角](3-11-nearby.md#figure) · [§12.206　三个频率](3-12-joint-scale.md#setup) · [§12.209　整块下界](3-12-joint-floor.md#main) · [§12.212　分段下界](3-12-joint-finite.md#main)
+[§11.38　近邻选角](3-11-nearby.md#figure) · [§12.206　三个频率](3-12-joint-scale.md#setup) · [§12.209　整块下界](3-12-joint-floor.md#main) · [§12.212　分段下界](3-12-joint-finite.md#main) · [§11.40　驻相剪切](3-11-stationary-shear.md#figure)

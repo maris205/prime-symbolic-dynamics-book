@@ -73,6 +73,8 @@
 
 **三种频率对齐以后，方差能降多少？** 后块的绕数与二次踢动标号同时减半，第二谐波便能抵消前块第一谐波的一部分。在 $0<\alpha<1/3$ 时，一套固定配对使全谱方差相对原递增绕数的渐近降幅超过 $1\%$。在整块或小幂次分段共角、两端平滑的模型中，均方根仍为四次根量级。[双块与全谱对照](chapters/3-11-joint.md#figure) · [驻相展开](chapters/3-12-joint-poisson.md#main) · [配对日程](chapters/3-12-joint-pair.md#rule) · [全周期证明](chapters/3-12-joint-gain.md#main) · [四条频带的限制](chapters/3-12-joint-finite.md#four)
 
+**在驻相区间里往返转动一次，能突破四次根吗？** 多重筛除驱动的 Hénon 剪切能改变局部倍角关系，但同频分量经过相同的二次相位，旧频带仍有能量。更低的高度窗里又出现零阶驻点。对书中固定幅度的正弦剪切及 $0<\alpha<1/3$，联合均方根升至 $R^{1/2}$ 量级。[图与实算](chapters/3-11-stationary-shear.md#figure) · [返回构造](chapters/3-12-shear-return.md#rule) · [零阶驻点](chapters/3-12-shear-zero.md#main) · [全谱定理](chapters/3-12-shear-floor.md#main) · [周期剪切检验](chapters/3-12-shear-linear.md#necessary) · [缩幅对照](chapters/3-12-shear-decay.md#main)
+
 **先读[全书主线与核心假设](framework.md)。** 其中用同一个模 30 的例子串起筛词、层间更新和谱读数，并列出把模型用于真实素数所需的额外估计。各章内容、原论文出处和图表另有索引。[全书大纲](outline.md) · [原论文对照](source-audit.md) · [图录与绘图代码](figures/README.md)
 
 | 篇 | 章节 | 从这里读各章 |

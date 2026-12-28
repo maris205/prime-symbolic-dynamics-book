@@ -170,4 +170,6 @@ $$
 
 对端部平滑模型，先将整块速度和作 Poisson 展开。角谐波 $k$ 和对偶整数 $j$ 共同决定高度主相位，跨阶相遇由 $kq,km,kj$ 三项控制。取第二阶接第一阶可以获得负相关，宽度修正在 $\alpha=1/3$ 开始影响首项。分段数按足够小的正幂增长时，四倍频带反复读到同一地址，前一轮抵消后，倍角使更多项同向。下一步应研究角度在一个驻相区间内已经显著变化时的振幅。[首项公式](chapters/3-12-joint-energy.md#main) · [相位修正](chapters/3-12-joint-poisson.md#width) · [全谱收益](chapters/3-12-joint-gain.md#main) · [分段下界](chapters/3-12-joint-finite.md#main)
 
+在 $X$ 个组中让剪切每隔 $\sqrt X$ 组往返一次，会同时影响两个高度尺度。$R\asymp X^2$ 上，空间 Fourier 分量获得二次相位，频带平均仍保留倍角限制。$R\asymp X^{3/2}$ 上，门槛斜率与空间频率相遇，零阶波主导书中固定幅度正弦剪切的全谱方差。下一步可考察空间频率随位置漂移的剪切，并跟踪两种高度窗。[局部传播](chapters/3-12-shear-fresnel.md#defect) · [高度平均](chapters/3-12-shear-bands.md#main) · [全谱方差](chapters/3-12-shear-floor.md#main) · [缩幅门槛](chapters/3-12-shear-decay.md#main)
+
 原生成元和上述几种离散模型都未给出希尔伯特–波利亚所需的谱。仍待解决的是整轮平均差 $D_z$ 的精确渐近、临界分布的精确维数，以及自然素数窗中同一间距在奇偶序号之间的抵消强度。[两状态历史权重](chapters/3-12-henon-history.md#repeats)在 $p^2,p^3,pq$ 三处均未能给出正确的欧拉系数。仍需说明哪一种返回机制能产生这些系数。最终要独立构造自伴算子及其定义域，并证明谱与全部非平凡零点经 $\rho\mapsto(\rho-\tfrac12)/i$ 变换后的数值和重数相符。
