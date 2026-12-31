@@ -97,6 +97,8 @@
 
 第 11.40 节比较局部倍角偏差与更低高度窗内零阶驻点的能量。运行 <code>python figures/henon-stationary-shear.py</code> 生成。[图 11.40.1](henon-stationary-shear.png) · [绘图程序](henon-stationary-shear.py) · [读数说明](../chapters/3-11-stationary-shear.md#figure)
 
+第 11.41 节对照变频波的高度分布与相邻两阶的方差比。运行 <code>python figures/henon-chirp.py</code> 生成。[图 11.41.1](henon-chirp.png) · [绘图程序](henon-chirp.py) · [读数说明](../chapters/3-11-chirp.md#figure)
+
 在书稿根目录运行以下命令可生成两张中文图。脚本使用 Python 3、NumPy、Matplotlib，图 8 的程序会输出实际计数。重算图 9 的原始 notebook 还使用 SciPy。八份 notebook 保留归档的输入、输出及内核元数据，可直接在书稿目录中打开。
 
 ~~~sh

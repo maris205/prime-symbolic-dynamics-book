@@ -67,4 +67,4 @@ $$
 
 下一种可检验的选择是让局部空间频率随组序号变化，考察其局部 Fourier 能量怎样与门槛斜率相遇。检验时要同时覆盖原临界窗以及更低的高度窗。对非周期剪切，本文尚未给出相应的全谱上界或下界。
 
-[§12.220　周期剪切的必要条件](3-12-shear-linear.md#necessary) · [§12.213　筛孔返回](3-12-shear-return.md#rule) · [§11.40　实算](3-11-stationary-shear.md#figure)
+[§12.220　周期剪切的必要条件](3-12-shear-linear.md#necessary) · [§12.213　筛孔返回](3-12-shear-return.md#rule) · [§11.40　实算](3-11-stationary-shear.md#figure) · [§12.222　变频剪切](3-12-chirp-return.md#rule)

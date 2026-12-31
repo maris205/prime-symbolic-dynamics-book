@@ -75,6 +75,8 @@
 
 **在驻相区间里往返转动一次，能突破四次根吗？** 多重筛除驱动的 Hénon 剪切能改变局部倍角关系，但同频分量经过相同的二次相位，旧频带仍有能量。更低的高度窗里又出现零阶驻点。对书中固定幅度的正弦剪切及 $0<\alpha<1/3$，联合均方根升至 $R^{1/2}$ 量级。[图与实算](chapters/3-11-stationary-shear.md#figure) · [返回构造](chapters/3-12-shear-return.md#rule) · [零阶驻点](chapters/3-12-shear-zero.md#main) · [全谱定理](chapters/3-12-shear-floor.md#main) · [周期剪切检验](chapters/3-12-shear-linear.md#necessary) · [缩幅对照](chapters/3-12-shear-decay.md#main)
 
+**让空间频率随位置改变，能把抵消传给下一层吗？** 升频能将一部分能量移出短窗。按 $\sqrt2$ 的局部斜率比同步相邻两块，在 $0<\alpha<1/5$ 时，前块奇数阶可与后块对应的偶数阶相消。在这一组宽范围内，若剪切幅度保持在书中给定的正区间，最大与最小斜率之比小于四，仍有无穷多个窗的全谱均方根至少为平方根量级。实验使用 $\alpha=1/12$，此时该下界覆盖斜率比小于 32 的情形。[图与实算](chapters/3-11-chirp.md#figure) · [高度分布](chapters/3-12-chirp-mass.md#main) · [逐窗定理](chapters/3-12-chirp-floor.md#main) · [两块同步](chapters/3-12-chirp-lock.md#cancel) · [连续两层的限制](chapters/3-12-chirp-chain.md#main) · [多层下界](chapters/3-12-chirp-grid.md#main)
+
 **先读[全书主线与核心假设](framework.md)。** 其中用同一个模 30 的例子串起筛词、层间更新和谱读数，并列出把模型用于真实素数所需的额外估计。各章内容、原论文出处和图表另有索引。[全书大纲](outline.md) · [原论文对照](source-audit.md) · [图录与绘图代码](figures/README.md)
 
 | 篇 | 章节 | 从这里读各章 |

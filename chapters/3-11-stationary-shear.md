@@ -73,4 +73,4 @@ lean lean/StationaryShear.lean
 
 [绘图程序](../figures/henon-stationary-shear.py)另用 256 点圆周网格，核对直接传播与倍角偏差公式。[独立 Lean 文件](../lean/StationaryShear.lean)验证整数频率碰撞和活跃区间的若干有限推论。连续驻相、傅里叶估计和全谱上下界仍由正文证明。
 
-[§11.39　跨阶相遇](3-11-joint.md#figure) · [§12.213　筛除驱动的返回](3-12-shear-return.md#rule) · [§12.220　周期剪切检验](3-12-shear-linear.md#necessary) · [§12.221　衰减门槛](3-12-shear-decay.md#main)
+[§11.39　跨阶相遇](3-11-joint.md#figure) · [§12.213　筛除驱动的返回](3-12-shear-return.md#rule) · [§12.220　周期剪切检验](3-12-shear-linear.md#necessary) · [§12.221　衰减门槛](3-12-shear-decay.md#main) · [§11.41　变频同步](3-11-chirp.md#figure)

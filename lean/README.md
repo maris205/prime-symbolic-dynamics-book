@@ -73,11 +73,13 @@ lean ResonanceChain.lean
 lean NearbyPhase.lean
 lean JointReturn.lean
 lean StationaryShear.lean
+lean ChirpResonance.lean
 lean EndpointSpectrum.lean
 ~~~
 
 | 正文位置 | Lean 声明 | 已检查的数学命题 |
 |---|---|---|
+| 第 11.41、12.228 节的变频驻点 | <code>twice_square_ne_square</code>、<code>no_twice_square</code>、<code>order_bound</code>、<code>scale_bounds</code>、<code>no_fourfold</code>、<code>same_scale</code>、<code>isolated</code> | [二进尺度与相遇整数条件](ChirpResonance.lean)。[交点积分](../chapters/3-12-chirp-overlap.md#integral)与[全谱下界](../chapters/3-12-chirp-chain.md#main)见正文。 |
 | 第 11.40、12.213–12.221 节的零阶驻点 | <code>no_adjacent</code>、<code>square_ratio</code>、<code>scale_sixteen_match</code>、<code>disjoint_or_distinct</code>、<code>periodic_first_overlap</code> 等 | [频率碰撞与区间相交的整数条件](StationaryShear.lean)。[驻相](../chapters/3-12-shear-zero.md#main)、[全谱结论](../chapters/3-12-shear-floor.md#main)及[缩幅门槛](../chapters/3-12-shear-decay.md#main)见正文。 |
 | 第 11.39、12.206–12.212 节的跨阶相遇 | <code>product_two_sign</code>、<code>cancel_two_iff</code>、<code>rational_schedule</code>、<code>repeated_pair</code>、<code>lower_neighbor</code>、<code>upper_neighbor</code>、<code>dyadic_step_two</code>、<code>dyadic_step_four</code> 等 | [有限频率、邻层和整数比较](JointReturn.lean)。[全谱公式](../chapters/3-12-joint-energy.md#main)、[全周期证明](../chapters/3-12-joint-gain.md#main)及[四带范数递推](../chapters/3-12-joint-finite.md#four)见正文。 |
 | 第 11.38、12.198 节的近邻角格 | <code>complementary</code>、<code>code_bound</code>、<code>code_injective</code>、<code>code_surjective</code>、<code>code_bijection</code>、<code>unshift</code>、<code>shifted_injective</code>、<code>shifted_bijection</code> | [前缀覆盖、互补和循环平移](NearbyPhase.lean)。[连续余项](../chapters/3-12-near-taper.md#noise)及[全谱定理](../chapters/3-12-near-floor.md#main)见书面证明。 |

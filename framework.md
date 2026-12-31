@@ -172,4 +172,6 @@ $$
 
 在 $X$ 个组中让剪切每隔 $\sqrt X$ 组往返一次，会同时影响两个高度尺度。$R\asymp X^2$ 上，空间 Fourier 分量获得二次相位，频带平均仍保留倍角限制。$R\asymp X^{3/2}$ 上，门槛斜率与空间频率相遇，零阶波主导书中固定幅度正弦剪切的全谱方差。下一步可考察空间频率随位置漂移的剪切，并跟踪两种高度窗。[局部传播](chapters/3-12-shear-fresnel.md#defect) · [高度平均](chapters/3-12-shear-bands.md#main) · [全谱方差](chapters/3-12-shear-floor.md#main) · [缩幅门槛](chapters/3-12-shear-decay.md#main)
 
+变频剪切把第 $k$ 个角谐波和第 $r$ 个空间频率的波动按 $t=r u^2\Phi'(u)/(ka)$ 分配到不同高度，其中 $a=cR/X^{3/2}$。即使多个位置进入同一高度，单波质量仍由位置积分给出。相邻块在相对位置上同步，可让第一、第二谐波配对。若后块的第一阶继续寻找伙伴，每跨过 $d$ 层，位置与斜率的乘积就要至少缩小到原来的 $2^{-d/2}$。在连续单层中取加权最小值，可检出一条无法抵消的波。[推前公式](chapters/3-12-chirp-mass.md#main) · [驻点相遇](chapters/3-12-chirp-overlap.md#main) · [相邻配对](chapters/3-12-chirp-lock.md#main) · [连续两层下界](chapters/3-12-chirp-chain.md#test) · [位置与斜率](chapters/3-12-chirp-grid.md#weight)
+
 原生成元和上述几种离散模型都未给出希尔伯特–波利亚所需的谱。仍待解决的是整轮平均差 $D_z$ 的精确渐近、临界分布的精确维数，以及自然素数窗中同一间距在奇偶序号之间的抵消强度。[两状态历史权重](chapters/3-12-henon-history.md#repeats)在 $p^2,p^3,pq$ 三处均未能给出正确的欧拉系数。仍需说明哪一种返回机制能产生这些系数。最终要独立构造自伴算子及其定义域，并证明谱与全部非平凡零点经 $\rho\mapsto(\rho-\tfrac12)/i$ 变换后的数值和重数相符。
