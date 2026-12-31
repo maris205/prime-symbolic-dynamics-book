@@ -93,4 +93,4 @@ lean lean/ChirpResonance.lean
 - [两块同步](../examples/henon_chirp_lock.py)使用 4096 至 32768 小段和复合 Boole 积分，网格加倍、节点从 32 增至 48 后最大变化约 $2.38\cdot10^{-9}$。另用有理数核对速度和端部多项式。
 - [绘图程序](../figures/henon-chirp.py)复用单波密度和双块比值，累计曲线按网格梯形积分。[独立 Lean 文件](../lean/ChirpResonance.lean)核对低阶频率相遇的整数条件。谱渐近、积分换元和二范数估计见书面证明。
 
-[§11.40　等频剪切](3-11-stationary-shear.md#figure) · [§12.222　变频返回](3-12-chirp-return.md#rule) · [§12.229　逐窗定理](3-12-chirp-floor.md#main) · [§12.232　跨层限制](3-12-chirp-chain.md#main)
+[§11.40　等频剪切](3-11-stationary-shear.md#figure) · [§12.222　变频返回](3-12-chirp-return.md#rule) · [§12.229　逐窗定理](3-12-chirp-floor.md#main) · [§12.232　跨层限制](3-12-chirp-chain.md#main) · [§11.42　重复层配对](3-11-repeat.md#figure)

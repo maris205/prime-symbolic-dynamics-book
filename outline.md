@@ -220,6 +220,8 @@
 
 第 11.41 节分别测量单个复波的高度分布、筛孔升频后的第一角谐波和相邻两块同步的剩余方差比。[图 11.41.1](chapters/3-11-chirp.md#figure) · [单波质量](chapters/3-11-chirp.md#mass) · [六窗对照](chapters/3-11-chirp.md#windows) · [两块同步](chapters/3-11-chirp.md#lock) · [复算](chapters/3-11-chirp.md#run)
 
+第 11.42 节在重复块内部和后继两层分别检验谐波相消，比较原端部与统一相对端长后的方差比。[图 11.42.1](chapters/3-11-repeat.md#figure) · [真实门槛实验](chapters/3-11-repeat.md#ratios) · [驻相近似](chapters/3-11-repeat.md#template) · [复算](chapters/3-11-repeat.md#run)
+
 ### 第 12 章　谱的可辨识性与长期问题
 
 固定要恢复的读数，在允许的窗口中检验它是否由所选谱观测唯一决定。第十章的一对同谱窗口给出反例，带平移的矩阵元则恢复指定的两点计数。从有限层走向长期增长率需要指定时钟和归一化。自然筛的长期谱与素数误差项的联系仍属开放问题。[第十二章正文](chapters/3-12-spectral-identifiability.md)
@@ -370,6 +372,10 @@
 
 第 12.228–12.233 节对筛孔驱动的升频曲线证明逐窗平方根律。再允许一般的光滑曲线，构造相邻块的逐阶抵消，用位置和斜率的乘积控制跳层配对。[相遇条件](chapters/3-12-chirp-overlap.md#main) · [逐窗定理](chapters/3-12-chirp-floor.md#main) · [允许折返](chapters/3-12-chirp-fold.md#main) · [相邻同步](chapters/3-12-chirp-lock.md#cancel) · [连续两层](chapters/3-12-chirp-chain.md#main) · [多层下界](chapters/3-12-chirp-grid.md#main)
 
+第 12.234–12.236 节让重复层和后继两层共用四个相位。证明前三组谐波的主项抵消，再检出最后一块新出现的第一阶。[四块结构](chapters/3-12-repeat-rule.md#rule) · [配对定理](chapters/3-12-repeat-lock.md#main) · [最低绕数](chapters/3-12-repeat-escape.md#main)
+
+第 12.237–12.241 节以两个公共角符号区分角平移和空间相移，对固定正幅度的正弦剪切去掉斜率比限制。最后在一条固定组宽指数的子列上计算统一端长的收益。[振幅间隔](chapters/3-12-repeat-bessel.md#main) · [一般定理](chapters/3-12-repeat-minimum.md#main) · [共同位置检验](chapters/3-12-repeat-test.md#main) · [四轮归纳](chapters/3-12-repeat-floor.md#main) · [两条衰减律](chapters/3-12-repeat-rate.md#statement)
+
 ## 核心命题之间的依赖
 
 | 从已建立的事实出发 | 能推出的结论 | 继续前进所需的证据 |
@@ -402,6 +408,7 @@
 | 逐位剪切、近邻同频和端部平滑 | 消去全谱均方根的对数因子，给出四次根下界的适用范围 | 在组数与 $\sqrt R$ 同阶的块上同时耦合绕数、二次踢动与高度相位 |
 | 非单调绕数、二次踢动与乘积频率 | 全谱方差的首项可下降，倍角关系仍给出四次根下界 | 让角度在驻相区间内变化，重新估计振幅和端部误差 |
 | 驻相区间内的往返剪切 | 局部倍角失效，零阶波使固定幅度模型的均方根升至平方根 | 研究非周期相位，检验空间频率与门槛斜率的相遇 |
-| 变频剪切与能量转移 | 相邻两阶可以同步，连续 $D$ 个单层且斜率比小于 $2^{D/2}$ 时有全谱下界 | 检查重复层的第一阶抵消与第二阶残留 |
+| 变频剪切与能量转移 | 相邻两阶可以同步，连续 $D$ 个单层且斜率比小于 $2^{D/2}$ 时有全谱下界 | 比较低阶相消与完整计数下界 |
+| 重复层的内部耦合 | 四块能消去前三组主项，固定正幅度的单正弦剪切仍有全谱子列下界 | 检验双谐波剪切的空间系数和倍角约束 |
 
 **选读专题。** 若要进一步研究真素数对，可固定筛深和窗长，计算模 3 分支有符号差在整轮平移下的均方，再与自然平方窗中的读数比较。它是跨篇的一个具体应用，各章的基本定律可以独立阅读。[第五章的同端点公式](chapters/2-5-exclusive-pair-history.md#mod3-endpoint) · [第十章的投影与平移](chapters/3-10-spectral-model.md#mod3-projection)
