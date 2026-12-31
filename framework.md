@@ -190,4 +190,6 @@ $$
 
 记忆长度 $L_r\to\infty$ 且 $L_r\log(2r)=o(\sqrt r)$ 时，共同分母允许非整数频带在连续多层相遇。筛掉检测分子中的小素因子后，可得完整均方根 $R^{1/4+o(1)}$。若跨层绕数的整数商有界或 $1/3\le\alpha<1/2$，还有一致四次根下界。相邻配对的收益由两侧标签之间的 Fourier 相位差决定。连续长链可在指定频带上相消，但本书的长链构造会放大末层另一个低频投影。尚待判定的是 $0<\alpha<1/3$、无界整数商时能否有次幂以下的改善。[估计范围](chapters/3-12-long-memory-rule.md#main) · [检测代表元](chapters/3-12-long-memory-sift.md#main) · [临界宽度](chapters/3-12-long-memory-critical.md#main) · [配对收益](chapters/3-12-long-memory-gain.md#sign) · [末层投影](chapters/3-12-long-memory-chain.md#last)
 
+对多条链，需区分某个频带的相消和所有频带的总能量。奇偶两链接通能把 $2/b$ 处的两项抵消，整条谱的归一化方差对数平均严格下降。若块内各角阶在 $0<x\le1/2$ 的 $x^{-3/2}$ 加权能量一致有界，则不同绕数的比例无法任意分散。由此可以选取一个有固定平均质量的角频率，控制所有后层的交叉项，得到与链长无关的四次根下界。只给角阶原权重 $k^{-3/2}$ 时仍待判定。[接力](chapters/3-12-cross-chain-bridge.md#main) · [负相关](chapters/3-12-cross-chain-mean.md#main) · [绕数集中](chapters/3-12-cross-chain-mass.md#main) · [更弱的充分条件](chapters/3-12-cross-chain-edge.md#main)
+
 原生成元和上述几种离散模型都未给出希尔伯特–波利亚所需的谱。仍待解决的是整轮平均差 $D_z$ 的精确渐近、临界分布的精确维数，以及自然素数窗中同一间距在奇偶序号之间的抵消强度。[两状态历史权重](chapters/3-12-henon-history.md#repeats)在 $p^2,p^3,pq$ 三处均未能给出正确的欧拉系数。仍需说明哪一种返回机制能产生这些系数。最终要独立构造自伴算子及其定义域，并证明谱与全部非平凡零点经 $\rho\mapsto(\rho-\tfrac12)/i$ 变换后的数值和重数相符。

@@ -113,6 +113,8 @@
 
 第 11.48 节比较共用筛孔的两种平移，分解整数、非整数以及六组空间频率的收益。运行 <code>python figures/henon-memory-overlap.py</code> 生成。[图 11.48.1](henon-memory-overlap.png) · [绘图脚本](henon-memory-overlap.py) · [实验范围](../chapters/3-11-memory-overlap.md#run)
 
+第 11.49 节比较两条链各自运行和接通后的末层波、空间和与完整方差均值。运行 <code>python figures/henon-cross-chain.py</code> 生成。[图 11.49.1](henon-cross-chain.png) · [绘图脚本](henon-cross-chain.py) · [实验范围](../chapters/3-11-cross-chain.md#run)
+
 在书稿根目录运行以下命令可生成两张中文图。脚本使用 Python 3、NumPy、Matplotlib，图 8 的程序会输出实际计数。重算图 9 的原始 notebook 还使用 SciPy。八份 notebook 保留归档的输入、输出及内核元数据，可直接在书稿目录中打开。
 
 ~~~sh

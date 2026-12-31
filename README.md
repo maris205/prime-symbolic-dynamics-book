@@ -91,6 +91,8 @@
 
 **长期共用筛孔，能否让一条波穿过任意多层？** 可以。取偶数个连续层，可使指定频带上相邻两项的相关趋于 $-1$，整段合振幅趋零。但在另一列高度窗，末层的低频贡献随链长增长。相邻配对则能稳定降低完整方差，$\alpha=1/7$ 时，两个归一化首项分别取周期平均后相差约 $14.50\%$。在 $L_r\log(2r)=o(\sqrt r)$ 的增长记忆模型中，完整均方根仍为 $R^{1/4+o(1)}$。[图与复算](chapters/3-11-memory-overlap.md#figure) · [一般下界](chapters/3-12-long-memory-rule.md#main) · [平移三格](chapters/3-12-long-memory-gain.md#main) · [连续长链](chapters/3-12-long-memory-chain.md#main)
 
+**能否让另一条长链接走末层波？** 在奇偶交错的两条链中，频带 $2/b$ 上的一对末层波可以相消，$1/b$ 上仍有独立贡献。每个角阶的低频能量一致有界。在 $\alpha=1/7$ 时，接通两条链后归一化方差的对数均值降低约 $21.86\%$。对更一般的多链耦合，只要满足书中的块内低频条件，完整均方根仍有一致四次根下界。[图与数据](chapters/3-11-cross-chain.md#figure) · [两条末层波](chapters/3-12-cross-chain-bridge.md#main) · [降幅公式](chapters/3-12-cross-chain-mean.md#main) · [一般下界](chapters/3-12-cross-chain-rule.md#main) · [剩余问题](chapters/3-12-cross-chain-edge.md#endpoint)
+
 **先读[全书主线与核心假设](framework.md)。** 其中用同一个模 30 的例子串起筛词、层间更新和谱读数，并列出把模型用于真实素数所需的额外估计。各章内容、原论文出处和图表另有索引。[全书大纲](outline.md) · [原论文对照](source-audit.md) · [图录与绘图代码](figures/README.md)
 
 | 篇 | 章节 | 从这里读各章 |

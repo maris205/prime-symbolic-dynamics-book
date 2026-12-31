@@ -81,11 +81,13 @@ lean SharedHoles.lean
 lean JointWinding.lean
 lean GrowingClasses.lean
 lean MemoryOverlap.lean
+lean CrossChain.lean
 lean EndpointSpectrum.lean
 ~~~
 
 | 正文位置 | Lean 声明 | 已检查的数学命题 |
 |---|---|---|
+| 第 12.302 节 | <code>path_product</code>、<code>denominator_survives</code>、<code>no_cycle</code>、<code>path_length</code>、<code>partner_budget</code> 等 | [跨链匹配路径与整数平方和](CrossChain.lean)。[交叉收益](../chapters/3-12-cross-chain-mean.md#main)和[完整谱下界](../chapters/3-12-cross-chain-floor.md#finish)的分析证明见正文。 |
 | 第 12.291 节 | <code>cancel_memory</code>、<code>shared_index</code>、<code>spatial_dvd</code>、<code>winding_descent</code>、<code>finite_reach</code> 等 | [共享分母、整除和可达层距](MemoryOverlap.lean)。[完整方差估计](../chapters/3-12-long-memory-rule.md#main)和[连续长链](../chapters/3-12-long-memory-chain.md#main)的分析证明见正文。 |
 | 第 12.281–12.283 节 | <code>first_order_isolated</code>、<code>representative_cover</code>、<code>unit_order_collision</code>、<code>scaled_mod_injective</code> 等 | [余数隔离、代表与角阶](GrowingClasses.lean)。[空间零阶的累计估计](../chapters/3-12-growing-floor.md#main)及[完整下界](../chapters/3-12-growing-rule.md#main)见正文。 |
 | 第 12.273–12.275、12.278 节 | <code>half_band</code>、<code>unique_period</code>、<code>four_layer_table</code>、<code>second_addresses</code> 等 | [同频分解、四分之一圈符号及早层伙伴](JointWinding.lean)。[和差下界](../chapters/3-12-joint-projection.md#main)与[振幅比较](../chapters/3-12-joint-partners.md#size)的分析部分见正文。 |

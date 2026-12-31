@@ -46,7 +46,7 @@ $$
 - $1/3<\alpha<1/2$，见[§12.294](3-12-long-memory-width.md#main)。
 - $\alpha=1/3$，见[§12.295](3-12-long-memory-critical.md#main)。
 
-在 $0<\alpha<1/3$ 且整数商无界时，(4) 排除了任何固定正幂的节省。它仍允许 $\|Y-\mathcal M\|_2/R^{1/4}$ 缓慢趋零。后文另给出[实际降低方差常数的构造](3-12-long-memory-gain.md#main)。
+在 $0<\alpha<1/3$ 且整数商无界时，(4) 排除了任何固定正幂的节省。它仍允许 $\|Y-\mathcal M\|_2/R^{1/4}$ 缓慢趋零。后文另给出[实际降低方差常数的构造](3-12-long-memory-gain.md#main)。若进一步控制各块的低频能量，[§12.301](3-12-cross-chain-rule.md#main)给出与记忆长度无关的正下界。
 
 <a id="formula"></a>
 

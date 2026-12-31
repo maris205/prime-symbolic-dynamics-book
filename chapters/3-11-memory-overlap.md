@@ -59,4 +59,4 @@ lean MemoryOverlap.lean
 
 长链前两行直接对实际排列作 FFT，后两行用几何和及模逆元计算，均核对相位误差和末层放大因子。[绘图程序](../figures/henon-memory-overlap.py)另外核对六组分解。[Lean 文件](../lean/MemoryOverlap.lean)检查共同因子的消去、同频整除、地址范围及绕数下降。完整谱的极限与下界见第十二章的分析证明。
 
-[§11.47　筛序与置换](3-11-growing-classes.md#figure) · [§12.290　一般下界](3-12-long-memory-rule.md#main) · [§12.300　长链的代价](3-12-long-memory-chain.md#last)
+[§11.47　筛序与置换](3-11-growing-classes.md#figure) · [§12.290　一般下界](3-12-long-memory-rule.md#main) · [§12.300　长链的代价](3-12-long-memory-chain.md#last) · [§11.49　两链接通](3-11-cross-chain.md#figure)
