@@ -93,4 +93,4 @@ lean lean/DualShear.lean
 
 [Lean 文件](../lean/DualShear.lean)验证重复层号、相移、余量系数、指数门槛和第二频带的整数关系。连续积分、驻相误差与完整计数的上下界在正文证明。
 
-[绘图脚本](../figures/henon-dual.py) · [§11.42　重复层](3-11-repeat.md#figure) · [§12.242　双谐波模型](3-12-dual-rule.md#model) · [§12.249　逐块轮廓](3-12-dual-floor.md#main) · [§12.250　八类全谱定理](3-12-dual-cycle.md#main)
+[绘图脚本](../figures/henon-dual.py) · [§11.42　重复层](3-11-repeat.md#figure) · [§12.242　双谐波模型](3-12-dual-rule.md#model) · [§12.249　逐块轮廓](3-12-dual-floor.md#main) · [§12.250　八类全谱定理](3-12-dual-cycle.md#main) · [§11.44　移动频带](3-11-mobile.md#figure)

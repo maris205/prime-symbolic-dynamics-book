@@ -103,6 +103,8 @@
 
 第 11.43 节并列单支零点与反向系数、三项合计的理论指数及八点采样的振幅范围。运行 <code>python figures/henon-dual.py</code> 生成。[图 11.43.1](henon-dual.png) · [绘图脚本](henon-dual.py) · [参数与实算](../chapters/3-11-dual.md#figure)
 
+第 11.44 节比较变周期与同周期的相邻角阶相关模，并列出临界振幅指数与重整化极限的积分曲线。运行 <code>python figures/henon-mobile.py</code> 生成。[图 11.44.1](henon-mobile.png) · [绘图脚本](henon-mobile.py) · [计算范围](../chapters/3-11-mobile.md#limit)
+
 在书稿根目录运行以下命令可生成两张中文图。脚本使用 Python 3、NumPy、Matplotlib，图 8 的程序会输出实际计数。重算图 9 的原始 notebook 还使用 SciPy。八份 notebook 保留归档的输入、输出及内核元数据，可直接在书稿目录中打开。
 
 ~~~sh

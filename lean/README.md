@@ -76,11 +76,13 @@ lean StationaryShear.lean
 lean ChirpResonance.lean
 lean RepeatedLayer.lean
 lean DualShear.lean
+lean MobilePeriod.lean
 lean EndpointSpectrum.lean
 ~~~
 
 | 正文位置 | Lean 声明 | 已检查的数学命题 |
 |---|---|---|
+| 第 12.257、12.259 节 | <code>cross_gap</code>、<code>prime_nonmultiple_gap</code>、<code>address_separation</code>、<code>double_address_range</code>、<code>fourfold_divisor</code> 等 | [移动频带的素数分母与同址倍角](MobilePeriod.lean)。[有理频带展开](../chapters/3-12-mobile-rational.md#main)、[振幅判据](../chapters/3-12-mobile-threshold.md#main)与[重整化极限](../chapters/3-12-mobile-limit.md#main)见正文。 |
 | 第 12.254 节 | <code>first_two_residues</code>、<code>second_band_pairs</code>、<code>double_address</code> | [第二带的余数、因数分解与整数地址](DualShear.lean)。[解析分离](../chapters/3-12-dual-separation.md#main)和[全窗下界](../chapters/3-12-dual-period.md#main)见正文。 |
 | 第 11.43、12.244、12.245 节 | <code>three_blocks</code>、<code>three_sum</code>、<code>first_two</code>、<code>width_residual</code>、<code>below_quarter</code> 等 | [双谐波的三块日程、三次单位根、余量系数与指数门槛](DualShear.lean)。[渐近余量](../chapters/3-12-dual-rate.md#main)和[完整计数](../chapters/3-12-dual-cycle.md#main)的分析证明见正文。 |
 | 第 11.42、12.234、12.235、12.237 节 | <code>rational_schedule</code>、<code>separation</code>、<code>forward_blocks</code>、<code>forward_disjoint</code>、<code>quarter_sum</code>、<code>strict_margin</code> 等 | [重复层的离散日程、四相位与有理数界](RepeatedLayer.lean)。[Bessel 振幅](../chapters/3-12-repeat-bessel.md#main)、[全谱下界](../chapters/3-12-repeat-minimum.md#main)与[端部衰减律](../chapters/3-12-repeat-rate.md#statement)见正文。 |

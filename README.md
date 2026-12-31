@@ -81,6 +81,8 @@
 
 **双谐波剪切能消去前两个空间频率吗？** 同一次筛除决定两个振幅和相位差。让三个块将整个轮廓各错开三分之一圈，可以同时消去正反两支的前两阶主项。取 $\alpha=1/19$，在指定高度窗里三个角阶的合计均方根为 $R^{13/54}$ 量级，同窗完整计数仍至少为 $R^{1/2}$ 量级。改用固定周期 $M\ge2$ 采样并叠加多项式慢变相位，在第一谐波不退化等条件下，完整计数的均方根在所有大窗恰为 $R^{1/4}$ 量级。即使重复块各选波形，第二条频带也足以给出下界。[图与实算](chapters/3-11-dual.md#figure) · [单支双零点](chapters/3-12-dual-zero.md#main) · [三项余量](chapters/3-12-dual-rate.md#main) · [同窗检验](chapters/3-12-dual-escape.md#same) · [八个余数类](chapters/3-12-dual-cycle.md#main) · [固定周期定理](chapters/3-12-dual-period.md#main)
 
+**每层换一个新素数作周期，会把能量移到哪里？** 当 $M_r=p_r$ 时，新分母把不同层的非整数频带分开。对本书的双谐波返回，两个振幅共同乘 $\epsilon_r$，完整均方根在所有大窗保持四次根量级的充要条件是 $\epsilon_r=O(M_r^{-3})$。任意逐层强度都留下四次根下界。在一组周期重复的日程上，临界振幅下的归一化方差有一整个区间的子列极限。[实验](chapters/3-11-mobile.md#figure) · [临界律](chapters/3-12-mobile-rule.md#main) · [同一地址的两带](chapters/3-12-mobile-pair.md#main) · [全窗下界](chapters/3-12-mobile-threshold.md#all) · [极限区间](chapters/3-12-mobile-orbit.md#critical)
+
 **先读[全书主线与核心假设](framework.md)。** 其中用同一个模 30 的例子串起筛词、层间更新和谱读数，并列出把模型用于真实素数所需的额外估计。各章内容、原论文出处和图表另有索引。[全书大纲](outline.md) · [原论文对照](source-audit.md) · [图录与绘图代码](figures/README.md)
 
 | 篇 | 章节 | 从这里读各章 |

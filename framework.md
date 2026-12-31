@@ -180,4 +180,6 @@ $$
 
 更一般地，第二条频带的两个地址相差一倍，恰好落在相邻组数层的同一相对位置。固定采样周期时，分解乘积二的两种方式选出不同余数类。用多项式相位的长平均和复指数的线性无关性，可以让重复块独立选取波形，仍然得到整窗四次根下界。[余数类分离](chapters/3-12-dual-separation.md#main) · [固定周期定理](chapters/3-12-dual-period.md#main)
 
+让组数层 $r$ 读取第 $r$ 个筛孔，周期取 $M_r=p_r$。按 $kj/M_r$ 把频带分成整数与非整数两类，后者的既约分母唯一确定筛层。对 $\epsilon_r=M_r^{-s}$，移动能量主要来自 $k\asymp m^s$ 的角阶和 $X\asymp\sqrt R\,m^{(1+s)/2}$ 的地址，$m=p_{\lfloor\log_2\sqrt R\rfloor}$。按这两个尺度归一化，可以读出旧探针与重复层对极限方差的共同影响。[统一截断](chapters/3-12-mobile-tail.md#main) · [频带展开](chapters/3-12-mobile-rational.md#main) · [移动下界](chapters/3-12-mobile-pair.md#sum) · [重整化](chapters/3-12-mobile-limit.md#main) · [非恒定性](chapters/3-12-mobile-orbit.md#main)
+
 原生成元和上述几种离散模型都未给出希尔伯特–波利亚所需的谱。仍待解决的是整轮平均差 $D_z$ 的精确渐近、临界分布的精确维数，以及自然素数窗中同一间距在奇偶序号之间的抵消强度。[两状态历史权重](chapters/3-12-henon-history.md#repeats)在 $p^2,p^3,pq$ 三处均未能给出正确的欧拉系数。仍需说明哪一种返回机制能产生这些系数。最终要独立构造自伴算子及其定义域，并证明谱与全部非平凡零点经 $\rho\mapsto(\rho-\tfrac12)/i$ 变换后的数值和重数相符。
