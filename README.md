@@ -85,6 +85,8 @@
 
 **相邻层共享筛孔，能否持续相消？** 直接取相邻素数的乘积作周期，只有很少的频带能找到跨层伙伴。改为奇数地址读新孔、偶数地址读旧孔，可在保持单行角度均匀的同时，让共享频带持续产生负交叉项。一套明确的配对规则使完整方差比独立平移低 $1.5\%$ 到 $3.7\%$，其中角度配对贡献超过总收益的 $99.9\%$。当奇偶两列各自的绕数固定时，即使所有层共用平移记录，均方根仍有四次根下界。[图与数据](chapters/3-11-shared.md#figure) · [乘积周期](chapters/3-12-shared-rule.md#main) · [分读下界](chapters/3-12-shared-parity.md#floor) · [共享收益](chapters/3-12-shared-gain.md#main) · [完整比较](chapters/3-12-shared-law.md#main) · [任意平移记忆](chapters/3-12-shared-memory.md#main)
 
+**让绕数和平移一起变化，能让基频和倍角同时消失吗？** 四层共读一份筛除记录，绕数依次为 $8g,4g,2g,g$，可以让指定频带及其四倍频带的首项同时跨层相消。对每个物理块仍分奇偶两列、每列预选一个同量级素数与一个正整数绕数的模型，两批检测素数分别读出同一块的和与差。即使平移任意相关，完整均方根仍有四次根下界。原相邻素数分读的立方振幅阈值也保持不变。[图与数据](chapters/3-11-joint-winding.md#figure) · [四层构造](chapters/3-12-joint-chain.md#main) · [一般下界](chapters/3-12-joint-rule.md#main) · [和与差](chapters/3-12-joint-projection.md#main) · [阈值](chapters/3-12-joint-threshold.md#main)
+
 **先读[全书主线与核心假设](framework.md)。** 其中用同一个模 30 的例子串起筛词、层间更新和谱读数，并列出把模型用于真实素数所需的额外估计。各章内容、原论文出处和图表另有索引。[全书大纲](outline.md) · [原论文对照](source-audit.md) · [图录与绘图代码](figures/README.md)
 
 | 篇 | 章节 | 从这里读各章 |

@@ -105,4 +105,4 @@ lean lean/SharedHoles.lean
 
 以上差值只反映本次浮点计算的复算一致性。[Lean 文件](../lean/SharedHoles.lean)核对频带与地址的整数推导。驻相、求和与极限的证明见第十二章。
 
-[§11.44　移动频带](3-11-mobile.md#figure) · [§12.263　乘积周期](3-12-shared-rule.md#main) · [§12.267　奇偶分读](3-12-shared-parity.md#floor) · [绘图脚本](../figures/henon-shared.py)
+[§11.44　移动频带](3-11-mobile.md#figure) · [§12.263　乘积周期](3-12-shared-rule.md#main) · [§12.267　奇偶分读](3-12-shared-parity.md#floor) · [绘图脚本](../figures/henon-shared.py) · [§11.46　非自治绕数](3-11-joint-winding.md#figure)

@@ -107,6 +107,8 @@
 
 第 11.45 节比较两种共享筛孔规则，分别展示乘积周期的驻相模板、奇偶分读的格点相关和共享频带的极限收益。运行 <code>python figures/henon-shared.py</code> 生成。[图 11.45.1](henon-shared.png) · [绘图脚本](henon-shared.py) · [复算范围](../chapters/3-11-shared.md#run)
 
+第 11.46 节画出四层同频符号、两层普通项积分及和差互补曲线。运行 <code>python figures/henon-joint-winding.py</code> 生成。[图 11.46.1](henon-joint-winding.png) · [绘图脚本](henon-joint-winding.py) · [计算范围](../chapters/3-11-joint-winding.md#data)
+
 在书稿根目录运行以下命令可生成两张中文图。脚本使用 Python 3、NumPy、Matplotlib，图 8 的程序会输出实际计数。重算图 9 的原始 notebook 还使用 SciPy。八份 notebook 保留归档的输入、输出及内核元数据，可直接在书稿目录中打开。
 
 ~~~sh
