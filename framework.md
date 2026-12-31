@@ -176,4 +176,8 @@ $$
 
 重复层允许两块在同一位置相消。角平移相差半圈时，第二阶回到同向。空间相位相差半圈时，第二空间频率回到同向。分别读出公共角的两个符号，再比较第一、第二、第四角阶的振幅，可将这两种情况分开。按位置与斜率的乘积作四次归纳，得到对任意有限斜率比成立的子列下界。另在指定的四块上比较端段过渡与组宽修正各自产生的误差。[两种半圈偏移](chapters/3-12-repeat-bessel.md#algebra) · [局部检验](chapters/3-12-repeat-test.md#main) · [四次归纳](chapters/3-12-repeat-floor.md#main) · [端部对齐](chapters/3-12-repeat-rate.md#main)
 
+双谐波把单个 Bessel 系数换成卷积。正反两个空间系数的模可以不同，先要检验两支的合计能量。三块各错开三分之一圈，能使两对空间频率同时相消，组宽不同则留下可计算的下一项。改变空间读数的步长后，用八点 Fourier 系数和高度驻相把完整方差分解为按乘积频率排列的非负项。最低两带给出四次根下界。[筛孔与返回角](chapters/3-12-dual-rule.md#model) · [双支能量](chapters/3-12-dual-zero.md#moment) · [三块相移](chapters/3-12-dual-three.md#main) · [逐块轮廓](chapters/3-12-dual-floor.md#main) · [八类全谱公式](chapters/3-12-dual-poisson.md#formula) · [两带间隔](chapters/3-12-dual-quarter.md#two)
+
+更一般地，第二条频带的两个地址相差一倍，恰好落在相邻组数层的同一相对位置。固定采样周期时，分解乘积二的两种方式选出不同余数类。用多项式相位的长平均和复指数的线性无关性，可以让重复块独立选取波形，仍然得到整窗四次根下界。[余数类分离](chapters/3-12-dual-separation.md#main) · [固定周期定理](chapters/3-12-dual-period.md#main)
+
 原生成元和上述几种离散模型都未给出希尔伯特–波利亚所需的谱。仍待解决的是整轮平均差 $D_z$ 的精确渐近、临界分布的精确维数，以及自然素数窗中同一间距在奇偶序号之间的抵消强度。[两状态历史权重](chapters/3-12-henon-history.md#repeats)在 $p^2,p^3,pq$ 三处均未能给出正确的欧拉系数。仍需说明哪一种返回机制能产生这些系数。最终要独立构造自伴算子及其定义域，并证明谱与全部非平凡零点经 $\rho\mapsto(\rho-\tfrac12)/i$ 变换后的数值和重数相符。

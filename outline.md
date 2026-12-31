@@ -222,6 +222,8 @@
 
 第 11.42 节在重复块内部和后继两层分别检验谐波相消，比较原端部与统一相对端长后的方差比。[图 11.42.1](chapters/3-11-repeat.md#figure) · [真实门槛实验](chapters/3-11-repeat.md#ratios) · [驻相近似](chapters/3-11-repeat.md#template) · [复算](chapters/3-11-repeat.md#run)
 
+第 11.43 节比较单块正反系数、三块空间平移后的真实方差比及每八组转一圈的两支振幅。[图 11.43.1](chapters/3-11-dual.md#figure) · [三块格点和](chapters/3-11-dual.md#lattice) · [八点实验](chapters/3-11-dual.md#eight) · [复算](chapters/3-11-dual.md#run)
+
 ### 第 12 章　谱的可辨识性与长期问题
 
 固定要恢复的读数，在允许的窗口中检验它是否由所选谱观测唯一决定。第十章的一对同谱窗口给出反例，带平移的矩阵元则恢复指定的两点计数。从有限层走向长期增长率需要指定时钟和归一化。自然筛的长期谱与素数误差项的联系仍属开放问题。[第十二章正文](chapters/3-12-spectral-identifiability.md)
@@ -376,6 +378,14 @@
 
 第 12.237–12.241 节以两个公共角符号区分角平移和空间相移，对固定正幅度的正弦剪切去掉斜率比限制。最后在一条固定组宽指数的子列上计算统一端长的收益。[振幅间隔](chapters/3-12-repeat-bessel.md#main) · [一般定理](chapters/3-12-repeat-minimum.md#main) · [共同位置检验](chapters/3-12-repeat-test.md#main) · [四轮归纳](chapters/3-12-repeat-floor.md#main) · [两条衰减律](chapters/3-12-repeat-rate.md#statement)
 
+第 12.242–12.246 节用同一次筛除控制双谐波剪切，证明单支双零点，计算三块空间相移的余量，并在同一高度窗检验完整谱。[模型](chapters/3-12-dual-rule.md#model) · [单支与双支](chapters/3-12-dual-zero.md#main) · [三次相移](chapters/3-12-dual-three.md#main) · [局部指数](chapters/3-12-dual-rate.md#main) · [未配对的角阶](chapters/3-12-dual-escape.md#same)
+
+第 12.247–12.249 节允许每块单独改变轮廓，在给定振幅和相位差范围内证明变频模型的全谱子列下界。[截尾](chapters/3-12-dual-tail.md#main) · [两支判别](chapters/3-12-dual-inverse.md#main) · [参数盒证书](chapters/3-12-dual-inverse.md#bounds) · [全谱下界](chapters/3-12-dual-floor.md#main)
+
+第 12.250–12.252 节改变读取步长，证明八个余数类的返回在全部充分大的高度窗上具有四次根量级的均方根。[返回与端部](chapters/3-12-dual-cycle.md#main) · [全谱展开](chapters/3-12-dual-poisson.md#formula) · [两条最低频带](chapters/3-12-dual-quarter.md#main)
+
+第 12.253–12.254 节允许各块独立选取三角多项式和慢变多项式，利用第二条频带的两个余数类，把四次根律推广到任意固定采样周期。[余数类的整段分离](chapters/3-12-dual-separation.md#main) · [一般定理](chapters/3-12-dual-period.md#main) · [两个相邻层](chapters/3-12-dual-period.md#small) · [大组宽](chapters/3-12-dual-period.md#large)
+
 ## 核心命题之间的依赖
 
 | 从已建立的事实出发 | 能推出的结论 | 继续前进所需的证据 |
@@ -409,6 +419,8 @@
 | 非单调绕数、二次踢动与乘积频率 | 全谱方差的首项可下降，倍角关系仍给出四次根下界 | 让角度在驻相区间内变化，重新估计振幅和端部误差 |
 | 驻相区间内的往返剪切 | 局部倍角失效，零阶波使固定幅度模型的均方根升至平方根 | 研究非周期相位，检验空间频率与门槛斜率的相遇 |
 | 变频剪切与能量转移 | 相邻两阶可以同步，连续 $D$ 个单层且斜率比小于 $2^{D/2}$ 时有全谱下界 | 比较低阶相消与完整计数下界 |
-| 重复层的内部耦合 | 四块能消去前三组主项，固定正幅度的单正弦剪切仍有全谱子列下界 | 检验双谐波剪切的空间系数和倍角约束 |
+| 重复层的内部耦合 | 四块能消去前三组主项，固定正幅度的单正弦剪切仍有全谱子列下界 | 比较角平移与整体空间平移的余量 |
+| 双谐波剪切 | 三个指定角阶可低于四次根，八类读法的完整计数恰达四次根 | 逐块改变采样波形，检验第二带 |
+| 固定周期采样 | 第一谐波不退化等条件下，第二带单独给出完整计数的四次根下界 | 跟踪采样周期随筛层增长时的常数与移动频带 |
 
 **选读专题。** 若要进一步研究真素数对，可固定筛深和窗长，计算模 3 分支有符号差在整轮平移下的均方，再与自然平方窗中的读数比较。它是跨篇的一个具体应用，各章的基本定律可以独立阅读。[第五章的同端点公式](chapters/2-5-exclusive-pair-history.md#mod3-endpoint) · [第十章的投影与平移](chapters/3-10-spectral-model.md#mod3-projection)

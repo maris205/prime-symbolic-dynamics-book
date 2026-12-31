@@ -136,4 +136,4 @@ $$
 
 在这个子列上，前三组中每一组的均方根从 $X^{3/4-1/48}$ 量级降到 $X^{3/4-1/6}$，即从 $R^{35/72}$ 降到 $R^{7/18}$。这仍高于 $R^{1/4}$。此外，[第四块自身的第一阶](3-12-repeat-escape.md#main)不在任何一个 $H_k$ 中。
 
-[§12.235　相消定理](3-12-repeat-lock.md#main) · [§12.240　全谱下界](3-12-repeat-floor.md#main) · [§11.42　端部对照](3-11-repeat.md#template)
+[§12.235　相消定理](3-12-repeat-lock.md#main) · [§12.240　全谱下界](3-12-repeat-floor.md#main) · [§11.42　端部对照](3-11-repeat.md#template) · [§12.242　双谐波剪切](3-12-dual-rule.md#model)

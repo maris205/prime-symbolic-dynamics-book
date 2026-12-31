@@ -80,4 +80,4 @@ $$
 
 证明同时指出两处具体依赖。用到 $J_1$ 与 $J_2$ 的关系时，剪切轮廓是单一正弦。用到共同位置的系数时，组宽修正为 $o(1)$。下一步可以保留同一次筛除产生的公共输入和保面积返回，把剪切轮廓改为两个空间谐波的组合，检查哪些轮廓仍满足类似[振幅间隔](3-12-repeat-bessel.md#main)。这里没有对素数本身的误差项或零点谱作出推论。
 
-[§12.238　定理陈述](3-12-repeat-minimum.md#main) · [§12.239　局部检验](3-12-repeat-test.md#main) · [§11.42　实算与模板](3-11-repeat.md#figure) · [§12.241　端部对齐](3-12-repeat-rate.md#main)
+[§12.238　定理陈述](3-12-repeat-minimum.md#main) · [§12.239　局部检验](3-12-repeat-test.md#main) · [§11.42　实算与模板](3-11-repeat.md#figure) · [§12.241　端部对齐](3-12-repeat-rate.md#main) · [§12.242　双谐波剪切](3-12-dual-rule.md#model)

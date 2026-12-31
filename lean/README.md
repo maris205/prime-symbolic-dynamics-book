@@ -75,11 +75,14 @@ lean JointReturn.lean
 lean StationaryShear.lean
 lean ChirpResonance.lean
 lean RepeatedLayer.lean
+lean DualShear.lean
 lean EndpointSpectrum.lean
 ~~~
 
 | 正文位置 | Lean 声明 | 已检查的数学命题 |
 |---|---|---|
+| 第 12.254 节 | <code>first_two_residues</code>、<code>second_band_pairs</code>、<code>double_address</code> | [第二带的余数、因数分解与整数地址](DualShear.lean)。[解析分离](../chapters/3-12-dual-separation.md#main)和[全窗下界](../chapters/3-12-dual-period.md#main)见正文。 |
+| 第 11.43、12.244、12.245 节 | <code>three_blocks</code>、<code>three_sum</code>、<code>first_two</code>、<code>width_residual</code>、<code>below_quarter</code> 等 | [双谐波的三块日程、三次单位根、余量系数与指数门槛](DualShear.lean)。[渐近余量](../chapters/3-12-dual-rate.md#main)和[完整计数](../chapters/3-12-dual-cycle.md#main)的分析证明见正文。 |
 | 第 11.42、12.234、12.235、12.237 节 | <code>rational_schedule</code>、<code>separation</code>、<code>forward_blocks</code>、<code>forward_disjoint</code>、<code>quarter_sum</code>、<code>strict_margin</code> 等 | [重复层的离散日程、四相位与有理数界](RepeatedLayer.lean)。[Bessel 振幅](../chapters/3-12-repeat-bessel.md#main)、[全谱下界](../chapters/3-12-repeat-minimum.md#main)与[端部衰减律](../chapters/3-12-repeat-rate.md#statement)见正文。 |
 | 第 11.41、12.228 节的变频驻点 | <code>twice_square_ne_square</code>、<code>no_twice_square</code>、<code>order_bound</code>、<code>scale_bounds</code>、<code>no_fourfold</code>、<code>same_scale</code>、<code>isolated</code> | [二进尺度与相遇整数条件](ChirpResonance.lean)。[交点积分](../chapters/3-12-chirp-overlap.md#integral)与[全谱下界](../chapters/3-12-chirp-chain.md#main)见正文。 |
 | 第 11.40、12.213–12.221 节的零阶驻点 | <code>no_adjacent</code>、<code>square_ratio</code>、<code>scale_sixteen_match</code>、<code>disjoint_or_distinct</code>、<code>periodic_first_overlap</code> 等 | [频率碰撞与区间相交的整数条件](StationaryShear.lean)。[驻相](../chapters/3-12-shear-zero.md#main)、[全谱结论](../chapters/3-12-shear-floor.md#main)及[缩幅门槛](../chapters/3-12-shear-decay.md#main)见正文。 |

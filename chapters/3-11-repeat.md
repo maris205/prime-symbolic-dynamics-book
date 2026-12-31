@@ -89,4 +89,4 @@ lean lean/RepeatedLayer.lean
 
 [实算与模板程序](../examples/henon_repeat_lock.py)的两个整数参数为 $d,j$。实算在 4096 至 16384 个小段上使用复合 Boole 积分，以整数载频 FFT 和 Chebyshev 插值计算门槛相位。用有理数独立核对端部多项式与调和速度，用六个高度的原始格点和核对波形。网格加倍并增加 16 个插值节点，原规则默认各项最大变化约 $4.40\cdot10^{-9}$，统一端部的对照约 $3.76\cdot10^{-10}$。模板在端段分界处分段，Gauss–Legendre 节点从 64 加倍到 128，表内两套默认值最大变化小于 $3\cdot10^{-15}$。这些是浮点稳定性检查，未给出模板相对实际格点和的严格误差界。
 
-[绘图脚本](../figures/henon-repeat.py) · [离散 Lean 证明](../lean/RepeatedLayer.lean) · [§11.41　相邻配对](3-11-chirp.md#lock) · [§12.234　四相位规则](3-12-repeat-rule.md#rule) · [§12.238　全谱定理](3-12-repeat-minimum.md#main)
+[绘图脚本](../figures/henon-repeat.py) · [离散 Lean 证明](../lean/RepeatedLayer.lean) · [§11.41　相邻配对](3-11-chirp.md#lock) · [§12.234　四相位规则](3-12-repeat-rule.md#rule) · [§12.238　全谱定理](3-12-repeat-minimum.md#main) · [§11.43　双谐波实算](3-11-dual.md#figure)
