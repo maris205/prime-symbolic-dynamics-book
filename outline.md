@@ -226,6 +226,8 @@
 
 第 11.44 节用两种相邻层采样规则比较角阶相关模，计算临界律与移动能量的对数周期曲线。[图 11.44.1](chapters/3-11-mobile.md#figure) · [格点和](chapters/3-11-mobile.md#lattice) · [极限积分](chapters/3-11-mobile.md#limit) · [复算](chapters/3-11-mobile.md#run)
 
+第 11.45 节比较乘积周期的驻相模板与奇偶分读的真实格点，单独计算共享空间频带带来的方差收益。[图 11.45.1](chapters/3-11-shared.md#figure) · [地址对齐](chapters/3-11-shared.md#lattice) · [极限积分](chapters/3-11-shared.md#gain) · [复算](chapters/3-11-shared.md#run)
+
 ### 第 12 章　谱的可辨识性与长期问题
 
 固定要恢复的读数，在允许的窗口中检验它是否由所选谱观测唯一决定。第十章的一对同谱窗口给出反例，带平移的矩阵元则恢复指定的两点计数。从有限层走向长期增长率需要指定时钟和归一化。自然筛的长期谱与素数误差项的联系仍属开放问题。[第十二章正文](chapters/3-12-spectral-identifiability.md)
@@ -394,6 +396,12 @@
 
 第 12.261–12.262 节同时重整化角阶与组数尺度，证明对数周期极限和一类临界方差的非退化极限区间。[极限函数](chapters/3-12-mobile-limit.md#main) · [非恒定实例](chapters/3-12-mobile-orbit.md#main) · [两个相位](chapters/3-12-mobile-orbit.md#critical)
 
+第 12.263–12.266 节让相邻素数共同决定快周期，分离双素数分母与共享频带，证明四次根下界并构造有符号的跨层收益。[乘积周期](chapters/3-12-shared-rule.md#main) · [频带分类](chapters/3-12-shared-bands.md#main) · [任意振幅](chapters/3-12-shared-floor.md#all) · [负交叉项](chapters/3-12-shared-edge.md#main)
+
+第 12.267–12.270 节按地址奇偶分读新旧筛孔，证明任意对内耦合下的下界，再分别计量角度配对和共享空间频带对完整方差的贡献。[分读下界](chapters/3-12-shared-parity.md#floor) · [角度对照](chapters/3-12-shared-control.md#main) · [共享收益](chapters/3-12-shared-gain.md#main) · [比例界](chapters/3-12-shared-law.md#main)
+
+第 12.271 节允许所有层的平移任意相关，在绕数固定时给出显式的四次根下界。[单块层的存在](chapters/3-12-shared-memory.md#single) · [最低角频率与倍角](chapters/3-12-shared-memory.md#projection)
+
 ## 核心命题之间的依赖
 
 | 从已建立的事实出发 | 能推出的结论 | 继续前进所需的证据 |
@@ -431,5 +439,6 @@
 | 双谐波剪切 | 三个指定角阶可低于四次根，八类读法的完整计数恰达四次根 | 逐块改变采样波形，检验第二带 |
 | 固定周期采样 | 第一谐波不退化等条件下，第二带单独给出完整计数的四次根下界 | 跟踪采样周期随筛层增长时的常数与移动频带 |
 | 新素数周期采样 | $\epsilon_r=O(M_r^{-3})$ 恰好守住四次根量级，临界归一化方差可以有非退化极限区间 | 相邻层同时读新旧两个筛孔，区分独有与共享频带 |
+| 相邻层共享筛孔 | 共享频带可持续相消，但固定奇偶绕数时允许任意平移记忆仍有四次根下界 | 同时放开绕数与跨层平移，检查最低角频率与倍角的伙伴 |
 
 **选读专题。** 若要进一步研究真素数对，可固定筛深和窗长，计算模 3 分支有符号差在整轮平移下的均方，再与自然平方窗中的读数比较。它是跨篇的一个具体应用，各章的基本定律可以独立阅读。[第五章的同端点公式](chapters/2-5-exclusive-pair-history.md#mod3-endpoint) · [第十章的投影与平移](chapters/3-10-spectral-model.md#mod3-projection)

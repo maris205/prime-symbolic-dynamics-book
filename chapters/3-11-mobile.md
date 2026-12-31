@@ -85,4 +85,4 @@ lean lean/MobilePeriod.lean
 
 [格点程序](../examples/henon_mobile_period.py)以整数载频 FFT 配合 32 点 Chebyshev 插值，复合 Boole 积分使用 4096 至 524288 个小段。网格加倍、插值增至 48 点、模板 Gauss 积分从 48 点增至 96 点，并逐列在六个高度比较未截短的直接和。能量、模板、换周期相关模、对照相关模的最大绝对变化分别约为 $2.47\cdot10^{-12},3.47\cdot10^{-18},5.09\cdot10^{-11},1.16\cdot10^{-10}$。
 
-[极限积分程序](../examples/henon_mobile_limit.py) · [绘图脚本](../figures/henon-mobile.py) · [频率与地址的 Lean 证明](../lean/MobilePeriod.lean) · [§11.43　双谐波](3-11-dual.md#figure) · [§12.255　临界律](3-12-mobile-rule.md#main)
+[极限积分程序](../examples/henon_mobile_limit.py) · [绘图脚本](../figures/henon-mobile.py) · [频率与地址的 Lean 证明](../lean/MobilePeriod.lean) · [§11.43　双谐波](3-11-dual.md#figure) · [§12.255　临界律](3-12-mobile-rule.md#main) · [§11.45　共享筛孔](3-11-shared.md#figure)

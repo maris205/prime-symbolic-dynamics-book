@@ -83,6 +83,8 @@
 
 **每层换一个新素数作周期，会把能量移到哪里？** 当 $M_r=p_r$ 时，新分母把不同层的非整数频带分开。对本书的双谐波返回，两个振幅共同乘 $\epsilon_r$，完整均方根在所有大窗保持四次根量级的充要条件是 $\epsilon_r=O(M_r^{-3})$。任意逐层强度都留下四次根下界。在一组周期重复的日程上，临界振幅下的归一化方差有一整个区间的子列极限。[实验](chapters/3-11-mobile.md#figure) · [临界律](chapters/3-12-mobile-rule.md#main) · [同一地址的两带](chapters/3-12-mobile-pair.md#main) · [全窗下界](chapters/3-12-mobile-threshold.md#all) · [极限区间](chapters/3-12-mobile-orbit.md#critical)
 
+**相邻层共享筛孔，能否持续相消？** 直接取相邻素数的乘积作周期，只有很少的频带能找到跨层伙伴。改为奇数地址读新孔、偶数地址读旧孔，可在保持单行角度均匀的同时，让共享频带持续产生负交叉项。一套明确的配对规则使完整方差比独立平移低 $1.5\%$ 到 $3.7\%$，其中角度配对贡献超过总收益的 $99.9\%$。当奇偶两列各自的绕数固定时，即使所有层共用平移记录，均方根仍有四次根下界。[图与数据](chapters/3-11-shared.md#figure) · [乘积周期](chapters/3-12-shared-rule.md#main) · [分读下界](chapters/3-12-shared-parity.md#floor) · [共享收益](chapters/3-12-shared-gain.md#main) · [完整比较](chapters/3-12-shared-law.md#main) · [任意平移记忆](chapters/3-12-shared-memory.md#main)
+
 **先读[全书主线与核心假设](framework.md)。** 其中用同一个模 30 的例子串起筛词、层间更新和谱读数，并列出把模型用于真实素数所需的额外估计。各章内容、原论文出处和图表另有索引。[全书大纲](outline.md) · [原论文对照](source-audit.md) · [图录与绘图代码](figures/README.md)
 
 | 篇 | 章节 | 从这里读各章 |
