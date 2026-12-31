@@ -79,11 +79,13 @@ lean DualShear.lean
 lean MobilePeriod.lean
 lean SharedHoles.lean
 lean JointWinding.lean
+lean GrowingClasses.lean
 lean EndpointSpectrum.lean
 ~~~
 
 | 正文位置 | Lean 声明 | 已检查的数学命题 |
 |---|---|---|
+| 第 12.281–12.283 节 | <code>first_order_isolated</code>、<code>representative_cover</code>、<code>unit_order_collision</code>、<code>scaled_mod_injective</code> 等 | [余数隔离、代表与角阶](GrowingClasses.lean)。[空间零阶的累计估计](../chapters/3-12-growing-floor.md#main)及[完整下界](../chapters/3-12-growing-rule.md#main)见正文。 |
 | 第 12.273–12.275、12.278 节 | <code>half_band</code>、<code>unique_period</code>、<code>four_layer_table</code>、<code>second_addresses</code> 等 | [同频分解、四分之一圈符号及早层伙伴](JointWinding.lean)。[和差下界](../chapters/3-12-joint-projection.md#main)与[振幅比较](../chapters/3-12-joint-partners.md#size)的分析部分见正文。 |
 | 第 12.263、12.267 节 | <code>shared_index</code>、<code>order_range</code>、<code>winding_descent</code>、<code>double_address</code>、<code>no_earlier_partner</code> 等 | [相邻层的共享指标与两倍地址](SharedHoles.lean)。[分读下界](../chapters/3-12-shared-parity.md#floor)和[完整方差比较](../chapters/3-12-shared-law.md#main)的分析部分见正文。 |
 | 第 12.257、12.259 节 | <code>cross_gap</code>、<code>prime_nonmultiple_gap</code>、<code>address_separation</code>、<code>double_address_range</code>、<code>fourfold_divisor</code> 等 | [移动频带的素数分母与同址倍角](MobilePeriod.lean)。[有理频带展开](../chapters/3-12-mobile-rational.md#main)、[振幅判据](../chapters/3-12-mobile-threshold.md#main)与[重整化极限](../chapters/3-12-mobile-limit.md#main)见正文。 |

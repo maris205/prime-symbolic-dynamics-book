@@ -186,4 +186,6 @@ $$
 
 放开绕数与平移相关后，最低角频率可以在不同层间转移。改用大奇素数 $P$，以 $\delta=P/2$ 和 $\delta=P$ 的两批频带瞄准同一单块层。角阶含 $P$ 的候选在每列至多碰撞有限次，角阶含所读筛孔的其余候选由高空间阶估计压低。剩余两批读出奇偶列的差与和，平行四边形恒等式给出全窗下界。[联合规则](chapters/3-12-joint-rule.md#model) · [两批素数](chapters/3-12-joint-probes.md#main) · [投影](chapters/3-12-joint-projection.md#main) · [同量级素数的上界](chapters/3-12-joint-bound.md#upper) · [早层的第四空间阶](chapters/3-12-joint-partners.md#size)
 
+把两列推广到 $M$ 个余数类，每条空间频带各自改变高度积分变量，回到同一单块层的同一相对位置。非零余数通过选择同余代表隔离，零阶通过多条整数频带累计回收。Parseval 等式因而给出与余数类数无关的正下界，条件是只读最近固定个数的素数。上界由筛除标签的前缀误差控制，极限由深度标签的原子频率和重复层共同决定。[统一位置](chapters/3-12-growing-position.md#main) · [空间零阶](chapters/3-12-growing-floor.md#main) · [低频控制](chapters/3-12-growing-depth.md#sum) · [原子谱](chapters/3-12-growing-atoms.md#main) · [对数平移](chapters/3-12-growing-profile.md#combine)
+
 原生成元和上述几种离散模型都未给出希尔伯特–波利亚所需的谱。仍待解决的是整轮平均差 $D_z$ 的精确渐近、临界分布的精确维数，以及自然素数窗中同一间距在奇偶序号之间的抵消强度。[两状态历史权重](chapters/3-12-henon-history.md#repeats)在 $p^2,p^3,pq$ 三处均未能给出正确的欧拉系数。仍需说明哪一种返回机制能产生这些系数。最终要独立构造自伴算子及其定义域，并证明谱与全部非平凡零点经 $\rho\mapsto(\rho-\tfrac12)/i$ 变换后的数值和重数相符。

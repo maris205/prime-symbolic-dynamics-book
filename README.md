@@ -87,6 +87,8 @@
 
 **让绕数和平移一起变化，能让基频和倍角同时消失吗？** 四层共读一份筛除记录，绕数依次为 $8g,4g,2g,g$，可以让指定频带及其四倍频带的首项同时跨层相消。对每个物理块仍分奇偶两列、每列预选一个同量级素数与一个正整数绕数的模型，两批检测素数分别读出同一块的和与差。即使平移任意相关，完整均方根仍有四次根下界。原相邻素数分读的立方振幅阈值也保持不变。[图与数据](chapters/3-11-joint-winding.md#figure) · [四层构造](chapters/3-12-joint-chain.md#main) · [一般下界](chapters/3-12-joint-rule.md#main) · [和与差](chapters/3-12-joint-projection.md#main) · [阈值](chapters/3-12-joint-threshold.md#main)
 
+**让新增筛孔决定余数类数，能否压低完整波动？** 取 $M=p_r$，把相同深度的筛除记录分给各余数。保留原筛序时完整方差与 $\sqrt R$ 同阶，随机打乱同一批标签后，置换平均的方差多出一个 $\sqrt m$ 因子。相邻层复用同一份相位可进一步降低方差，指定日程的严格降幅界为 $1.11\%$ 至 $1.89\%$。即使按最近固定个数素数的乘积划分、每类任意选正整数绕数和相位，完整均方根仍有四次根下界。[图与数据](chapters/3-11-growing-classes.md#figure) · [统一位置的证明](chapters/3-12-growing-position.md#main) · [筛除深度](chapters/3-12-growing-depth.md#main) · [打乱对照](chapters/3-12-growing-permutation.md#main) · [相位收益](chapters/3-12-growing-reuse.md#main) · [最小周期](chapters/3-12-growing-profile.md#main)
+
 **先读[全书主线与核心假设](framework.md)。** 其中用同一个模 30 的例子串起筛词、层间更新和谱读数，并列出把模型用于真实素数所需的额外估计。各章内容、原论文出处和图表另有索引。[全书大纲](outline.md) · [原论文对照](source-audit.md) · [图录与绘图代码](figures/README.md)
 
 | 篇 | 章节 | 从这里读各章 |

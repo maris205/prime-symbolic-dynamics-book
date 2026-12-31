@@ -230,6 +230,8 @@
 
 第 11.46 节展示跨层相消的符号表、组宽相移与零阶系数差的过渡，以及奇偶和差的互补性。[图 11.46.1](chapters/3-11-joint-winding.md#figure) · [普通项数据](chapters/3-11-joint-winding.md#data) · [复算](chapters/3-11-joint-winding.md#run)
 
+第 11.47 节比较原筛序、相同标签的随机置换和全异绕数，另算跨层复用相位的完整方差降幅曲线。[图 11.47.1](chapters/3-11-growing-classes.md#figure) · [第一角阶](chapters/3-11-growing-classes.md#data) · [完整谱极限](chapters/3-11-growing-classes.md#profile) · [复算](chapters/3-11-growing-classes.md#run)
+
 ### 第 12 章　谱的可辨识性与长期问题
 
 固定要恢复的读数，在允许的窗口中检验它是否由所选谱观测唯一决定。第十章的一对同谱窗口给出反例，带平移的矩阵元则恢复指定的两点计数。从有限层走向长期增长率需要指定时钟和归一化。自然筛的长期谱与素数误差项的联系仍属开放问题。[第十二章正文](chapters/3-12-spectral-identifiability.md)
@@ -410,6 +412,12 @@
 
 第 12.278–12.279 节在原相邻素数分读下，确定移动倍角的早层伙伴，利用其第四空间阶的振幅限制证明原立方阈值不变。[候选表](chapters/3-12-joint-partners.md#list) · [阈值与量级](chapters/3-12-joint-threshold.md#main)
 
+第 12.280–12.282 节让新增素数决定地址类数，允许最近固定个数素数的乘积作周期。把每条检测频带变换到同一位置，用有限 Fourier 变换回收完整下界。[规则](chapters/3-12-growing-rule.md#main) · [代表选择](chapters/3-12-growing-position.md#product) · [整数频带](chapters/3-12-growing-floor.md#main)
+
+第 12.283–12.285 节比较全异绕数与按连续筛除深度分组的量级，给出低频控制和离散极限。[平坦能量](chapters/3-12-growing-flat.md#main) · [前缀误差](chapters/3-12-growing-depth.md#main) · [深度原子](chapters/3-12-growing-atoms.md#main)
+
+第 12.286–12.289 节计算相邻层匹配深度的共同相位收益，证明置换打乱的代价和方差降幅的最小对数周期。[独立基准](chapters/3-12-growing-baseline.md#main) · [收益](chapters/3-12-growing-reuse.md#main) · [置换](chapters/3-12-growing-permutation.md#main) · [最小周期](chapters/3-12-growing-profile.md#main)
+
 ## 核心命题之间的依赖
 
 | 从已建立的事实出发 | 能推出的结论 | 继续前进所需的证据 |
@@ -449,5 +457,6 @@
 | 新素数周期采样 | $\epsilon_r=O(M_r^{-3})$ 恰好守住四次根量级，临界归一化方差可以有非退化极限区间 | 相邻层同时读新旧两个筛孔，区分独有与共享频带 |
 | 相邻层共享筛孔 | 共享频带可持续相消，但固定奇偶绕数时允许任意平移记忆仍有四次根下界 | 同时放开绕数与跨层平移，检查最低角频率与倍角的伙伴 |
 | 绕数与平移联合变化 | 基频和倍角可以同时跨层相消，两批素数读出的和与差仍保证完整四次根下界 | 让块内地址类数随筛层增长，检查能被单独检出的能量占比 |
+| 地址类数随筛层增长 | 原筛序能压低低频，共用相位可产生持续负相关。读最近固定个数的素数仍有四次根下界 | 让保留的筛孔个数也增长，检验余数代表的密度与整数频带的损失 |
 
 **选读专题。** 若要进一步研究真素数对，可固定筛深和窗长，计算模 3 分支有符号差在整轮平移下的均方，再与自然平方窗中的读数比较。它是跨篇的一个具体应用，各章的基本定律可以独立阅读。[第五章的同端点公式](chapters/2-5-exclusive-pair-history.md#mod3-endpoint) · [第十章的投影与平移](chapters/3-10-spectral-model.md#mod3-projection)

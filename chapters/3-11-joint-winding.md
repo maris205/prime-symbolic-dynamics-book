@@ -70,4 +70,4 @@ lean lean/JointWinding.lean
 
 把 $t,V$ 两方向的 Gauss 节点从 $128,12$ 增至 $256,24$，Taylor 次数从 16 增至 24，并在抽样点直接做模 $2b$ 有限和。三条频带各方案的能量最大绝对改变量约为 $1.11\times10^{-16}$。去掉宽度修正、只用空间零阶时，乘 $p_r^{12}$ 的第四频带能量与预测值的最大相对差约为 $3.46\times10^{-10}$。这些数值检验的是驻相展开中的指定项。全谱极限由正文证明。
 
-[§11.45　共享筛孔](3-11-shared.md#figure) · [§12.272　联合返回](3-12-joint-rule.md#main) · [绘图脚本](../figures/henon-joint-winding.py) · [离散引理](../lean/JointWinding.lean)
+[§11.45　共享筛孔](3-11-shared.md#figure) · [§12.272　联合返回](3-12-joint-rule.md#main) · [绘图脚本](../figures/henon-joint-winding.py) · [离散引理](../lean/JointWinding.lean) · [§11.47　筛除深度](3-11-growing-classes.md#figure)

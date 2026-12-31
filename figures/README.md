@@ -109,6 +109,8 @@
 
 第 11.46 节画出四层同频符号、两层普通项积分及和差互补曲线。运行 <code>python figures/henon-joint-winding.py</code> 生成。[图 11.46.1](henon-joint-winding.png) · [绘图脚本](henon-joint-winding.py) · [计算范围](../chapters/3-11-joint-winding.md#data)
 
+第 11.47 节比较三种余数标签的加权能量，计算完整方差降幅在一个对数周期上的变化。运行 <code>python figures/henon-growing-classes.py</code> 生成。[图 11.47.1](henon-growing-classes.png) · [绘图脚本](henon-growing-classes.py) · [两种计算的范围](../chapters/3-11-growing-classes.md#run)
+
 在书稿根目录运行以下命令可生成两张中文图。脚本使用 Python 3、NumPy、Matplotlib，图 8 的程序会输出实际计数。重算图 9 的原始 notebook 还使用 SciPy。八份 notebook 保留归档的输入、输出及内核元数据，可直接在书稿目录中打开。
 
 ~~~sh
