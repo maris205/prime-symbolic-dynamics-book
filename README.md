@@ -89,6 +89,8 @@
 
 **让新增筛孔决定余数类数，能否压低完整波动？** 取 $M=p_r$，把相同深度的筛除记录分给各余数。保留原筛序时完整方差与 $\sqrt R$ 同阶，随机打乱同一批标签后，置换平均的方差多出一个 $\sqrt m$ 因子。相邻层复用同一份相位可进一步降低方差，指定日程的严格降幅界为 $1.11\%$ 至 $1.89\%$。即使按最近固定个数素数的乘积划分、每类任意选正整数绕数和相位，完整均方根仍有四次根下界。[图与数据](chapters/3-11-growing-classes.md#figure) · [统一位置的证明](chapters/3-12-growing-position.md#main) · [筛除深度](chapters/3-12-growing-depth.md#main) · [打乱对照](chapters/3-12-growing-permutation.md#main) · [相位收益](chapters/3-12-growing-reuse.md#main) · [最小周期](chapters/3-12-growing-profile.md#main)
 
+**长期共用筛孔，能否让一条波穿过任意多层？** 可以。取偶数个连续层，可使指定频带上相邻两项的相关趋于 $-1$，整段合振幅趋零。但在另一列高度窗，末层的低频贡献随链长增长。相邻配对则能稳定降低完整方差，$\alpha=1/7$ 时，两个归一化首项分别取周期平均后相差约 $14.50\%$。在 $L_r\log(2r)=o(\sqrt r)$ 的增长记忆模型中，完整均方根仍为 $R^{1/4+o(1)}$。[图与复算](chapters/3-11-memory-overlap.md#figure) · [一般下界](chapters/3-12-long-memory-rule.md#main) · [平移三格](chapters/3-12-long-memory-gain.md#main) · [连续长链](chapters/3-12-long-memory-chain.md#main)
+
 **先读[全书主线与核心假设](framework.md)。** 其中用同一个模 30 的例子串起筛词、层间更新和谱读数，并列出把模型用于真实素数所需的额外估计。各章内容、原论文出处和图表另有索引。[全书大纲](outline.md) · [原论文对照](source-audit.md) · [图录与绘图代码](figures/README.md)
 
 | 篇 | 章节 | 从这里读各章 |

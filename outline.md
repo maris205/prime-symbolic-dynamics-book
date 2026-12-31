@@ -232,6 +232,8 @@
 
 第 11.47 节比较原筛序、相同标签的随机置换和全异绕数，另算跨层复用相位的完整方差降幅曲线。[图 11.47.1](chapters/3-11-growing-classes.md#figure) · [第一角阶](chapters/3-11-growing-classes.md#data) · [完整谱极限](chapters/3-11-growing-classes.md#profile) · [复算](chapters/3-11-growing-classes.md#run)
 
+第 11.48 节分解共同模数下整数与非整数频带的收益，并核对连续多层的相位和。[图 11.48.1](chapters/3-11-memory-overlap.md#figure) · [长链实验](chapters/3-11-memory-overlap.md#chain)
+
 ### 第 12 章　谱的可辨识性与长期问题
 
 固定要恢复的读数，在允许的窗口中检验它是否由所选谱观测唯一决定。第十章的一对同谱窗口给出反例，带平移的矩阵元则恢复指定的两点计数。从有限层走向长期增长率需要指定时钟和归一化。自然筛的长期谱与素数误差项的联系仍属开放问题。[第十二章正文](chapters/3-12-spectral-identifiability.md)
@@ -417,6 +419,12 @@
 第 12.283–12.285 节比较全异绕数与按连续筛除深度分组的量级，给出低频控制和离散极限。[平坦能量](chapters/3-12-growing-flat.md#main) · [前缀误差](chapters/3-12-growing-depth.md#main) · [深度原子](chapters/3-12-growing-atoms.md#main)
 
 第 12.286–12.289 节计算相邻层匹配深度的共同相位收益，证明置换打乱的代价和方差降幅的最小对数周期。[独立基准](chapters/3-12-growing-baseline.md#main) · [收益](chapters/3-12-growing-reuse.md#main) · [置换](chapters/3-12-growing-permutation.md#main) · [最小周期](chapters/3-12-growing-profile.md#main)
+
+第 12.290–12.293 节令记忆长度也随筛层增长，用一维线性筛选择同频代表，估计全部周期因子的代价。[模型与指数界](chapters/3-12-long-memory-rule.md#main) · [共同分母](chapters/3-12-long-memory-bands.md#gcd) · [筛选](chapters/3-12-long-memory-sift.md#main) · [合计竞争](chapters/3-12-long-memory-cost.md#main)
+
+第 12.294–12.295 节证明 $\alpha\ge1/3$ 时有与记忆长度无关的正下界。[宽度相位](chapters/3-12-long-memory-width.md#main) · [临界斜率](chapters/3-12-long-memory-critical.md#main)
+
+第 12.296–12.300 节构造共用筛孔的相邻配对与连续长链，计算平移收益和末层的低频代价。[两层标签](chapters/3-12-long-memory-pair.md#main) · [六组频率](chapters/3-12-long-memory-transfer.md#main) · [交叉项](chapters/3-12-long-memory-gain.md#main) · [相对降幅](chapters/3-12-long-memory-profile.md#mean) · [长链](chapters/3-12-long-memory-chain.md#main)
 
 ## 核心命题之间的依赖
 

@@ -67,4 +67,4 @@ lean lean/GrowingClasses.lean
 
 [Lean 文件](../lean/GrowingClasses.lean)检查不同素数分母的隔离、余数代表、角阶唯一性及固定长度乘积的整除步骤。连续积分、无限级数与完整方差估计见第十二章。
 
-[§11.46　绕数与平移](3-11-joint-winding.md#figure) · [§12.280　增长余数类](3-12-growing-rule.md#main) · [绘图脚本](../figures/henon-growing-classes.py)
+[§11.46　绕数与平移](3-11-joint-winding.md#figure) · [§12.280　增长余数类](3-12-growing-rule.md#main) · [绘图脚本](../figures/henon-growing-classes.py) · [§11.48　共用筛孔](3-11-memory-overlap.md#figure)

@@ -53,4 +53,4 @@ $$
 
 这里还出现了两种不同的来源。相位复用的负交叉项由匹配深度的总比例 $S$ 决定。相对降幅的周期起伏由可重复的物理块和深度频率平移共同决定。即使负交叉项的首项恒定，降幅也会随高度变化。
 
-[§12.287　共同相位](3-12-growing-reuse.md#main) · [§12.288　标签次序](3-12-growing-permutation.md#next) · [§11.47　计算](3-11-growing-classes.md#run)
+[§12.287　共同相位](3-12-growing-reuse.md#main) · [§12.288　标签次序](3-12-growing-permutation.md#next) · [§11.47　计算](3-11-growing-classes.md#run) · [§12.290　增长记忆](3-12-long-memory-rule.md#main)
