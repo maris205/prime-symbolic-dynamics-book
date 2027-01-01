@@ -83,11 +83,13 @@ lean GrowingClasses.lean
 lean MemoryOverlap.lean
 lean CrossChain.lean
 lean CriticalFocus.lean
+lean SynchronousFocus.lean
 lean EndpointSpectrum.lean
 ~~~
 
 | 正文位置 | Lean 声明 | 已检查的数学命题 |
 |---|---|---|
+| 第 12.326–12.328 节 | <code>spacing_dvd_iff</code>、<code>alias_period</code>、<code>match_divisors</code>、<code>shared_dvd</code> 等 | [同频命中及共同因子](SynchronousFocus.lean)。取目标整数为角阶的平方。[逐窗下界](../chapters/3-12-sync-floor.md#main)和[同步构造](../chapters/3-12-sync-construction.md#main)的分析证明见正文。 |
 | 第 12.313、12.318、12.320 节 | <code>focused_order</code>、<code>off_multiple_gap</code>、<code>same_remainder</code>、<code>grid_iff</code>、<code>grid_cover</code> 等 | [集中角阶、检测同余及重复网格](CriticalFocus.lean)。[跨尺度界](../chapters/3-12-critical-scale.md#main)和[高度分布](../chapters/3-12-critical-density.md#density)的分析证明见正文。 |
 | 第 12.302 节 | <code>path_product</code>、<code>denominator_survives</code>、<code>no_cycle</code>、<code>path_length</code>、<code>partner_budget</code> 等 | [跨链匹配路径与整数平方和](CrossChain.lean)。[交叉收益](../chapters/3-12-cross-chain-mean.md#main)和[完整谱下界](../chapters/3-12-cross-chain-floor.md#finish)的分析证明见正文。 |
 | 第 12.291 节 | <code>cancel_memory</code>、<code>shared_index</code>、<code>spatial_dvd</code>、<code>winding_descent</code>、<code>finite_reach</code> 等 | [共享分母、整除和可达层距](MemoryOverlap.lean)。[完整方差估计](../chapters/3-12-long-memory-rule.md#main)和[连续长链](../chapters/3-12-long-memory-chain.md#main)的分析证明见正文。 |

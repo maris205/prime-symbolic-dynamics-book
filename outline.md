@@ -238,6 +238,8 @@
 
 第 11.50 节以七孔表比较原权重总量和单项占比，核对相位细分与网格。[图 11.50.1](chapters/3-11-critical-focus.md#figure) · [复算](chapters/3-11-critical-focus.md#run)
 
+第 11.51 节检查实际素数乘积决定的接收层、短表两对读数及其邻近角阶的能量。[图 11.51.1](chapters/3-11-sync-focus.md#figure) · [复算](chapters/3-11-sync-focus.md#run)
+
 ### 第 12 章　谱的可辨识性与长期问题
 
 固定要恢复的读数，在允许的窗口中检验它是否由所选谱观测唯一决定。第十章的一对同谱窗口给出反例，带平移的矩阵元则恢复指定的两点计数。从有限层走向长期增长率需要指定时钟和归一化。自然筛的长期谱与素数误差项的联系仍属开放问题。[第十二章正文](chapters/3-12-spectral-identifiability.md)
@@ -441,6 +443,14 @@
 第 12.315–12.317 节用相位圆的二进细分控制所有尺度，并证明单个高角阶在固定正频带内的衰减。[分箱](chapters/3-12-critical-labels.md#main) · [跨尺度和](chapters/3-12-critical-scale.md#main) · [固定频带](chapters/3-12-critical-band.md#main)
 
 第 12.318–12.323 节固定后层，合计它对所有早层的抵消能力，给出完整方差的例外比例和短区间结论。[检测](chapters/3-12-critical-test.md#main) · [密箱](chapters/3-12-critical-dense.md#main) · [疏箱](chapters/3-12-critical-grid.md#main) · [历史因子](chapters/3-12-critical-sparse.md#main) · [比例界](chapters/3-12-critical-density.md#density) · [短区间](chapters/3-12-critical-limit.md#main)
+
+第 12.324–12.329 节固定目标和高度窗，检测同一位置上的倍角，用正核与两档分箱限制单块负贡献。[主定理](chapters/3-12-sync-rule.md#main) · [倍角](chapters/3-12-sync-moment.md#main) · [检测](chapters/3-12-sync-test.md#main) · [整除](chapters/3-12-sync-divisors.md#main) · [截峰](chapters/3-12-sync-mask.md#main) · [分箱](chapters/3-12-sync-block.md#main)
+
+第 12.330–12.332 节按共同素因子归组，证明逐窗下界并估计假想突破需要的能量。[尺度数](chapters/3-12-sync-scale.md#main) · [合计](chapters/3-12-sync-floor.md#main) · [能量](chapters/3-12-sync-energy.md#main)
+
+第 12.333–12.337 节构造整窗同步抵消，给出第一对指定投影的记忆门槛。[抽样](chapters/3-12-sync-table.md#main) · [无穷尾](chapters/3-12-sync-budget.md#main) · [构造](chapters/3-12-sync-construction.md#main) · [旧筛孔](chapters/3-12-sync-limits.md#main) · [投影门槛](chapters/3-12-sync-threshold.md#main)
+
+第 12.338 节用整窗合并前总能量控制较远的后层，去掉共同因子个数的限制。[整窗总量判据](chapters/3-12-sync-total.md#main) · [突破的必要代价](chapters/3-12-sync-total.md#necessary)
 
 ## 核心命题之间的依赖
 

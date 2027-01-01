@@ -93,7 +93,9 @@
 
 **能否让另一条长链接走末层波？** 在奇偶交错的两条链中，频带 $2/b$ 上的一对末层波可以相消，$1/b$ 上仍有独立贡献。每个角阶的低频能量一致有界。在 $\alpha=1/7$ 时，接通两条链后归一化方差的对数均值降低约 $21.86\%$。对更一般的多链耦合，只要满足书中的块内低频条件，完整均方根仍有一致四次根下界。[图与数据](chapters/3-11-cross-chain.md#figure) · [两条末层波](chapters/3-12-cross-chain-bridge.md#main) · [降幅公式](chapters/3-12-cross-chain-mean.md#main) · [一般下界](chapters/3-12-cross-chain-rule.md#main) · [原权重问题](chapters/3-12-cross-chain-edge.md#endpoint)
 
-**原权重能否容许高角阶集中？** 七个连续筛孔足以使单个高角阶和空间指标占据几乎全部加权低频能量。该项的合成频率趋零。对任意多链共享输入，只要各块的原权重总量一致有界，归一化完整方差低于 $\lambda$ 的对数高度窗上比例为 $O(\lambda^{1/3})$。因此无法在所有高度上改善到 $o(R^{1/4})$，逐窗一致下界仍待判定。[图与数据](chapters/3-11-critical-focus.md#figure) · [单阶集中](chapters/3-12-critical-focus.md#main) · [相位细分](chapters/3-12-critical-scale.md#main) · [高度比例](chapters/3-12-critical-density.md#density) · [局部区间](chapters/3-12-critical-limit.md#main)
+**原权重能否容许高角阶集中？** 七个连续筛孔足以使单个高角阶和空间指标占据几乎全部加权低频能量。该项的合成频率趋零。对任意多链共享输入，只要各块的原权重总量一致有界，归一化完整方差低于 $\lambda$ 的对数高度窗上比例为 $O(\lambda^{1/3})$。因此无法在所有高度上改善到 $o(R^{1/4})$。[图与数据](chapters/3-11-critical-focus.md#figure) · [单阶集中](chapters/3-12-critical-focus.md#main) · [相位细分](chapters/3-12-critical-scale.md#main) · [高度比例](chapters/3-12-critical-density.md#density) · [局部区间](chapters/3-12-critical-limit.md#main)
+
+**同一个窗中，许多后层能同时抵消早层吗？** 可以把第一对指定投影消到趋零，第二对仍有固定振幅。只假设逐块原权重有界，记忆长 $O((\log r)^2)$ 时，完整谱在每个充分大窗都保留四次根下界。绕数只使用已进入的素因子时，记忆可放宽到 $O((\log r)^3)$。任意允许的记忆日程下，如果整窗合并前低频总量为 $O((\log z)^2)$，其中 $z=\log_2\sqrt R$，同样排除稀疏子列突破。[整窗总量定理](chapters/3-12-sync-total.md#main) · [图 11.51.1](chapters/3-11-sync-focus.md#figure) · [主定理](chapters/3-12-sync-rule.md#main) · [能量](chapters/3-12-sync-energy.md#main) · [构造](chapters/3-12-sync-construction.md#main) · [旧筛孔](chapters/3-12-sync-limits.md#main) · [投影门槛](chapters/3-12-sync-threshold.md#main)
 
 **先读[全书主线与核心假设](framework.md)。** 其中用同一个模 30 的例子串起筛词、层间更新和谱读数，并列出把模型用于真实素数所需的额外估计。各章内容、原论文出处和图表另有索引。[全书大纲](outline.md) · [原论文对照](source-audit.md) · [图录与绘图代码](figures/README.md)
 

@@ -192,6 +192,8 @@ $$
 
 对多条链，需区分某个频带的相消和所有频带的总能量。奇偶两链接通能把 $2/b$ 处的两项抵消，整条谱的归一化方差对数平均严格下降。若块内各角阶在 $0<x\le1/2$ 的 $x^{-3/2}$ 加权能量一致有界，则不同绕数的比例无法任意分散。由此可以选取一个有固定平均质量的角频率，控制所有后层的交叉项，得到与链长无关的四次根下界。[接力](chapters/3-12-cross-chain-bridge.md#main) · [负相关](chapters/3-12-cross-chain-mean.md#main) · [绕数集中](chapters/3-12-cross-chain-mass.md#main) · [更弱的充分条件](chapters/3-12-cross-chain-edge.md#main)
 
-只给角阶原权重 $k^{-3/2}$ 时，单阶集中确实可能。相位分箱可以控制一份角度表在所有二进尺度上的贡献。固定后层，再估计它能接走多少早层波，得到归一化完整方差小于 $\lambda$ 的窗口在对数高度上的上比例为 $O(\lambda^{1/3})$。这排除了全高度的渐近改善，尚未排除稀疏子列。假设是同频合并以前每个物理块的原权重低频能量一致有界。[条件与定理](chapters/3-12-critical-rule.md#model) · [单阶集中](chapters/3-12-critical-focus.md#main) · [跨尺度估计](chapters/3-12-critical-scale.md#main) · [仍开放的逐窗问题](chapters/3-12-critical-limit.md#scope)
+只给角阶原权重 $k^{-3/2}$ 时，单阶集中确实可能。相位分箱可以控制一份角度表在所有二进尺度上的贡献。固定后层，再估计它能接走多少早层波，得到归一化完整方差小于 $\lambda$ 的窗口在对数高度上的上比例为 $O(\lambda^{1/3})$。这排除了全高度的渐近改善。假设是同频合并以前每个物理块的原权重低频能量一致有界。[条件与定理](chapters/3-12-critical-rule.md#model) · [单阶集中](chapters/3-12-critical-focus.md#main) · [跨尺度估计](chapters/3-12-critical-scale.md#main) · [高度比例的适用范围](chapters/3-12-critical-limit.md#scope)
+
+固定目标层和高度窗，在角频率 $nf$、合成频率 $n^2J$ 上同时读波，倍角共享同一物理位置。目标的 Fejér 正和至少按对数平方增长，同一列的负贡献却有统一上限。把空间整数平移合并后，可用分箱和共同素因子控制所有后层。对数平方记忆已足以消去第一对投影，完整谱仍有逐窗四次根下界。允许更长记忆时，还要检验能对准同一目标的角阶区间有多少合并前能量。[检测](chapters/3-12-sync-test.md#main) · [尺度数](chapters/3-12-sync-scale.md#main) · [合计](chapters/3-12-sync-floor.md#main) · [能量](chapters/3-12-sync-energy.md#main) · [构造](chapters/3-12-sync-construction.md#main) · [整窗能量的必要增长率](chapters/3-12-sync-total.md#necessary)
 
 原生成元和上述几种离散模型都未给出希尔伯特–波利亚所需的谱。仍待解决的是整轮平均差 $D_z$ 的精确渐近、临界分布的精确维数，以及自然素数窗中同一间距在奇偶序号之间的抵消强度。[两状态历史权重](chapters/3-12-henon-history.md#repeats)在 $p^2,p^3,pq$ 三处均未能给出正确的欧拉系数。仍需说明哪一种返回机制能产生这些系数。最终要独立构造自伴算子及其定义域，并证明谱与全部非平凡零点经 $\rho\mapsto(\rho-\tfrac12)/i$ 变换后的数值和重数相符。

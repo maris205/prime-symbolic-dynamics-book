@@ -43,4 +43,4 @@ lean CriticalFocus.lean
 
 [分箱与网格检查](../examples/critical_scale_checks.py)在 54 组角度表与尺度上核对相位权重、细分单调性、去角阶零、滑动窗口方差、密箱的角移位和疏箱 Parseval 界。复算恒等式最大绝对差约 $2.06\times10^{-14}$。另对 508 组周期与角阶检查重复网格。[Lean 文件](../lean/CriticalFocus.lean)验证同余、网格周期和集中角阶的整数分离。有限检查不涉及[高度分布定理](3-12-critical-density.md#density)的极限证明。
 
-[§11.49　双链](3-11-cross-chain.md#figure) · [§12.312　临界条件](3-12-critical-rule.md#main) · [绘图脚本](../figures/henon-critical-focus.py)
+[§11.49　双链](3-11-cross-chain.md#figure) · [§12.312　临界条件](3-12-critical-rule.md#main) · [绘图脚本](../figures/henon-critical-focus.py) · [§11.51　同步抵消](3-11-sync-focus.md#figure)
