@@ -119,6 +119,8 @@
 
 第 11.51 节比较实际接收层数、两对投影偏差和邻近角阶能量。运行 <code>python figures/henon-sync-focus.py</code> 生成。[图 11.51.1](henon-sync-focus.png) · [绘图脚本](henon-sync-focus.py) · [复算](../chapters/3-11-sync-focus.md#run)
 
+第 11.52 节展示六节点接力、前四个倍角和末节点残差。运行 <code>python figures/henon-relay.py</code> 生成。[图 11.52.1](henon-relay.png) · [绘图脚本](henon-relay.py) · [复算](../chapters/3-11-relay.md#run)
+
 在书稿根目录运行以下命令可生成两张中文图。脚本使用 Python 3、NumPy、Matplotlib，图 8 的程序会输出实际计数。重算图 9 的原始 notebook 还使用 SciPy。八份 notebook 保留归档的输入、输出及内核元数据，可直接在书稿目录中打开。
 
 ~~~sh

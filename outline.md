@@ -240,6 +240,8 @@
 
 第 11.51 节检查实际素数乘积决定的接收层、短表两对读数及其邻近角阶的能量。[图 11.51.1](chapters/3-11-sync-focus.md#figure) · [复算](chapters/3-11-sync-focus.md#run)
 
+第 11.52 节按有限列计算接力前后的期望振幅，核对有理网格与补零正核。[图 11.52.1](chapters/3-11-relay.md#figure) · [复算](chapters/3-11-relay.md#run)
+
 ### 第 12 章　谱的可辨识性与长期问题
 
 固定要恢复的读数，在允许的窗口中检验它是否由所选谱观测唯一决定。第十章的一对同谱窗口给出反例，带平移的矩阵元则恢复指定的两点计数。从有限层走向长期增长率需要指定时钟和归一化。自然筛的长期谱与素数误差项的联系仍属开放问题。[第十二章正文](chapters/3-12-spectral-identifiability.md)
@@ -451,6 +453,12 @@
 第 12.333–12.337 节构造整窗同步抵消，给出第一对指定投影的记忆门槛。[抽样](chapters/3-12-sync-table.md#main) · [无穷尾](chapters/3-12-sync-budget.md#main) · [构造](chapters/3-12-sync-construction.md#main) · [旧筛孔](chapters/3-12-sync-limits.md#main) · [投影门槛](chapters/3-12-sync-threshold.md#main)
 
 第 12.338 节用整窗合并前总能量控制较远的后层，去掉共同因子个数的限制。[整窗总量判据](chapters/3-12-sync-total.md#main) · [突破的必要代价](chapters/3-12-sync-total.md#necessary)
+
+第 12.339–12.341 节检查旧构造在同频合并后留下的邻阶，提出递归接力问题。[整数条件](chapters/3-12-relay-resonance.md#main) · [原表的下界](chapters/3-12-relay-original.md#main) · [接力定理](chapters/3-12-relay-rule.md#main)
+
+第 12.342–12.346 节构造嵌套接收表，逐链回收旧邻阶，同时追踪所有倍角与末节点的能量。[能量](chapters/3-12-relay-energy.md#main) · [日程](chapters/3-12-relay-schedule.md#main) · [固定表](chapters/3-12-relay-samples.md#main) · [逐链相消](chapters/3-12-relay-telescope.md#main) · [末节点](chapters/3-12-relay-terminal.md#main)
+
+第 12.347–12.353 节对任意接力规则移动检测频率，补回零阶并控制负贡献，给出逐窗定量界及去掉损失的条件。[移动投影](chapters/3-12-relay-packet.md#main) · [非负核](chapters/3-12-relay-positive.md#main) · [密箱](chapters/3-12-relay-guard.md#main) · [疏箱](chapters/3-12-relay-mask.md#main) · [通用下界](chapters/3-12-relay-lower.md#main) · [调和和判据](chapters/3-12-relay-harmonic.md#main) · [待解范围](chapters/3-12-relay-limits.md#main)
 
 ## 核心命题之间的依赖
 

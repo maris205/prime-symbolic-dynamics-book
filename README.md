@@ -97,6 +97,8 @@
 
 **同一个窗中，许多后层能同时抵消早层吗？** 可以把第一对指定投影消到趋零，第二对仍有固定振幅。只假设逐块原权重有界，记忆长 $O((\log r)^2)$ 时，完整谱在每个充分大窗都保留四次根下界。绕数只使用已进入的素因子时，记忆可放宽到 $O((\log r)^3)$。任意允许的记忆日程下，如果整窗合并前低频总量为 $O((\log z)^2)$，其中 $z=\log_2\sqrt R$，同样排除稀疏子列突破。[整窗总量定理](chapters/3-12-sync-total.md#main) · [图 11.51.1](chapters/3-11-sync-focus.md#figure) · [主定理](chapters/3-12-sync-rule.md#main) · [能量](chapters/3-12-sync-energy.md#main) · [构造](chapters/3-12-sync-construction.md#main) · [旧筛孔](chapters/3-12-sync-limits.md#main) · [投影门槛](chapters/3-12-sync-threshold.md#main)
 
+**把邻阶继续传下去，能避免倍角回升吗？** 用嵌套的素数乘积接力，可以使中心与所有非末节点指定邻阶的倍角加权和一起趋零。末节点仍留下不同分母的波。任意逐块有界的返回都不能沿稀疏高度节省固定正幂的对数因子。满足层距求和条件时仍有一致四次根下界。[图 11.52.1](chapters/3-11-relay.md#figure) · [接力定理](chapters/3-12-relay-rule.md#main) · [逐链相消](chapters/3-12-relay-telescope.md#main) · [末节点](chapters/3-12-relay-terminal.md#main) · [通用下界](chapters/3-12-relay-lower.md#main) · [调和和判据](chapters/3-12-relay-harmonic.md#main) · [待解范围](chapters/3-12-relay-limits.md#main)
+
 **先读[全书主线与核心假设](framework.md)。** 其中用同一个模 30 的例子串起筛词、层间更新和谱读数，并列出把模型用于真实素数所需的额外估计。各章内容、原论文出处和图表另有索引。[全书大纲](outline.md) · [原论文对照](source-audit.md) · [图录与绘图代码](figures/README.md)
 
 | 篇 | 章节 | 从这里读各章 |

@@ -196,4 +196,6 @@ $$
 
 固定目标层和高度窗，在角频率 $nf$、合成频率 $n^2J$ 上同时读波，倍角共享同一物理位置。目标的 Fejér 正和至少按对数平方增长，同一列的负贡献却有统一上限。把空间整数平移合并后，可用分箱和共同素因子控制所有后层。对数平方记忆已足以消去第一对投影，完整谱仍有逐窗四次根下界。允许更长记忆时，还要检验能对准同一目标的角阶区间有多少合并前能量。[检测](chapters/3-12-sync-test.md#main) · [尺度数](chapters/3-12-sync-scale.md#main) · [合计](chapters/3-12-sync-floor.md#main) · [能量](chapters/3-12-sync-energy.md#main) · [构造](chapters/3-12-sync-construction.md#main) · [整窗能量的必要增长率](chapters/3-12-sync-total.md#necessary)
 
+让角频率从 $nf$ 移到 $yf$，合成频率同步移到 $nJy$，按 $n/y$ 调整窗内位置，就能让邻阶也在同一处读表。对嵌套周期，单位根平均可把上一层整段输出接走。对任意接力，联合角频率与高度频率的非负核可限制所有竞争列的负贡献。下一步要控制约分分母很大、错开中心却命中邻阶的列。[逐链相消](chapters/3-12-relay-telescope.md#main) · [移动投影](chapters/3-12-relay-packet.md#main) · [非负核](chapters/3-12-relay-positive.md#main) · [通用下界](chapters/3-12-relay-lower.md#main) · [调和和判据](chapters/3-12-relay-harmonic.md#main) · [待解范围](chapters/3-12-relay-limits.md#main)
+
 原生成元和上述几种离散模型都未给出希尔伯特–波利亚所需的谱。仍待解决的是整轮平均差 $D_z$ 的精确渐近、临界分布的精确维数，以及自然素数窗中同一间距在奇偶序号之间的抵消强度。[两状态历史权重](chapters/3-12-henon-history.md#repeats)在 $p^2,p^3,pq$ 三处均未能给出正确的欧拉系数。仍需说明哪一种返回机制能产生这些系数。最终要独立构造自伴算子及其定义域，并证明谱与全部非平凡零点经 $\rho\mapsto(\rho-\tfrac12)/i$ 变换后的数值和重数相符。

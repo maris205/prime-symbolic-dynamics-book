@@ -96,4 +96,4 @@ $$
 $$
 [同步反相表](3-12-sync-construction.md#leak)在选定窗中只有 $2H_r$ 个块的非零空间模有贡献，因此 $\mathcal A(z)\asymp(\log z)^2$。这个代价足以消去第一对投影，仍达不到突破完整谱的必要条件。对任意长记忆，只假设逐块有界而允许整窗能量增长得更快，仍是开放情形。
 
-[§12.324　问题](3-12-sync-rule.md#model) · [§12.337　第一对投影](3-12-sync-threshold.md#main) · [§11.51　实验](3-11-sync-focus.md#figure)
+[§12.324　问题](3-12-sync-rule.md#model) · [§12.337　第一对投影](3-12-sync-threshold.md#main) · [§11.51　实验](3-11-sync-focus.md#figure) · [§12.339　邻阶匹配](3-12-relay-resonance.md#main)

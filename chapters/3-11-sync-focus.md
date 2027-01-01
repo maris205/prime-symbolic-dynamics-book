@@ -57,4 +57,4 @@ lean SynchronousFocus.lean
 
 [接收层与相位复算](../examples/synchronous_focus.py)还对七组有理位置比核对[截峰前后的界](3-12-sync-mask.md#main)，变换最大绝对误差约 $2.04\times10^{-13}$。[分箱复算](../examples/synchronous_mask_checks.py)用十组附带小素数筛的三角窗核对根单位平移和 Fourier 支撑，在 180 组分箱参数上核对角阶零分离。两项最大误差分别约 $5.68\times10^{-13}$、$5.70\times10^{-16}$。[Lean 文件](../lean/SynchronousFocus.lean)核对整数命中、整除和间距。逐窗定理和分层抽样的极限证明在正文中。
 
-[§11.50　高角阶集中](3-11-critical-focus.md#figure) · [§12.324　问题与结论](3-12-sync-rule.md#main) · [§12.337　投影的门槛](3-12-sync-threshold.md#main) · [绘图脚本](../figures/henon-sync-focus.py)
+[§11.50　高角阶集中](3-11-critical-focus.md#figure) · [§12.324　问题与结论](3-12-sync-rule.md#main) · [§12.337　投影的门槛](3-12-sync-threshold.md#main) · [绘图脚本](../figures/henon-sync-focus.py) · [§11.52　邻阶接力](3-11-relay.md#figure)
