@@ -244,6 +244,8 @@
 
 第 11.53 节对照不同绕数比能命中的偏移，复算单条邻波的两侧合并误差。[图 11.53.1](chapters/3-11-offcenter.md#figure) · [复算](chapters/3-11-offcenter.md#run)
 
+第 11.54 节以分母一、二、三、六的回路为例，比较最优权重、删项和重新拟合。[图 11.54.1](chapters/3-11-mixed-network.md#figure) · [复算](chapters/3-11-mixed-network.md#run)
+
 ### 第 12 章　谱的可辨识性与长期问题
 
 固定要恢复的读数，在允许的窗口中检验它是否由所选谱观测唯一决定。第十章的一对同谱窗口给出反例，带平移的矩阵元则恢复指定的两点计数。从有限层走向长期增长率需要指定时钟和归一化。自然筛的长期谱与素数误差项的联系仍属开放问题。[第十二章正文](chapters/3-12-spectral-identifiability.md)
@@ -467,6 +469,16 @@
 第 12.359–12.361 节用频率分子的筛法限制任意非整倍数增补。[逐块振幅](chapters/3-12-offcenter-budget.md#main) · [下界筛](chapters/3-12-offcenter-sieve.md#main) · [剩余方差](chapters/3-12-offcenter-lower.md#energy)
 
 第 12.362–12.366 节允许重排全表，研究共同频率的连通性及多尺度代价。[中心分量](chapters/3-12-offcenter-graph.md#main) · [移除集](chapters/3-12-offcenter-mask.md#main) · [净贡献反例](chapters/3-12-offcenter-event.md#main) · [必要条件](chapters/3-12-offcenter-scales.md#main) · [交叉振幅](chapters/3-12-offcenter-scales.md#cut) · [结论](chapters/3-12-offcenter-limits.md#main)
+
+第 12.367–12.369 节让整倍数与非整倍数共同生成频率网络。[完整谱定理](chapters/3-12-mixed-network-rule.md#main) · [Selberg 权重](chapters/3-12-mixed-network-weights.md#main) · [极限常数](chapters/3-12-mixed-network-constant.md#main)
+
+第 12.370–12.374 节把权重放入同一张返回表，计算完整方差。[筛层安排](chapters/3-12-mixed-network-schedule.md#main) · [相遇条件](chapters/3-12-mixed-network-envelope.md#main) · [舍入与尾部](chapters/3-12-mixed-network-noise.md#main) · [整数峰](chapters/3-12-mixed-network-peaks.md#main) · [完整求和](chapters/3-12-mixed-network-total.md#main)
+
+第 12.375–12.376 节检验交叠支路的贡献和相位宽度的限制。[删项与重新优化](chapters/3-12-mixed-network-diamond.md#main) · [宽度上限和方差下界](chapters/3-12-mixed-network-width.md#main)
+
+第 12.377–12.379 节研究一般混合网络内两侧频率的必要抵消量。[跨分母代价](chapters/3-12-mixed-network-cut.md#main) · [连续权重](chapters/3-12-mixed-network-flow.md#main) · [串联判据](chapters/3-12-mixed-network-resistance.md#main)
+
+第 12.380–12.382 节允许每条支路各自分配相位区间。[宽度与平移](chapters/3-12-mixed-network-shifts.md#main) · [非零 Fourier 矩](chapters/3-12-mixed-network-comb.md#main) · [结论与分段判据](chapters/3-12-mixed-network-limits.md#main)
 
 ## 核心命题之间的依赖
 

@@ -25,4 +25,4 @@
 
 本轮保持原自伴性和单行均匀性。尚未得到 $V_*\to0$ 的构造，也没有证明任意绕数表下均有 $V_*\gg1$。这里的谱是本书定义的返回模型谱，未与黎曼零点建立等同关系。
 
-[§11.53　图与复算](3-11-offcenter.md#figure) · [§12.354　定理](3-12-offcenter-rule.md#main) · [§12.365　跨尺度条件](3-12-offcenter-scales.md#main)
+[§11.53　图与复算](3-11-offcenter.md#figure) · [§12.354　定理](3-12-offcenter-rule.md#main) · [§12.365　跨尺度条件](3-12-offcenter-scales.md#main) · [§12.367　共同生成频率网络](3-12-mixed-network-rule.md#main)

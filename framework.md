@@ -200,4 +200,6 @@ $$
 
 非整倍数接收把频率分子按余数分开。固定原链时，在分子上施加下界筛可以保留一批难以同时命中的邻波。完全重排时，先按有理网格的交点取目标的连通分量，再按合并振幅判断哪些连接可以舍去。原权重只按块平均，不能假设移除密箱后其余输入仍平均抵消。[分母与接收](chapters/3-12-offcenter-rule.md#main) · [下界筛](chapters/3-12-offcenter-sieve.md#main) · [移除集反例](chapters/3-12-offcenter-event.md#sum) · [必要条件](chapters/3-12-offcenter-scales.md#main) · [交叉振幅](chapters/3-12-offcenter-scales.md#cut)
 
+共同设计所有分母时，先在每个频率相加，再对全部频率求平方和。分母 $C,E$ 的交集密度为 $1/[C,E]$，因此可以用 Selberg 二次型解出各谐波的最优权重。共用分布时获得对数因子的相对收益，各支路分别平移时则要看相位在圆上能覆盖多长。对更一般的网络，按分母切开后，两侧各自合并的能量必须足够大，且合并方向必须接近反相，才有可能突破四次根下界。[最优权重](chapters/3-12-mixed-network-weights.md#main) · [完整方差](chapters/3-12-mixed-network-rule.md#main) · [跨分母条件及适用范围](chapters/3-12-mixed-network-cut.md#main) · [相位覆盖](chapters/3-12-mixed-network-limits.md#next)
+
 原生成元和上述几种离散模型都未给出希尔伯特–波利亚所需的谱。仍待解决的是整轮平均差 $D_z$ 的精确渐近、临界分布的精确维数，以及自然素数窗中同一间距在奇偶序号之间的抵消强度。[两状态历史权重](chapters/3-12-henon-history.md#repeats)在 $p^2,p^3,pq$ 三处均未能给出正确的欧拉系数。仍需说明哪一种返回机制能产生这些系数。最终要独立构造自伴算子及其定义域，并证明谱与全部非平凡零点经 $\rho\mapsto(\rho-\tfrac12)/i$ 变换后的数值和重数相符。

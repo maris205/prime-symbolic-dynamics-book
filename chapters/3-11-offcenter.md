@@ -43,4 +43,4 @@ lean OffCenter.lean
 - [相位表检查](../examples/offcenter_table.py)对每档 $d$ 独立计算未舍入和已舍入的读数，并检验概率、前缀偏差、无空间混叠及分部求和界。[绘图代码](../figures/henon-offcenter.py)直接使用这两份脚本。
 - [Lean 文件](../lean/OffCenter.lean)核对网格命中、消去互素因子、中心错开、粗分子限制和命中数。无穷角阶、下界筛与移除集反例的证明在第十二章。
 
-[§11.52　递归回收](3-11-relay.md#figure) · [§12.354　交叉接收](3-12-offcenter-rule.md#main) · [§12.366　结论与后续](3-12-offcenter-limits.md#main)
+[§11.52　递归回收](3-11-relay.md#figure) · [§12.354　交叉接收](3-12-offcenter-rule.md#main) · [§12.366　结论与后续](3-12-offcenter-limits.md#main) · [§11.54　混合回路](3-11-mixed-network.md#figure)

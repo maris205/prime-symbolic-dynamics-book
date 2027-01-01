@@ -101,6 +101,8 @@
 
 **错开中心的层能接走末波吗？** 一张表能接收一个余数类的波，超大分母也能逐条反相。固定原链时，总有一批分子避开小素因子的波留下。对重新设计的表，只需检查与中心相连的频率以及切开连接时损失的实际振幅。[图 11.53.1](chapters/3-11-offcenter.md#figure) · [交叉接收](chapters/3-12-offcenter-rule.md#main) · [剩余下界](chapters/3-12-offcenter-lower.md#energy) · [连通分量](chapters/3-12-offcenter-graph.md#main) · [移除集反例](chapters/3-12-offcenter-mask.md#main) · [跨尺度判据](chapters/3-12-offcenter-scales.md#main) · [结论与后续](chapters/3-12-offcenter-limits.md#main)
 
+**整倍数与非整倍数可以从头一起设计吗？** 可以。按分母的交集分配各次谐波的权重，在共用相位分布的模型里，混合网络把完整方差降低了一个对数因子。但归一化方差仍然增长。即便允许各支路独立平移，短区间上的相位分布仍会在邻波上留下能量。[图 11.54.1](chapters/3-11-mixed-network.md#figure) · [完整谱主项](chapters/3-12-mixed-network-rule.md#main) · [删去一条支路](chapters/3-12-mixed-network-diamond.md#main) · [一般网络的必要条件](chapters/3-12-mixed-network-cut.md#main) · [平移后的下界](chapters/3-12-mixed-network-comb.md#main) · [分段判据](chapters/3-12-mixed-network-limits.md#next)
+
 **先读[全书主线与核心假设](framework.md)。** 其中用同一个模 30 的例子串起筛词、层间更新和谱读数，并列出把模型用于真实素数所需的额外估计。各章内容、原论文出处和图表另有索引。[全书大纲](outline.md) · [原论文对照](source-audit.md) · [图录与绘图代码](figures/README.md)
 
 | 篇 | 章节 | 从这里读各章 |
