@@ -115,6 +115,8 @@
 
 第 11.49 节比较两条链各自运行和接通后的末层波、空间和与完整方差均值。运行 <code>python figures/henon-cross-chain.py</code> 生成。[图 11.49.1](henon-cross-chain.png) · [绘图脚本](henon-cross-chain.py) · [实验范围](../chapters/3-11-cross-chain.md#run)
 
+第 11.50 节显示原权重下七孔表的总能量、单项占比及固定块的角阶分布。运行 <code>python figures/henon-critical-focus.py</code> 生成。[图 11.50.1](henon-critical-focus.png) · [绘图脚本](henon-critical-focus.py) · [误差及复算](../chapters/3-11-critical-focus.md#run)
+
 在书稿根目录运行以下命令可生成两张中文图。脚本使用 Python 3、NumPy、Matplotlib，图 8 的程序会输出实际计数。重算图 9 的原始 notebook 还使用 SciPy。八份 notebook 保留归档的输入、输出及内核元数据，可直接在书稿目录中打开。
 
 ~~~sh

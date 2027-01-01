@@ -60,4 +60,4 @@ lean CrossChain.lean
 
 [一般下界的检查程序](../examples/cross_chain_bounds.py)用九组参数比较双重 Fejér 和及逐列展开，用三十六组参数比较直接同频求和、延长周期的 Fourier 求和及平移卷积。后一组有十九个非零读数，最大绝对差约 $2.0\times10^{-15}$。它们只检查有限恒等式。[Lean 文件](../lean/CrossChain.lean)检查匹配路径和整数平方和。任意多条链的[完整方差下界](3-12-cross-chain-floor.md#finish)及[适用条件](3-12-cross-chain-edge.md#main)由正文分析证明。
 
-[§11.48　共用筛孔](3-11-memory-overlap.md#figure) · [§12.301　低频条件](3-12-cross-chain-rule.md#main) · [绘图脚本](../figures/henon-cross-chain.py)
+[§11.48　共用筛孔](3-11-memory-overlap.md#figure) · [§12.301　低频条件](3-12-cross-chain-rule.md#main) · [绘图脚本](../figures/henon-cross-chain.py) · [§11.50　单阶集中](3-11-critical-focus.md#figure)

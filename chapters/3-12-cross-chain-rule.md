@@ -39,7 +39,7 @@ $$
 $$
 常数可依赖 (3) 的上界、$\sigma,\alpha,\nu$ 及统一光滑界。无须限制链数、绕数商、同频重数或记录间的相关性。逐角阶一致有界显然足够。即使 $E_{B,k}\ll k^a$，只要 $a<1/2$，仍能取适当的 $\sigma$。
 
-对 $\alpha\ge1/3$，[宽度振荡](3-12-long-memory-width.md#main)与[临界斜率分离](3-12-long-memory-critical.md#main)已给出更强的无条件结论。以下新证明处理 $0<\alpha<1/3$，见[§12.307](3-12-cross-chain-mass.md#main)至[§12.310](3-12-cross-chain-floor.md#main)。若只知道 (3) 在 $\sigma=0$ 时成立，见[§12.311](3-12-cross-chain-edge.md#main)。
+对 $\alpha\ge1/3$，[宽度振荡](3-12-long-memory-width.md#main)与[临界斜率分离](3-12-long-memory-critical.md#main)已给出更强的无条件结论。以下新证明处理 $0<\alpha<1/3$，见[§12.307](3-12-cross-chain-mass.md#main)至[§12.310](3-12-cross-chain-floor.md#main)。若只知道 (3) 在 $\sigma=0$ 时成立，见[§12.311](3-12-cross-chain-edge.md#endpoint)和[§12.312 的高度分布定理](3-12-critical-rule.md#main)。
 
 在证明一般下界以前，先给出满足 $\sup_{B,k}E_{B,k}<\infty$ 的两条交错长链。它们能接走一条原本有正极限贡献的末层波，并使完整方差的对数平均值严格下降。这样可以分清局部抵消、完整方差常数和增长阶这三个问题。
 

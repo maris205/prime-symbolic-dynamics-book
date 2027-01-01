@@ -236,6 +236,8 @@
 
 第 11.49 节比较奇偶双链分开与接通后的末层波、空间和及归一化方差的对数平均。[图 11.49.1](chapters/3-11-cross-chain.md#figure) · [复算](chapters/3-11-cross-chain.md#run)
 
+第 11.50 节以七孔表比较原权重总量和单项占比，核对相位细分与网格。[图 11.50.1](chapters/3-11-critical-focus.md#figure) · [复算](chapters/3-11-critical-focus.md#run)
+
 ### 第 12 章　谱的可辨识性与长期问题
 
 固定要恢复的读数，在允许的窗口中检验它是否由所选谱观测唯一决定。第十章的一对同谱窗口给出反例，带平移的矩阵元则恢复指定的两点计数。从有限层走向长期增长率需要指定时钟和归一化。自然筛的长期谱与素数误差项的联系仍属开放问题。[第十二章正文](chapters/3-12-spectral-identifiability.md)
@@ -432,7 +434,13 @@
 
 第 12.305–12.306 节控制随段移动的频率并计算交叉耦合的完整方差收益。[完整求和](chapters/3-12-cross-chain-sum.md#main) · [对数均值](chapters/3-12-cross-chain-mean.md#main)
 
-第 12.307–12.311 节由低频能量推出绕数的集中性，估计所有后层合计的抵消能力，给出四次根下界与尚待判定的临界条件。[双重正平均](chapters/3-12-cross-chain-mass.md#fejer) · [检测](chapters/3-12-cross-chain-test.md#main) · [光滑核](chapters/3-12-cross-chain-kernel.md#main) · [下界](chapters/3-12-cross-chain-floor.md#finish) · [临界条件](chapters/3-12-cross-chain-edge.md#endpoint)
+第 12.307–12.311 节由低频能量推出绕数的集中性，估计所有后层合计的抵消能力，给出四次根下界与原权重问题。[双重正平均](chapters/3-12-cross-chain-mass.md#fejer) · [检测](chapters/3-12-cross-chain-test.md#main) · [光滑核](chapters/3-12-cross-chain-kernel.md#main) · [下界](chapters/3-12-cross-chain-floor.md#finish) · [临界条件](chapters/3-12-cross-chain-edge.md#endpoint)
+
+第 12.312–12.314 节提出临界权重的高度分布定理，构造真实的单阶集中并算出它在完整谱中的位置。[定理](chapters/3-12-critical-rule.md#main) · [七孔表](chapters/3-12-critical-focus.md#main) · [移动层](chapters/3-12-critical-transfer.md#main)
+
+第 12.315–12.317 节用相位圆的二进细分控制所有尺度，并证明单个高角阶在固定正频带内的衰减。[分箱](chapters/3-12-critical-labels.md#main) · [跨尺度和](chapters/3-12-critical-scale.md#main) · [固定频带](chapters/3-12-critical-band.md#main)
+
+第 12.318–12.323 节固定后层，合计它对所有早层的抵消能力，给出完整方差的例外比例和短区间结论。[检测](chapters/3-12-critical-test.md#main) · [密箱](chapters/3-12-critical-dense.md#main) · [疏箱](chapters/3-12-critical-grid.md#main) · [历史因子](chapters/3-12-critical-sparse.md#main) · [比例界](chapters/3-12-critical-density.md#density) · [短区间](chapters/3-12-critical-limit.md#main)
 
 ## 核心命题之间的依赖
 
