@@ -125,6 +125,8 @@
 
 第 11.54 节展示整除回路、分谐波的最优权重和删项后重新拟合的代价。运行 <code>python figures/henon-mixed-network.py</code> 生成。[图 11.54.1](henon-mixed-network.png) · [绘图脚本](henon-mixed-network.py) · [复算](../chapters/3-11-mixed-network.md#run)
 
+第 11.55 节展示每条边有独立公共网格时的最优分配与邻波抵消。运行 <code>python figures/henon-shared-grid.py</code> 生成。[图 11.55.1](henon-shared-grid.png) · [绘图脚本](henon-shared-grid.py) · [复算](../chapters/3-11-shared-grid.md#run)
+
 在书稿根目录运行以下命令可生成两张中文图。脚本使用 Python 3、NumPy、Matplotlib，图 8 的程序会输出实际计数。重算图 9 的原始 notebook 还使用 SciPy。八份 notebook 保留归档的输入、输出及内核元数据，可直接在书稿目录中打开。
 
 ~~~sh

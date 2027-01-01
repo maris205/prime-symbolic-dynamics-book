@@ -87,11 +87,13 @@ lean SynchronousFocus.lean
 lean NeighborRelay.lean
 lean OffCenter.lean
 lean MixedNetwork.lean
+lean SharedGrid.lean
 lean EndpointSpectrum.lean
 ~~~
 
 | 正文位置 | Lean 声明 | 已检查的数学命题 |
 |---|---|---|
+| 第 12.385、12.388 节 | <code>shared_iff</code>、<code>no_small_left</code>、<code>branch_hits</code>、<code>replica_step_iff</code>、<code>replica_coincidence</code> 等 | [交点与相位复制](SharedGrid.lean)。[中心下界](../chapters/3-12-shared-grid-rule.md#main)和[平移筛选](../chapters/3-12-shared-grid-cover.md#main)见正文。 |
 | 第 12.367、12.371、12.375、12.377 节 | <code>common_grid_iff</code>、<code>lifted_hit</code>、<code>diamond_eq_survivor</code>、<code>missing_six</code>、<code>harmonic_multiplier</code> 等 | [混合回路的整数恒等式](MixedNetwork.lean)。[完整谱渐近](../chapters/3-12-mixed-network-total.md#main)和[平移后下界](../chapters/3-12-mixed-network-comb.md#main)见正文。 |
 | 第 12.354、12.357、12.359–12.360 节 | <code>lifted_mask_iff</code>、<code>center_missed</code>、<code>rough_hit</code>、<code>hit_count</code> 等 | [非整倍数的共振与计数](OffCenter.lean)。[原权重](../chapters/3-12-offcenter-energy.md#main)及[完整下界](../chapters/3-12-offcenter-lower.md#main)见正文。 |
 | 第 12.339、12.345 节 | <code>resonance_iff</code>、<code>consecutive_hits</code>、<code>parent_hit_iff</code>、<code>iterated_lift</code> 等 | [邻阶整数命中与网格提升](NeighborRelay.lean)。[逐链相消](../chapters/3-12-relay-telescope.md#main)和[一般下界](../chapters/3-12-relay-lower.md#main)的分析证明见正文。 |

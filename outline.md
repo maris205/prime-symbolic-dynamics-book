@@ -246,6 +246,8 @@
 
 第 11.54 节以分母一、二、三、六的回路为例，比较最优权重、删项和重新拟合。[图 11.54.1](chapters/3-11-mixed-network.md#figure) · [复算](chapters/3-11-mixed-network.md#run)
 
+第 11.55 节比较四张非嵌套网格上的中心分配与邻波抵消。[图 11.55.1](chapters/3-11-shared-grid.md#figure) · [复算](chapters/3-11-shared-grid.md#run)
+
 ### 第 12 章　谱的可辨识性与长期问题
 
 固定要恢复的读数，在允许的窗口中检验它是否由所选谱观测唯一决定。第十章的一对同谱窗口给出反例，带平移的矩阵元则恢复指定的两点计数。从有限层走向长期增长率需要指定时钟和归一化。自然筛的长期谱与素数误差项的联系仍属开放问题。[第十二章正文](chapters/3-12-spectral-identifiability.md)
@@ -479,6 +481,14 @@
 第 12.377–12.379 节研究一般混合网络内两侧频率的必要抵消量。[跨分母代价](chapters/3-12-mixed-network-cut.md#main) · [连续权重](chapters/3-12-mixed-network-flow.md#main) · [串联判据](chapters/3-12-mixed-network-resistance.md#main)
 
 第 12.380–12.382 节允许每条支路各自分配相位区间。[宽度与平移](chapters/3-12-mixed-network-shifts.md#main) · [非零 Fourier 矩](chapters/3-12-mixed-network-comb.md#main) · [结论与分段判据](chapters/3-12-mixed-network-limits.md#main)
+
+第 12.383–12.384 节在所有交点合并后估计中心振幅的代价。[三次方下界](chapters/3-12-shared-grid-rule.md#main) · [角度集中](chapters/3-12-shared-grid-cost.md#main)
+
+第 12.385–12.389 节将多段相位分布放入非嵌套周期。[公因子与复制](chapters/3-12-shared-grid-pair.md#main) · [层距安排](chapters/3-12-shared-grid-schedule.md#main) · [回路最优权重](chapters/3-12-shared-grid-weights.md#main) · [列分类](chapters/3-12-shared-grid-table.md#main) · [原权重预算](chapters/3-12-shared-grid-budget.md#main)
+
+第 12.390–12.392 节从频率段过渡到完整谱。[完整方差](chapters/3-12-shared-grid-total.md#main) · [达到下界](chapters/3-12-shared-grid-sharp.md#main) · [远层重排的比较](chapters/3-12-shared-grid-compare.md#main)
+
+第 12.393–12.396 节用平移筛选稠密网络的分母。[两点平移](chapters/3-12-shared-grid-filter.md#main) · [素因子判据](chapters/3-12-shared-grid-cover.md#main) · [必要的素数个数](chapters/3-12-shared-grid-dense.md#main) · [最小支撑](chapters/3-12-shared-grid-dense.md#optimal) · [结论与后续](chapters/3-12-shared-grid-limits.md#main)
 
 ## 核心命题之间的依赖
 

@@ -42,4 +42,4 @@ lean MixedNetwork.lean
 - [回路复算](../examples/mixed_cycles.py)按两个约束投影重新拟合，并核对自由坐标的一阶条件。取 $K=100\,003,F=13,D=10$ 时，几何平均的完整周期内，按分子直接平方与按最小公倍数分组的结果一致。保留中心时与 $KQ_n/F$ 的最大相对误差约 $6.69\times10^{-6}$。另取 $K=1009$，让十条支路各选长度和平移。在 $-80\le s\le80$ 上按[整除条件和圆上测度](3-12-mixed-network-comb.md#measure)分别计算，最大绝对误差约 $1.47\times10^{-14}$。用 200 条复振幅路径检验[串联代价](3-12-mixed-network-resistance.md#main)。
 - [Lean](../lean/MixedNetwork.lean)核对有理格交集、无边条件、网格提升和菱形容斥等 16 条整数命题。[完整谱的渐近](3-12-mixed-network-total.md#main)和[一般网络的必要条件](3-12-mixed-network-flow.md#main)仍由正文的分析证明给出。
 
-[§11.53　单条接收](3-11-offcenter.md#figure) · [§12.367　完整谱](3-12-mixed-network-rule.md#main) · [§12.382　后续问题](3-12-mixed-network-limits.md#main) · [绘图脚本](../figures/henon-mixed-network.py)
+[§11.53　单条接收](3-11-offcenter.md#figure) · [§12.367　完整谱](3-12-mixed-network-rule.md#main) · [§12.382　后续问题](3-12-mixed-network-limits.md#main) · [绘图脚本](../figures/henon-mixed-network.py) · [§11.55　四张公共网格](3-11-shared-grid.md#figure)

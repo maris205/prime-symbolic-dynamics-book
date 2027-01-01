@@ -103,6 +103,8 @@
 
 **整倍数与非整倍数可以从头一起设计吗？** 可以。按分母的交集分配各次谐波的权重，在共用相位分布的模型里，混合网络把完整方差降低了一个对数因子。但归一化方差仍然增长。即便允许各支路独立平移，短区间上的相位分布仍会在邻波上留下能量。[图 11.54.1](chapters/3-11-mixed-network.md#figure) · [完整谱主项](chapters/3-12-mixed-network-rule.md#main) · [删去一条支路](chapters/3-12-mixed-network-diamond.md#main) · [一般网络的必要条件](chapters/3-12-mixed-network-cut.md#main) · [平移后的下界](chapters/3-12-mixed-network-comb.md#main) · [分段判据](chapters/3-12-mixed-network-limits.md#next)
 
+**不同筛孔周期能共享邻波吗？** 可以把相位区间按公因子复制，在四张网格上分别抵消。补回中心的代价按振幅的三次方增长。只改很远的少数层，能节省的完整方差有限。层距很密时，还能用素数平移检验分母种类是否足够多。[图 11.55.1](chapters/3-11-shared-grid.md#figure) · [三次方下界](chapters/3-12-shared-grid-rule.md#main) · [达到下界的构造](chapters/3-12-shared-grid-sharp.md#main) · [完整方差比较](chapters/3-12-shared-grid-compare.md#main) · [素因子判据](chapters/3-12-shared-grid-cover.md#main) · [结论与后续](chapters/3-12-shared-grid-limits.md#main)
+
 **先读[全书主线与核心假设](framework.md)。** 其中用同一个模 30 的例子串起筛词、层间更新和谱读数，并列出把模型用于真实素数所需的额外估计。各章内容、原论文出处和图表另有索引。[全书大纲](outline.md) · [原论文对照](source-audit.md) · [图录与绘图代码](figures/README.md)
 
 | 篇 | 章节 | 从这里读各章 |

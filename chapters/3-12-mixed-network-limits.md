@@ -37,4 +37,4 @@ $$
 
 本轮没有构造出 $V_*\to0$ 的稀疏高度子列。对一般混合网络也尚未证明无条件的逐窗正下界。本书所用返回模型的谱与黎曼零点之间的对应仍然开放。
 
-[§11.54　图与数据](3-11-mixed-network.md#figure) · [§12.367　定理](3-12-mixed-network-rule.md#main) · [§12.379　串联判据](3-12-mixed-network-resistance.md#main) · [§12.381　分布与能量](3-12-mixed-network-comb.md#main)
+[§11.54　图与数据](3-11-mixed-network.md#figure) · [§12.367　定理](3-12-mixed-network-rule.md#main) · [§12.379　串联判据](3-12-mixed-network-resistance.md#main) · [§12.381　分布与能量](3-12-mixed-network-comb.md#main) · [§12.383　非嵌套周期](3-12-shared-grid-rule.md#main)
