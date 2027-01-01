@@ -129,6 +129,8 @@
 
 第 11.56 节展示不同素数分母上的反相读数和两点近似筛选。运行 <code>python figures/henon-actual-frequency.py</code> 生成。[图 11.56.1](henon-actual-frequency.png) · [绘图脚本](henon-actual-frequency.py) · [复算](../chapters/3-11-actual-frequency.md#run)
 
+第 11.57 节展示共用筛孔的差频关系与中心旁瓣。运行 <code>python figures/henon-difference-network.py</code> 生成。[图 11.57.1](henon-difference-network.png) · [读图与复算](../chapters/3-11-difference-network.md#run)
+
 在书稿根目录运行以下命令可生成两张中文图。脚本使用 Python 3、NumPy、Matplotlib，图 8 的程序会输出实际计数。重算图 9 的原始 notebook 还使用 SciPy。八份 notebook 保留归档的输入、输出及内核元数据，可直接在书稿目录中打开。
 
 ~~~sh

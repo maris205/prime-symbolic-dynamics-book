@@ -27,4 +27,4 @@
 
 一般网络沿稀疏窗能否使归一化方差趋零仍开放。本书返回谱与黎曼零点的对应也仍待建立。
 
-[§11.56　复算](3-11-actual-frequency.md#run) · [§12.398　必要代价](3-12-actual-frequency-cost.md#main) · [§12.407　精确与近似](3-12-actual-frequency-exact.md#main) · [§12.409　整数关系](3-12-actual-frequency-relation.md#main)
+[§11.56　复算](3-11-actual-frequency.md#run) · [§12.398　必要代价](3-12-actual-frequency-cost.md#main) · [§12.407　精确与近似](3-12-actual-frequency-exact.md#main) · [§12.409　整数关系](3-12-actual-frequency-relation.md#main) · [§12.413　联合补偿](3-12-difference-network-rule.md#main)

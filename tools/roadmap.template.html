@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>全书路线图 · 素数筛的符号动力学</title>
+<style>
+:root{--ink:#192f32;--sub:#566869;--edge:#d7dfd9;--paper:#f5f5ef;--leaf:#126456;--light:#e6f2ec;--rust:#a8532b;--blue:#365a91;--serif:Georgia,"Songti SC","Noto Serif CJK SC","STSong","SimSun",serif;--mono:"Cascadia Mono",Consolas,monospace}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:15px/1.7 "Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+a,button,input,select{font:inherit;color:inherit}button,select{cursor:pointer}button{background:none;border:0;padding:0}a{text-decoration:none}button,a{touch-action:manipulation}
+button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #c3883a;outline-offset:3px}
+header{border-bottom:1px solid var(--edge);background:#fbfbf7}
+.wrap{width:min(1300px,93%);margin:auto}
+.bar,nav,.brand,.tools,.row,.heading,.end,.stepper,.searchbox,.shelf,.item,.bottom,.boxhead,.detailhead{display:flex;align-items:center}
+.bar,.row,.heading,.end,.stepper,.item,.boxhead,.detailhead{justify-content:space-between}
+.bar{height:72px;gap:24px}.brand{font:700 20px var(--serif);letter-spacing:.045em;gap:12px;white-space:nowrap}
+.brand svg{width:35px;height:35px}nav{height:100%;gap:32px;margin-right:auto;margin-left:3vw}nav a{height:100%;display:grid;align-items:center;font-size:14px;font-weight:600;position:relative;color:var(--sub)}
+nav a.on,nav a:hover,.tools a:hover{color:var(--leaf)}nav a.on:after{content:"";height:3px;position:absolute;left:0;right:0;bottom:0;background:var(--leaf)}
+.tools{gap:22px;font-size:14px}.find{display:flex;align-items:center;gap:9px;color:var(--sub);padding:6px 10px;border:1px solid var(--edge);border-radius:8px;background:#fff}
+.find svg{width:16px;height:16px}kbd{font:12px var(--mono);border:1px solid #dce2de;border-radius:4px;padding:2px 5px;color:#647470}
+.heading{margin:31px 0 25px;gap:15px}.heading h1{font:700 clamp(30px,3vw,42px)/1.25 var(--serif);margin:0;letter-spacing:.04em}
+.heading p{color:var(--sub);margin:9px 0 0}.heading .stamp{align-self:center;color:var(--leaf);text-align:right;font-size:13px;letter-spacing:.05em}
+.stamp b{display:block;font:italic 23px var(--serif);letter-spacing:.02em;margin-bottom:6px}
+.grid{display:grid;grid-template-columns:minmax(0,2fr) minmax(342px,1fr);gap:22px;align-items:start}
+.card{background:#fffefa;border:1px solid var(--edge);border-radius:15px;box-shadow:0 4px 9px #273d3204;overflow:hidden}
+.boxhead{padding:18px 24px;border-bottom:1px solid var(--edge);gap:10px}
+h2,h3,p{margin:0}h2{font-size:18px;line-height:1.45}h3{font-size:16px}.minor{font-size:13px;color:var(--sub)}.mono,.tag,.num,.ref{font-family:var(--mono);letter-spacing:.025em}
+#lanes{position:relative;padding:0 6.8% 0 3.5%;isolation:isolate;background:radial-gradient(#acbbb638 .72px,transparent .85px) 0 0/14px 14px}
+#tracks{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:-1}
+.lane{min-height:132px;height:clamp(132px,10.5vw,158px);display:grid;align-items:center;grid-template-columns:23% 1fr}
+.lane+.lane{border-top:1px dashed #dfe4dc}
+[data-part="1"]{--accent:#126456;--pale:#e4f1ea}
+[data-part="2"]{--accent:#a54e27;--pale:#fbecdf}
+[data-part="3"]{--accent:#355a92;--pale:#e6eef9}
+.part{color:var(--accent);line-height:1.4}.part small{font-size:12px;letter-spacing:.2em}.part h3{font-size:clamp(15px,1.2vw,19px);margin:4px 0 6px}.part svg{width:88px;height:30px;display:block}
+.nodes{display:flex;justify-content:space-between;align-items:center}.lane[data-part="2"] .nodes{flex-direction:row-reverse}
+.station{flex:0 0 19%;min-width:0;position:relative;display:flex;align-items:center;flex-direction:column;gap:10px;line-height:1.3}
+.num{display:grid;place-items:center;width:48px;height:48px;font-size:18px;font-weight:600;color:var(--accent);background:#fffefa;border:2px solid var(--accent);border-radius:50%;box-shadow:0 0 0 5px #fffefa;transition:background .18s,box-shadow .18s}
+.station strong{white-space:nowrap;font-size:clamp(12px,1.02vw,15px);font-weight:600}.station:hover .num{background:var(--pale)}
+.station[aria-current=true] .num{background:var(--accent);color:#fff;box-shadow:0 0 0 4px #fffefa,0 0 0 7px color-mix(in srgb,var(--accent) 27%,transparent)}
+.station[aria-current=true] strong,.station:hover strong{color:var(--accent)}
+.legend{display:flex;align-items:center;justify-content:space-between;color:var(--sub);font-size:13px;background:#f9faf5;border-top:1px solid var(--edge);padding:13px 24px}
+.legend a,.more{font-weight:600;color:var(--leaf)}.legend a:hover,.more:hover,.guide a:hover{text-decoration:underline;text-underline-offset:4px}
+.detail{padding:24px;scroll-margin:12px;border-top:4px solid var(--accent);min-height:508px}
+.detailhead{color:var(--accent);font-size:13px;font-weight:600;letter-spacing:.08em}
+.stepper{gap:7px}.stepper button{font:20px/1 Georgia;width:29px;height:29px;border-radius:50%;border:1px solid var(--edge);color:var(--ink)}.stepper button:disabled{opacity:.28;cursor:default}
+.detail h2{font:700 25px/1.4 var(--serif);margin:15px 0 9px}.question{font-size:15px;line-height:1.7;color:var(--sub)}
+.result{border-radius:7px;background:var(--pale);padding:13px 15px;margin:17px 0 19px;font-size:14px;line-height:1.8}
+.result b{display:block;color:var(--accent);font-size:13px;letter-spacing:.08em;margin-bottom:3px}
+.label{font-weight:600;font-size:14px}.guide{margin:6px 0 15px}
+.guide a{display:flex;align-items:baseline;gap:9px;padding:8px 0;font-size:13px;line-height:1.6;border-bottom:1px solid #e7ebe4}
+.guide a:after{content:"↗";margin-left:auto;color:#657676}
+.badge{background:#edf1ed;color:#475e55;display:inline-block;padding:1px 6px;border-radius:4px;white-space:nowrap;font-size:12px}
+.badge[data-kind="定理"]{background:#e4f1e8;color:#16604e}.badge[data-kind="实验"],.badge[data-kind="构造"]{background:#e6eef9;color:#355a92}.badge[data-kind="开放"],.badge[data-kind="反例"]{background:#f9ebdf;color:#914120}
+.end{gap:12px;flex-wrap:wrap;font-size:13px}.detail .more{color:var(--accent)}
+.next{font-size:14px;margin:18px 0 0;line-height:1.75;border-top:1px solid var(--edge);padding-top:15px;color:var(--sub)}
+.next button{color:var(--accent);font-weight:600}
+.focus{margin-top:20px;display:flex;align-items:center;gap:17px;padding:19px 23px;background:#173f3e;color:white;border-radius:14px;position:relative;overflow:hidden}
+.focus div{flex:1}.focus strong{display:block;font:700 19px/1.5 var(--serif);margin:3px 0}.focus small{font-size:12px;letter-spacing:.12em;color:#b6e1d3}
+.focus svg{width:112px;flex:none}.focus i{font:23px Georgia}.focus:hover{background:#20514d}
+.bottom{flex-wrap:wrap;gap:12px;margin-top:18px;color:var(--sub);font-size:13px}
+.bottom a,.shelf button,.ghost{border:1px solid var(--edge);border-radius:18px;padding:5px 13px;background:#fffefa}
+.bottom a:hover,.find:hover,.stepper button:not(:disabled):hover,.shelf button:hover,.ghost:hover{background:var(--light);color:var(--leaf)}
+footer{border-top:1px solid var(--edge);display:flex;justify-content:space-between;gap:20px;margin:34px 0 26px;padding-top:17px;color:var(--sub);font-size:13px;flex-wrap:wrap}
+footer a{margin-right:16px}footer a:hover{text-decoration:underline}
+.searchbox{gap:10px;flex-wrap:wrap}.searchbox input,.searchbox select{background:#fffefa;border:1px solid #bacac0;padding:11px 15px;border-radius:9px;min-width:0}
+.searchbox input{flex:1}.shelf{flex-wrap:wrap;gap:10px;margin:18px 0;font-size:13px}
+.item{gap:16px;padding:15px 22px;line-height:1.55}.item+.item{border-top:1px solid #e7ebe4}
+.item:hover{background:#f2f7f2}.item .ref{color:var(--accent);width:100px;flex:none}.item b{font-size:15px}.item>div{flex:1;min-width:0}
+.item p{word-break:break-word;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--sub);font-size:13px;margin-top:4px}
+.item i{font-style:normal;color:var(--sub);font-size:13px}.pager{display:flex;justify-content:center;align-items:center;gap:16px;margin:20px auto;font-size:14px}
+.pager button:disabled{opacity:.4;cursor:default}.empty{padding:40px;text-align:center}
+.research{display:grid;grid-template-columns:1.05fr 1fr;gap:22px;align-items:start}
+.research .card{padding:26px}.history{list-style:none;padding:0;margin:23px 0 0 9px}
+.history li{padding:0 0 20px 26px;position:relative;border-left:1px solid #bdcec6}
+.history li:last-child{border-color:transparent;padding-bottom:0}
+.history li:before{position:absolute;content:"";width:11px;height:11px;border-radius:50%;left:-6px;top:8px;background:var(--leaf);box-shadow:0 0 0 4px #fffefa}
+.history li:last-child:before{background:#fffefa;border:2px solid var(--rust);left:-8px}
+.history a,.refs a{font-size:14px;color:var(--leaf);margin-right:13px;font-weight:600}
+.history a:hover,.refs a:hover{text-decoration:underline}
+.history p,.research article>p{font-size:14px;color:var(--sub);margin:5px 0}
+.research .note{border-top:1px solid var(--edge);padding-top:16px;margin-top:18px}
+.experiment{padding:18px 0}.experiment input{width:100%;accent-color:var(--leaf)}.experiment svg{display:block;width:100%;margin-top:12px}
+.experiment output{font:600 25px var(--mono);color:var(--leaf)}
+@media(max-width:1060px){
+.wrap{width:95%}.grid{grid-template-columns:minmax(0,1.85fr) minmax(295px,1fr);gap:14px}.lane{grid-template-columns:20% 1fr}.part svg{width:72px}.part h3{font-size:15px}.num{width:40px;height:40px;font-size:16px}.detail{padding:18px}.detail h2{font-size:22px}.bar{gap:16px}nav{gap:20px;margin-left:8px}.tools{gap:12px}.focus svg{width:85px}.tools kbd{display:none}.shelf{gap:7px}
+}
+@media(max-width:900px){
+.wrap{width:92%}.bar{flex-wrap:wrap;gap:0;height:auto;padding-top:14px}.brand{font-size:18px}.tools{margin-left:auto}nav{order:3;flex-basis:100%;margin:9px 0 0;height:47px;gap:29px}
+.grid,.research{grid-template-columns:1fr}.grid>div:first-child{display:contents}.map{order:0}.detail{order:1;min-height:0}.focus{order:2;margin:0}.bottom{order:3;margin:0}
+.lane{height:123px;min-height:0}.part svg{width:75px}.station strong{font-size:14px}.heading{margin:24px 0 18px}.stamp{display:none}
+}
+@media(max-width:610px){
+.bar{padding-top:11px}.wrap{width:93%}.brand{font-size:16px;gap:7px}.brand svg{width:29px;height:29px}.tools a,.find span{display:none}.find{padding:9px}.heading p{font-size:13px}.heading h1{font-size:29px}nav{gap:22px;margin-top:3px;height:44px}
+#lanes{padding:0 8%}.lane{display:flex;flex-direction:column;height:118px;align-items:stretch;justify-content:center;gap:13px}
+.part{display:flex;align-items:baseline;gap:8px;justify-content:center}.part h3,.part small{margin:0;font-size:12px}.part svg{display:none}.part h3{font-size:14px}
+.station strong{font-size:clamp(10px,2.85vw,13px);letter-spacing:-.02em}.station{gap:8px}.num{width:34px;height:34px;font-size:14px;border-width:1.5px}
+.boxhead{padding:13px 15px}.boxhead .minor{font-size:11px}.boxhead h2{font-size:16px}.legend{padding:10px 14px;font-size:12px}.focus{padding:17px;gap:12px}.focus svg{display:none}.focus strong{font-size:17px}
+.item{gap:6px;padding:13px;flex-wrap:wrap}.item .ref{width:100%;font-size:13px}.item i{font-size:0}.item i:after{content:"↗";font-size:14px}.searchbox input{flex:1 0 100%}.searchbox select{flex:1}.shelf{gap:6px}.shelf button{padding:4px 9px}.research .card{padding:17px}.history li{padding-left:18px}.history{margin-left:5px}.bottom{gap:8px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media print{body{background:white}.wrap{width:100%}.bar nav,.tools,.stepper,.bottom,footer,.legend{display:none}.grid,.research{display:block}.card{break-inside:avoid}.part{color:#222}.focus{color:#222}.detail{margin-top:14px}*{print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="brand" href="#ch1"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="9" fill="#135e51"/><g fill="#fffdf4"><circle cx="10" cy="10" r="2.4"/><circle cx="20" cy="10" r="2.4"/><circle cx="30" cy="10" r="2.4"/><circle cx="10" cy="20" r="2.4"/><circle cx="10" cy="30" r="2.4"/><circle cx="30" cy="30" r="2.4"/></g><path d="M19 29Q19 19 30 19" fill="none" stroke="#ebc37a" stroke-width="3.5" stroke-linecap="round"/></svg>素数筛的符号动力学</a>
+<nav aria-label="主导航"><a href="#map">全书路线</a><a href="#index">章节索引</a><a href="#research">研究前沿</a></nav>
+<div class="tools"><button class="find" title="搜索章节 (Ctrl K)" aria-label="搜索章节"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="M13 13L18 18"/></svg><span>搜索</span><kbd>Ctrl K</kbd></button><a href="outline.md" target="_blank" rel="noopener">大纲 ↗</a></div>
+</div></header>
+<main class="wrap" id="main"></main>
+<noscript>请启用 JavaScript 使用交互路线图，或查看<a href="outline.md">全书大纲</a>。</noscript>
+<template id="overview">
+<div class="heading"><div><h1>全书路线图</h1><p>从整数上的筛词出发，沿轨道走向算子谱。</p></div><div class="stamp"><b>W → T → σ(T)</b>三篇 · 十二章 · <span id="count"></span> 个阅读条目</div></div>
+<div class="grid">
+<div>
+<section class="card map"><div class="boxhead"><h2>三篇的阅读顺序</h2><span class="minor">选择章节，查看问题与结论</span></div>
+<div id="lanes"><svg id="tracks" aria-hidden="true"></svg></div>
+<div class="legend"><span>按章阅读，或从感兴趣的问题进入</span><a href="#index">全部条目 →</a></div>
+</section>
+<a class="focus" href="#research">
+<svg viewBox="0 0 120 60" aria-hidden="true"><path d="M2 33H118" stroke="#a8d4c0" opacity=".5"/><path d="M7 33v-2m9 2v-6m9 6v-3m9 3V23m9 10V12m9 21V5m16 28V5m9 28V12m9 21V23m9 10v-3m9 3v-6m9 6v-2" stroke="#95d7bf" stroke-width="3" stroke-linecap="round"/><path d="M16 33v3m18-3v5m9-5v10m9-10v16m16-16v16m9-16v10m9-10v5m18-5v3" stroke="#e8bd79" stroke-width="3" stroke-linecap="round"/><circle cx="60" cy="33" r="3.3" stroke="#fcdf9b" stroke-width="2" fill="#173f3e"/></svg>
+<div><small>研究前沿　/　§12.413–423</small><strong>中心波抵消后，剩下的能量去了哪里？</strong></div><i>↗</i></a>
+<div class="bottom"><span>按问题读</span><a href="#index?q=间隙">素数间隙</a><a href="#index?q=Hénon">Hénon 映射</a><a href="#index?q=重整化">重整化</a><a href="#index?q=四次根">四次根下界</a></div>
+</div>
+<aside class="card detail" aria-live="polite" id="detail"></aside>
+</div>
+</template>
+<template id="catalog">
+<div class="heading"><div><h1>章节索引</h1><p>按节号、标题、命题名称或关键词查找。空格分隔的关键词须同时出现。</p></div></div>
+<div class="searchbox"><input type="search" id="query" aria-label="搜索小节" placeholder="搜索 12.420、Hénon、非自治、四次根…"><select id="chapter" aria-label="筛选章节"></select><button class="ghost" id="reset">清空</button></div>
+<div class="shelf"><span class="minor">常用主题</span><button>可允许</button><button>筛孔</button><button>平方根律</button><button>自伴</button><button>差频</button><button>反例</button><button>开放</button></div>
+<section class="card"><div class="boxhead"><h2 id="tally" aria-live="polite"></h2><span class="minor">打开 Markdown 正文 ↗</span></div><div id="rows"></div></section>
+<div id="pager" class="pager"></div>
+</template>
+<template id="frontier">
+<div class="heading"><div><h1>研究前沿</h1><p>希尔伯特–波利亚方向 · 从轨道编码到谱计数的四次根障碍</p></div><a class="more" href="#ch12">返回第十二章 →</a></div>
+<div class="research">
+<section class="card"><h2>从筛层到谱，需要过哪几关？</h2>
+<ol class="history">
+<li><h3>01　保留筛词，提升动力系统</h3><p>从一维二次映射走向二维保面积 Hénon 映射。相同的熵能保证多少闭轨道信息？</p><a data-ref="6.17">§6.17　等熵提升 ↗</a><a data-ref="12.9">§12.9　周期迹 ↗</a></li>
+<li><h3>02　从连续谱到离散谱</h3><p>由两层筛的均方差构造带紧预解式的自伴算子。计数的前两项可以吻合，局部频率仍会过度聚集。</p><a data-ref="12.32">§12.32　构造 ↗</a><a data-ref="12.34">§12.34　局部检验 ↗</a></li>
+<li><h3>03　检验跨筛层的负相关</h3><p>逐块保留原权重。短记忆模型有四次根下界，增长记忆允许更多筛层复用同一批历史筛孔。</p><a data-ref="12.290">§12.290　增长记忆 ↗</a><a data-ref="12.324">§12.324　下界 ↗</a></li>
+<li><h3>04　让同一批筛层接收邻波与中心</h3><p>三条实际偏移可以满足 8 + 18 = 26。新构造同时抵消配对邻波和第一中心，剩余旁瓣使完整归一化方差反而增大。</p><a data-ref="12.413">§12.413　联合补偿 ↗</a><a data-ref="12.420">§12.420　完整方差 ↗</a></li>
+<li><h3>05　稀疏高度子列能否突破？ <span class="badge" data-kind="开放">开放</span></h3><p>下一步需让足够多的列参与，并在越来越窄的频段保留能抵抗平移筛选的读数。谱与全部黎曼零点的对应仍待建立。</p><a data-ref="12.422">§12.422　缩窗条件 ↗</a><a data-ref="12.423">§12.423　开放问题 ↗</a></li>
+</ol></section>
+<article class="card"><div class="row"><h2>中心消失了，邻波呢？</h2><span class="badge" data-kind="实验">理想模型</span></div>
+<p>固定目标振幅 −1，补偿量取 1。拖动覆盖比例 w，观察中心两侧的模方。每根竖线代表一个频率偏移。</p>
+<div class="experiment">
+<div class="row"><label for="coverage">覆盖比例 <b id="fraction"></b></label><span class="minor">局部能量极限　1/w − 1</span></div>
+<input type="range" min="1" max="8" step="1" value="4" id="coverage">
+<div class="row"><span class="minor">中心剩余振幅　0</span><output for="coverage" id="energy"></output></div>
+<svg viewBox="0 0 470 232" role="img" aria-label="中心和左右各十二个偏移的能量" id="lobes"></svg>
+<div id="sum" class="minor" aria-live="polite"></div>
+</div>
+<div class="refs"><a data-ref="11.57">§11.57　有限窗复算 ↗</a><a data-ref="12.418">§12.418　读数公式 ↗</a></div>
+<p class="note">图中取共享周期趋于无穷时的固定整数偏移 d，非零点模方为 [sin(πwd)/(πwd)]²。上方的极限计入全部非零偏移，图中只展示最近 24 个。这里没有对全部高度频率求和，w = 1 时的局部消零也不代表完整谱突破。</p>
+</article></div>
+</template>
+<div class="wrap"><footer><div><a href="README.md">书稿首页 ↗</a><a href="framework.md">理论框架 ↗</a><a href="lean/README.md">Lean 证明 ↗</a><a href="figures/README.md">图与复算 ↗</a></div>
+<label>正文链接　<select aria-label="选择链接方式" id="where"><option value="local">同目录 Markdown</option><option value="git">GitHub 排版</option></select></label></footer></div>
+<script id="book" type="application/json">@@DATA@@</script>
+<script>
+'use strict';
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const {chapters,sections}=JSON.parse($('#book').textContent);
+const pad=n=>String(n).padStart(2,'0'),part=n=>n<4?1:n<9?2:3;
+const safe=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+const roman=['','第一篇','第二篇','第三篇'],names=['','筛词与符号','动力系统','谱分析'];
+const base='https://github.com/maris205/prime-symbolic-dynamics-book/blob/main/';
+const template=id=>$('#'+id).innerHTML;
+let view='',picked=1;
+const link=file=>$('#where').value==='git'?base+file:file;
+function setLinks(){
+  $$('a[data-ref]').forEach(a=>a.dataset.file=sections.find(x=>x.no===a.dataset.ref).file);
+  $$('a[data-file], a[href*=".md"]').forEach(a=>{
+    if(!a.dataset.file)a.dataset.file=a.getAttribute('href');
+    a.href=link(a.dataset.file); a.target='_blank'; a.rel='noopener';
+  });
+}
+$('#where').onchange=setLinks;
+const motif=i=>{
+  let paths='';
+  if(i===1)for(let x=0;x<24;x++){
+    let pass=x%2&&x%3&&x%5;
+    paths+='<rect x="'+x*4+'" y="'+(pass?1:10)+'" width="2.4" height="'+(pass?27:9)+'" rx="1" opacity="'+(pass?1:.33)+'"/>';
+  }
+  if(i===2)for(let k=0;k<6;k++)paths+='<path d="M1 27 Q49 '+(-25+7*k)+' 96 27" fill="none" stroke="currentColor" stroke-width="1.5" opacity="'+(1-k*.125)+'"/>';
+  if(i===3)for(let x=0;x<32;x++){
+    let h=2+24*Math.pow(Math.abs(Math.cos(.48*x)*Math.sin(.17*x)),1.45);
+    paths+='<rect x="'+x*3+'" y="'+(15-h/2)+'" width="1.8" height="'+h+'"/>';
+  }
+  return '<svg viewBox="0 0 98 30" aria-hidden="true" fill="currentColor">'+paths+'</svg>';
+};
+function draw(){
+  const s=$('#tracks'); if(!s)return;
+  const rect=s.getBoundingClientRect(),w=rect.width;
+  const loc=$$('.station .num').map(el=>{const r=el.getBoundingClientRect();return [r.x-rect.x+r.width/2,r.y-rect.y+r.height/2]});
+  const segments=[];
+  for(let i=0;i<11;i++){
+    let [x,y]=loc[i],[X,Y]=loc[i+1],mid=(x+X)/2,sg=X>x?1:-1;
+    let path='M'+x+' '+y,arrow,angle=sg>0?0:180;
+    if(i===2||i===7){
+      const dir=i===2?1:-1, t=dir>0?w*.96:Math.max(11,x-Math.min(w*.073,48)), rr=Math.min(24,Math.abs(t-x)*.6);
+      path+=' H'+(t-dir*rr)+' Q'+t+' '+y+' '+t+' '+(y+rr)+' V'+(Y-rr)+' Q'+t+' '+Y+' '+(t-dir*rr)+' '+Y+' H'+X;
+      arrow=[t,(y+Y)/2];angle=90;
+    }else{path+=' H'+X;arrow=[mid,y]}
+    const c=getComputedStyle($('#ch'+(i+1))).getPropertyValue('--accent');
+    segments.push('<path d="'+path+'" fill="none" stroke="'+c+'" stroke-width="1.6" opacity=".52"/><path d="M-4 -3 L2 0 L-4 3" fill="none" stroke="'+c+'" stroke-linecap="round" stroke-width="1.65" transform="translate('+arrow.join(' ')+') rotate('+angle+')"/>');
+  }
+  s.innerHTML=segments.join('');
+}
+function map(){
+  $('#main').innerHTML=template('overview');
+  $('#count').textContent=sections.length;
+  for(let i=1;i<=3;i++){
+    const buttons=chapters.filter(c=>part(c.n)===i).map(c=>'<button type="button" class="station" title="'+safe(c.name)+'" aria-label="第'+c.n+'章 '+safe(c.name)+'" id="ch'+c.n+'" data-id="'+c.n+'"><span class="num">'+pad(c.n)+'</span><strong>'+safe(c.short)+'</strong></button>').join('');
+    $('#lanes').insertAdjacentHTML('beforeend','<div class="lane" data-part="'+i+'"><div class="part"><small>'+roman[i]+'</small><h3>'+names[i]+'</h3>'+motif(i)+'</div><div class="nodes">'+buttons+'</div></div>');
+  }
+  $$('.station').forEach(el=>el.onclick=()=>choose(+el.dataset.id,true));
+  requestAnimationFrame(draw);
+}
+function choose(n,go=false){
+  if(go && location.hash!=='#ch'+n)history.pushState(null,'','#ch'+n);
+  picked=n;
+  document.title="第 "+n+" 章 · 全书路线图 · 素数筛的符号动力学";
+  const c=chapters[n-1],i=part(n),d=$('#detail');
+  d.dataset.part=i;
+  $$('.station').forEach(el=>el.setAttribute('aria-current',String(+el.dataset.id===n)));
+  d.innerHTML='<div class="detailhead"><span>'+roman[i]+'　/　第 '+pad(n)+' 章</span><div class="stepper"><button aria-label="上一章" title="上一章" '+(n===1?'disabled':'')+'>←</button><button aria-label="下一章" title="下一章" '+(n===12?'disabled':'')+'>→</button></div></div>'+
+  '<h2>'+safe(c.name)+'</h2><p class="question">'+safe(c.question)+'</p><div class="result"><b>本章结论</b>'+safe(c.result)+'</div><div class="label">建议阅读</div><div class="guide">'+
+  c.read.map(x=>'<a data-file="'+safe(x.file)+'"><span class="badge" data-kind="'+x.kind+'">'+x.kind+'</span><span>'+safe(x.title)+'</span></a>').join('')+
+  '</div><div class="end"><a class="more" href="#index?c='+n+'">本章全部条目（'+sections.filter(x=>x.n===n).length+'） →</a></div>'+
+  '<div class="next">'+safe(c.next)+' <button>'+(n===12?'研究前沿':'下一章')+' →</button></div>';
+  $$('.stepper button').forEach((btn,k)=>btn.onclick=()=>choose(n+2*k-1,true));
+  $('.next button').onclick=()=>{if(n<12)choose(n+1,true);else location.hash='research'};
+  setLinks();
+  if(go&&innerWidth<=900)d.scrollIntoView({block:'start'});
+}
+function norm(x){return x.normalize('NFKD').replace(/[\u0300-\u036f\s§]/g,'').toLowerCase()}
+function indexPage(args){
+  $('#main').innerHTML=template('catalog');
+  const q=$('#query'),sel=$('#chapter');
+  sel.innerHTML='<option value="">所有章节</option>'+chapters.map(c=>'<option value="'+c.n+'">第 '+c.n+' 章 · '+safe(c.short)+'</option>').join('');
+  q.value=args.get('q')||'';sel.value=args.get('c')||'';
+  const batch=20;
+  function filter(page=1){
+    const terms=q.value.trim().split(/\s+/).map(norm).filter(Boolean);
+    const found=sections.filter(s=>{
+      if(sel.value&&s.n!==+sel.value)return false;
+      const chapter=chapters[s.n-1];
+      const names=chapter.read.filter(t=>t.file===s.file||t.title.startsWith('§'+s.no+'　')).map(t=>t.title+t.kind).join(' ');
+      const txt=norm(s.title+' '+s.keys+' '+s.file+' '+names);
+      return terms.every(t=>/^\d+\.\d+$/.test(t)?s.no===t:txt.includes(t)||s.no.includes(t))
+    });
+    const pages=Math.max(1,Math.ceil(found.length/batch));page=Math.max(1,Math.min(page,pages));
+    const params=new URLSearchParams();
+    if(q.value)params.set('q',q.value);if(sel.value)params.set('c',sel.value);if(page>1)params.set('page',page);
+    history.replaceState(null,'','#index'+(params.toString()?'?'+params:''));
+    $('#tally').textContent='共 '+found.length+' 条';
+    $('#rows').innerHTML=found.slice(batch*(page-1),batch*page).map(s=>'<a class="item" data-part="'+part(s.n)+'" data-file="'+safe(s.file)+'"><span class="ref">§'+safe(s.no)+'</span><div><b>'+safe(s.title)+'</b><p>'+safe(s.keys||chapters[s.n-1].name)+'</p></div><i>正文 ↗</i></a>').join('')||'<p class="empty">没有匹配项，试试清空章节筛选或缩短关键词。</p>';
+    $('#pager').innerHTML=pages>1?'<button class="ghost" '+(page===1?'disabled':'')+'>← 上一页</button><span>'+page+' / '+pages+'</span><button class="ghost" '+(page===pages?'disabled':'')+'>下一页 →</button>':'';
+    $$('#pager button').forEach((b,i)=>b.onclick=()=>{filter(page+(i?1:-1));window.scrollTo(0,0)});
+    setLinks()
+  }
+  q.oninput=sel.onchange=()=>filter();$('#reset').onclick=()=>{q.value=sel.value='';filter();q.focus()};
+  $$('.shelf button').forEach(b=>b.onclick=()=>{q.value=b.textContent;filter()});
+  filter(parseInt(args.get('page'),10)||1);
+}
+function research(){
+  $('#main').innerHTML=template('frontier');
+  function render(){
+    const j=+$('#coverage').value,w=j/8;
+    $('#fraction').textContent=['','1/8','1/4','3/8','1/2','5/8','3/4','7/8','1'][j];
+    $('#energy').textContent=(1/w-1).toFixed(4);
+    let html='',sum=0;
+    for(let k=0;k<=4;k++){
+      let y=186-41*k;
+      html+='<path stroke="#dae1d9" d="M39 '+y+'H462"/><text x="29" y="'+(y+4)+'" text-anchor="end">'+(k/4).toFixed(2)+'</text>';
+    }
+    for(let d=-12;d<=12;d++){
+      let x=250+d*17,p=Math.PI*w*d,v=d?(Math.sin(p)/p)**2:0,y=186-164*v;sum+=v;
+      html+='<g><title>d = '+d+'　'+v.toFixed(6)+'</title><path stroke="#246e61" stroke-width="3" d="M'+x+' 186V'+y+'"/><circle cx="'+x+'" cy="'+y+'" r="'+(d?3:4)+'" fill="'+(d?'#246e61':'#b6592b')+'"/></g>';
+      if(d%3===0)html+='<text text-anchor="middle" x="'+x+'" y="205">'+d+'</text>';
+    }
+    $('#lobes').innerHTML='<g font-size="12" fill="#4d6361" font-family="Consolas,monospace">'+html+'</g><text fill="#4d6361" x="250" y="229" font-size="12" text-anchor="middle">偏移 d</text>';
+    $('#sum').textContent='图中 24 个非零偏移合计 '+sum.toFixed(4)+'，更远处合计 '+Math.max(0,1/w-1-sum).toFixed(4)+'。';
+  }
+  $('#coverage').oninput=render;render();setLinks()
+}
+function show(){
+  const [key,params='']=location.hash.slice(1).split('?'), mode=key==='research'?key:key==='index'?key:'map';
+  $$('nav a').forEach(a=>{let active=a.hash==='#'+mode;a.classList.toggle('on',active);if(active)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+  if(mode==='map'){
+    if(view!=='map')map();
+    choose(/^ch([1-9]|1[0-2])$/.test(key)?+key.slice(2):picked)
+  }else if(mode==='research')research();else indexPage(new URLSearchParams(params));
+  document.title=(mode==='map'?'第 '+picked+' 章 · 全书路线图':mode==='index'?'章节索引':'研究前沿')+' · 素数筛的符号动力学';
+  view=mode;window.scrollTo(0,0);
+}
+function find(){
+  if(view!=='index'){history.pushState(null,'','#index');show()}
+  $('#query').focus();$('#query').select()
+}
+$('.find').onclick=find;
+window.addEventListener('keydown',e=>{
+  if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'){e.preventDefault();find()}
+  if(e.key==='Escape'&&view==='index'&&!e.isComposing){e.preventDefault();location.hash='ch'+picked}
+  if(view==='map'&&!e.isComposing&&e.target.tagName!=='SELECT'&&['ArrowLeft','ArrowRight'].includes(e.key)&&!(e.altKey||e.ctrlKey||e.metaKey)){
+    e.preventDefault();choose(Math.min(12,Math.max(1,picked+(e.key==='ArrowRight'?1:-1))),true);
+    if(innerWidth>900)$('#ch'+picked).focus({preventScroll:true})
+  }
+});
+window.addEventListener('resize',draw);window.addEventListener('hashchange',show);
+show();setLinks();
+</script>
+</body>
+</html>

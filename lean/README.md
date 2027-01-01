@@ -89,11 +89,13 @@ lean OffCenter.lean
 lean MixedNetwork.lean
 lean SharedGrid.lean
 lean ActualFrequency.lean
+lean DifferenceNetwork.lean
 lean EndpointSpectrum.lean
 ~~~
 
 | 正文位置 | Lean 声明 | 已检查的数学命题 |
 |---|---|---|
+| 第 12.415、12.418–12.419 节 | <code>scaled_triangle_iff</code>、<code>paired_order</code>、<code>one_large_error</code>、<code>half_support_cost</code> 等 | [差频、相位误差和清分母后的推论](DifferenceNetwork.lean)。[秩下界](../chapters/3-12-actual-frequency-rank.md#main)、[核估计](../chapters/3-12-difference-network-resistance.md#main)与[完整方差](../chapters/3-12-difference-network-total.md#main)见正文。 |
 | 第 12.402–12.403、12.408 节 | <code>pairwise_coprime</code>、<code>half_turn</code>、<code>offset_residue</code>、<code>near_integer</code>、<code>frequency_bound</code> 等 | [辅助分母和误差的整数算术](ActualFrequency.lean)。[两点筛选](../chapters/3-12-actual-frequency-sieve.md#main)和[完整谱证明](../chapters/3-12-actual-frequency-total.md#main)见正文。 |
 | 第 12.385、12.388 节 | <code>shared_iff</code>、<code>no_small_left</code>、<code>branch_hits</code>、<code>replica_step_iff</code>、<code>replica_coincidence</code> 等 | [交点与相位复制](SharedGrid.lean)。[中心下界](../chapters/3-12-shared-grid-rule.md#main)和[平移筛选](../chapters/3-12-shared-grid-cover.md#main)见正文。 |
 | 第 12.367、12.371、12.375、12.377 节 | <code>common_grid_iff</code>、<code>lifted_hit</code>、<code>diamond_eq_survivor</code>、<code>missing_six</code>、<code>harmonic_multiplier</code> 等 | [混合回路的整数恒等式](MixedNetwork.lean)。[完整谱渐近](../chapters/3-12-mixed-network-total.md#main)和[平移后下界](../chapters/3-12-mixed-network-comb.md#main)见正文。 |

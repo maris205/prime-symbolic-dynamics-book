@@ -250,6 +250,8 @@
 
 第 11.56 节比较八个素数分母的相消与两点筛选，并在舍入后的列上检查残差。[图 11.56.1](chapters/3-11-actual-frequency.md#figure) · [复算](chapters/3-11-actual-frequency.md#run)
 
+第 11.57 节用共用周期的十一种分母检验差频关系、两端反相与补偿后的旁瓣。[图 11.57.1](chapters/3-11-difference-network.md#figure) · [复算](chapters/3-11-difference-network.md#run)
+
 ### 第 12 章　谱的可辨识性与长期问题
 
 固定要恢复的读数，在允许的窗口中检验它是否由所选谱观测唯一决定。第十章的一对同谱窗口给出反例，带平移的矩阵元则恢复指定的两点计数。从有限层走向长期增长率需要指定时钟和归一化。自然筛的长期谱与素数误差项的联系仍属开放问题。[第十二章正文](chapters/3-12-spectral-identifiability.md)
@@ -499,6 +501,12 @@
 第 12.406–12.408 节核算完整谱并比较两种精度。[完整方差](chapters/3-12-actual-frequency-total.md#main) · [指数差距](chapters/3-12-actual-frequency-exact.md#main) · [两点最小残差](chapters/3-12-actual-frequency-window.md#main)
 
 第 12.409–12.412 节研究抵抗少数平移所需的算术结构。[整数关系](chapters/3-12-actual-frequency-relation.md#main) · [同余选择](chapters/3-12-actual-frequency-crt.md#main) · [连续偏移](chapters/3-12-actual-frequency-hard.md#main) · [结论与后续](chapters/3-12-actual-frequency-limits.md#main)
+
+第 12.413–12.416 节让同一批整数端接收邻波和中心。[主定理](chapters/3-12-difference-network-rule.md#main) · [共享筛孔](chapters/3-12-difference-network-schedule.md#main) · [整数关系](chapters/3-12-difference-network-relation.md#main) · [返回表](chapters/3-12-difference-network-table.md#main)
+
+第 12.417–12.420 节从实际列读数计算平移残差和完整方差。[逐块预算](chapters/3-12-difference-network-budget.md#main) · [合并公式](chapters/3-12-difference-network-coupling.md#main) · [三角权](chapters/3-12-difference-network-resistance.md#main) · [完整谱](chapters/3-12-difference-network-total.md#main)
+
+第 12.421–12.423 节给出两个适用于更一般相位表的必要条件。[列质量与中心代价](chapters/3-12-difference-network-floor.md#main) · [缩窗后的必要残差](chapters/3-12-difference-network-window.md#main) · [下一步](chapters/3-12-difference-network-limits.md#next)
 
 ## 核心命题之间的依赖
 

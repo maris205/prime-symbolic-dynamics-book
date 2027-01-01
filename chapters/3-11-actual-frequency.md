@@ -44,4 +44,4 @@ lean ActualFrequency.lean
 - [补充核验](../examples/actual_filter_checks.py)另取 $G=1009\cdot1013,C=193$，实际执行两端的最大欠额列分类。在 165 个共同频率上，大分母一端最大振幅约 $0.006875$，相加后最大残差约 $0.000141$。这一步保留了确定舍入误差。脚本还检查九组约束舍入、72 组秩下界、100 组两点拟合、90 组乘积核和 16 组同余选择。
 - [Lean 文件](../lean/ActualFrequency.lean)检查 18 条整数命题，包括辅助分母的互素性、偏移剩余类和近整数误差界。[完整方差](3-12-actual-frequency-total.md#main)与[精确支撑下界](3-12-actual-frequency-exact.md#main)由第十二章的分析证明给出。
 
-[§11.55　四张网格](3-11-shared-grid.md#figure) · [§12.397　加权残差](3-12-actual-frequency-rule.md#main) · [§12.412　结论](3-12-actual-frequency-limits.md#main)
+[§11.55　四张网格](3-11-shared-grid.md#figure) · [§12.397　加权残差](3-12-actual-frequency-rule.md#main) · [§12.412　结论](3-12-actual-frequency-limits.md#main) · [§11.57　中心旁瓣](3-11-difference-network.md#figure)

@@ -1,0 +1,169 @@
+[
+  {
+    "n": 1,
+    "name": "素数筛词与逐位 AND",
+    "short": "逐位合筛",
+    "question": "把每道筛写成一串亮灭信号，合起来能直接读出哪些素数？",
+    "result": "逐位 AND 只保留通过所有筛的位置。对素数 p ≥ 3，筛去所有小于 p 的素数的倍数后，从 p 到 p²−1 的亮点恰好是这段里的素数。",
+    "next": "把同一串信号读满一轮，再截取一段整数窗口，比较两种计数。",
+    "read": [
+      {"title": "§1.1　幸存字母与逐位 AND", "file": "chapters/1-1-foundations.md#11字母位置与筛", "kind": "定义"},
+      {"title": "§1.2　素数无穷与自然平方窗", "file": "chapters/1-1-foundations.md#12素数无穷与自然平方窗", "kind": "定理"},
+      {"title": "§1.3　为何只有位置 1 永久幸存", "file": "chapters/1-1-foundations.md#13逐坐标极限与极限词的子词", "kind": "定理"}
+    ]
+  },
+  {
+    "n": 2,
+    "name": "从一个周期到一个自然窗口",
+    "short": "整轮与窗口",
+    "question": "相距 6 的点对为什么比相距 2 的多一倍？",
+    "result": "筛入 2 和 3 后，整轮上相距 6 的幸存点对数恰为相距 2 的两倍。模 30 时分别有 6 对和 3 对，但前者只有 2 对是相邻幸存点。",
+    "next": "保留字母的先后次序，把窗口与它的每一个平移逐位比较。",
+    "read": [
+      {"title": "§2.2　用容斥计算素数个数", "file": "chapters/1-2-wheel-and-window.md#22自然平方窗与勒让德计数", "kind": "定理"},
+      {"title": "§2.3　整轮词频与点对比值", "file": "chapters/1-2-wheel-and-window.md#23整轮上一个符号词出现多少次", "kind": "定理"},
+      {"title": "§2.5　用连续字母识别相邻素数", "file": "chapters/1-2-wheel-and-window.md#prime-patterns", "kind": "构造"}
+    ]
+  },
+  {
+    "n": 3,
+    "name": "奇偶字典序、可允许性与反例",
+    "short": "移位检验",
+    "question": "加筛后整条词逐层变大，它也一定大于等于自身的每个平移吗？",
+    "result": "按奇偶字典序，依次加入素数时筛词严格递增。但筛完 2、3、5 后，取位置 0 至 48，平移 22 格的词在第十个字母就胜过原词。",
+    "next": "长前缀已有保证。对每个给定的正规化因数和极限，还能选出无穷多个整窗可允许的筛层吗？",
+    "read": [
+      {"title": "§3.1　奇偶字典序与有限窗检验", "file": "chapters/1-3-admissibility.md#31在哪一处决定两个词的大小", "kind": "定义"},
+      {"title": "§3.2　相邻筛层的首个不同字母", "file": "chapters/1-3-admissibility.md#32在加筛时比较相邻两个词", "kind": "定理"},
+      {"title": "§3.3　平移 22 格的反例", "file": "chapters/1-3-admissibility.md#33在同一层比较窗口及其平移", "kind": "反例"},
+      {"title": "§3.4　从长前缀到整窗子列", "file": "chapters/1-3-admissibility.md#34无缺陷的前缀能到多远", "kind": "开放"}
+    ]
+  },
+  {
+    "n": 4,
+    "name": "自治二次映射与筛词的实现",
+    "short": "二次映射",
+    "question": "固定一条二次映射，反复迭代能读出完整的周期筛词吗？",
+    "result": "从临界值 1 出发，按轨道的正负读字母。两段参数区间分别实现模 2 和模 6 的完整周期词。另一个特殊参数给出一条只经过三个点的轨道，恰好读出极限词。",
+    "next": "把沿整数位置前进和加入下一道筛分成两种时间，分别研究演化。",
+    "read": [
+      {"title": "§4.1　从轨道读出符号行程", "file": "chapters/2-4-quadratic-realization.md#41分岔图上的一个点代表什么", "kind": "定义"},
+      {"title": "§4.2　两条完整周期词的区间证明", "file": "chapters/2-4-quadratic-realization.md#42原图中的两个筛层能否严格实现", "kind": "定理"},
+      {"title": "§4.3　极限词的三点轨道", "file": "chapters/2-4-quadratic-realization.md#43极限词下一个素数与固定参数的界限", "kind": "构造"}
+    ]
+  },
+  {
+    "n": 5,
+    "name": "筛层时间与位置时间",
+    "short": "两种时间",
+    "question": "知道旧窗口里哪些位置亮着，能唯一确定下一层的词吗？",
+    "result": "新筛只删去一个余数类。模 6 的旧窗里偏移 1 和 5 都亮着。加入模 5 的筛，等权考察旧起点的五个提升，其中三次原样保留，另两次各删去一个不同的点。",
+    "next": "明确让模型看到哪些孔位和旧词信息，再检验变参数轨道能否复现更新。",
+    "read": [
+      {"title": "§5.1　移动起点与增加筛层", "file": "chapters/2-5-nonautonomous.md#odometer", "kind": "定义"},
+      {"title": "§5.3　均值、分布与逐孔计数", "file": "chapters/2-5-nonautonomous.md#count-information", "kind": "定理"},
+      {"title": "专题 C　半轮上的点对计数差", "file": "chapters/2-5-pair-cancellation.md", "kind": "定理"},
+      {"title": "专题 D　首次筛除与重复命中", "file": "chapters/2-5-exclusive-pair-history.md", "kind": "定理"}
+    ]
+  },
+  {
+    "n": 6,
+    "name": "参数和函数如何受筛驱动",
+    "short": "筛驱动",
+    "question": "模型算对了间隔 2 和 6 的点对，能保证相邻间隙也算对吗？",
+    "result": "两带模型加入独立均匀的奇素数筛孔后，偶数间隔的相关可分解为算术因子和区间因子。变参数反例中，两端命中的概率符合预期，中途提前返回的三点事件却从不发生。",
+    "next": "跟踪每一次中间命中，研究删除一个点怎样改变前后两段间隙。",
+    "read": [
+      {"title": "§6.6　两带相关与奇素数因子", "file": "chapters/2-6-parameter-driving.md#odd-prime-calibration", "kind": "定理"},
+      {"title": "§6.9　两点吻合却缺少三点修正", "file": "chapters/2-6-driven-band-clock.md#eight-phase-counterexample", "kind": "反例"},
+      {"title": "§6.12　横截临界回访的平方根律", "file": "chapters/2-6-word-opening-laws.md#return-theorem", "kind": "定理"},
+      {"title": "§6.17　Hénon 映射的两种等熵编码", "file": "chapters/2-6-henon-lift.md#two-lifts", "kind": "构造"}
+    ]
+  },
+  {
+    "n": 7,
+    "name": "返回、记忆与尺度变化",
+    "short": "间隙与记忆",
+    "question": "还不知道新筛会删哪一类，预存几个旧位置就够查出前两段新间隙？",
+    "result": "加筛后，每段新间隙都是连续旧间隙之和。给定新素数，从任意有限旧窗预存至多六个幸存位置，就能对所有孔位找出前三个新幸存点，点数不足时也能判明。",
+    "next": "把同一整数起点沿用到后续各层，观察何时必须补存新位置。",
+    "read": [
+      {"title": "§7.2　六个偏移回答所有孔位", "file": "chapters/2-7-return-memory.md#ordered-window", "kind": "构造"},
+      {"title": "§7.3　短窗恢复为何止于 2q 格", "file": "chapters/2-7-return-memory.md#parity-recovery", "kind": "反例"},
+      {"title": "§7.4　两道筛共用的位置记录", "file": "chapters/2-7-return-memory.md#two-sieve-bound", "kind": "定理"},
+      {"title": "§7.10　沿同一起点累积补点次数", "file": "chapters/2-7-return-memory.md#refill-poisson", "kind": "定理"}
+    ]
+  },
+  {
+    "n": 8,
+    "name": "非自治符号语言与自然起点",
+    "short": "历史与反演",
+    "question": "只数有多少个起点需要补存位置，能反推出素数在哪里吗？",
+    "result": "对素数 q ≥ 5，在 q² 左右各取 q 格。若两侧都有素数，随右端点记录补点总数，再在首次跳跃处按查询长度分别计数，就能恢复窗内全部素数位置。",
+    "next": "把带有位置和次序的计数写成矩阵，检查谱还保留哪些信息。",
+    "read": [
+      {"title": "定义 8.1　同一起点的多层历史", "file": "chapters/2-8-history-language.md", "kind": "定义"},
+      {"title": "§8.2　自然平方窗的补点频率", "file": "chapters/2-8-history-language.md#natural-square-density", "kind": "定理"},
+      {"title": "§8.3　从跳跃位置和跳幅读回素数", "file": "chapters/2-8-history-language.md#square-jump-inverse", "kind": "定理"},
+      {"title": "§8.4　两组计数恢复整个平方邻域", "file": "chapters/2-8-history-language.md#square-full-inverse", "kind": "定理"}
+    ]
+  },
+  {
+    "n": 9,
+    "name": "单层算子能读出什么",
+    "short": "单层算子",
+    "question": "沿一个筛轮从亮点走到下一个亮点，首返矩阵的特征值能记住间隙顺序吗？",
+    "result": "在完整筛轮上，给每次首返按间隙长度赋指数权重。固定权重参数后，特征多项式只取决于轮长和幸存点数，任意重排间隙都保留同一组特征值。",
+    "next": "把旧轮函数提升到新轮，再限制观测窗口，看看哪些差异会出现在奇异值里。",
+    "read": [
+      {"title": "§9.1　位置平移、幸存投影与功率谱", "file": "chapters/3-9-single-layer-spectrum.md#91位置平移与筛词", "kind": "定义"},
+      {"title": "§9.2　加权首返的一整圈行列式", "file": "chapters/3-9-single-layer-spectrum.md#92相邻幸存点的加权首返", "kind": "定理"}
+    ]
+  },
+  {
+    "n": 10,
+    "name": "筛层之间的算子与有限时间谱",
+    "short": "跨层谱",
+    "question": "跨过多道筛，整轮上的奇异值和局部窗口里的奇异值分别读出了什么？",
+    "result": "按整轮长度归一化时，跨层提升的奇异值全部相等，平方为各道新筛保留比例的乘积。限制到窗口后，Gram 矩阵的对角元逐类记录缩放后的幸存点数。",
+    "next": "用可以手算的筛轮校验数值算法，逐个检查奇异值及其重数。",
+    "read": [
+      {"title": "§10.2　整轮提升的精确谱", "file": "chapters/3-10-spectral-model.md#102完整周期上的退化", "kind": "定理"},
+      {"title": "§10.4　同一旧词下的两种谱现象", "file": "chapters/3-10-spectral-model.md#104同样的过去两种不同的谱现象", "kind": "反例"},
+      {"title": "§10.7　允许词比例与奇异值可和性", "file": "chapters/3-10-language-schatten.md#trace-test", "kind": "定理"},
+      {"title": "§10.13　稀疏化的平稳固定点", "file": "chapters/3-10-thinning-fixed-points.md#classification", "kind": "定理"}
+    ]
+  },
+  {
+    "n": 11,
+    "name": "数值谱的构造、复算与误差",
+    "short": "数值复核",
+    "question": "计算结果的总能量相同，就能确认每个奇异值都算对了吗？",
+    "result": "从模 6 筛到模 210，取长 25 的窗口。起点 0、30、60 的奇异值平方和都是 36/25，列计数依次为（3，3）、（3，3）、（4，2）。",
+    "next": "寻找整组奇异值都相同而点对数不同的窗口，检验还要补测什么。",
+    "read": [
+      {"title": "§11.1　三个窗口的精确校验", "file": "chapters/3-11-numerical-observables.md#111先用一对精确的奇异值校验算法", "kind": "实验"},
+      {"title": "§11.7　有限截断与相位反演", "file": "chapters/3-11-endpoint-experiment.md#curve", "kind": "实验"},
+      {"title": "§11.56　八个分母的两点筛选", "file": "chapters/3-11-actual-frequency.md#data", "kind": "实验"},
+      {"title": "§11.57　邻波相消后的中心旁瓣", "file": "chapters/3-11-difference-network.md#figure", "kind": "实验"}
+    ]
+  },
+  {
+    "n": 12,
+    "name": "谱的可辨识性与长期问题",
+    "short": "谱与零点",
+    "question": "让不同筛层的波互相抵消，能把完整计数的均方根误差压到四次根以下吗？",
+    "result": "在本章返回模型中，若 0 < α < 1/2，逐块原权重有界，记忆长度至多按层号的对数平方增长，则所有充分高的窗口都有四次根下界。",
+    "next": "更长记忆下一般网络能否沿稀疏高度子列突破下界？自伴谱与黎曼零点的对应仍待证明。",
+    "read": [
+      {"title": "§12.3　用两条带标签的对角线恢复位置", "file": "chapters/3-12-spectral-identifiability.md#refill-gram-inverse", "kind": "定理"},
+      {"title": "§12.9　Hénon 周期迹与零点对应", "file": "chapters/3-12-henon-periodic-trace.md#hp", "kind": "开放"},
+      {"title": "§12.32　带紧预解式的自伴算子", "file": "chapters/3-12-return-form.md#fock", "kind": "构造"},
+      {"title": "§12.34　两项计数吻合后的局部聚集", "file": "chapters/3-12-return-counting.md#cluster", "kind": "反例"},
+      {"title": "§12.324　固定高度窗的四次根下界", "file": "chapters/3-12-sync-rule.md#main", "kind": "定理"},
+      {"title": "§12.398　突破下界所需的剩余能量", "file": "chapters/3-12-actual-frequency-cost.md#main", "kind": "定理"},
+      {"title": "§12.401　差频集合给出的秩下界", "file": "chapters/3-12-actual-frequency-rank.md#main", "kind": "定理"},
+      {"title": "§12.420　中心抵消后的完整方差", "file": "chapters/3-12-difference-network-total.md", "kind": "定理"}
+    ]
+  }
+]

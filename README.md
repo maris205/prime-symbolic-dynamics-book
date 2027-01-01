@@ -1,7 +1,11 @@
 # 素数筛的符号动力学
 
 **从筛词的算术结构到自治与非自治动力系统，再到谱分析**  
-中文数学专著 · 三篇十二章 · 初稿于 2026 年 11 月 25 日，本版更新于 12 月 26 日
+中文数学专著 · 三篇十二章 · 初稿于 2026 年 11 月 25 日，本版更新于 2027 年 1 月 2 日
+
+**[打开全书路线图](roadmap.html)**　选择章节查看问题和结论，按节号或关键词查正文。研究前沿页可以调节覆盖比例，观察中心抵消后留下的旁瓣。在本地用浏览器打开书库根目录的 <code>roadmap.html</code>，无需启动服务。页脚可切换同目录正文和 GitHub 排版。GitHub 仓库里的 HTML 链接显示源文件，下载后打开即可交互。
+
+更新大纲或章节后运行 <code>python tools/build_roadmap.py</code> 重建，追加 <code>--check</code> 可核对现有页面。脚本按篇章编号扫描正文，章节导读单独维护在 [roadmap_content.json](tools/roadmap_content.json)。
 
 为什么同一套筛有极简单的极限词 $RLR^\infty$，却能在越来越长的窗口中读出真正的素数？第一篇直接在整数上写出筛词，用移位比较字母、间隙和有限词的出现次数。第二篇沿用这些词作观测，问一条轨道能实现哪些词，以及加入下一道筛以后，应当怎样改变演化规则。第三篇把这些观测写成算子，研究其谱能分辨哪些素数分布信息。
 
@@ -106,6 +110,8 @@
 **不同筛孔周期能共享邻波吗？** 可以把相位区间按公因子复制，在四张网格上分别抵消。补回中心的代价按振幅的三次方增长。只改很远的少数层，能节省的完整方差有限。层距很密时，还能用素数平移检验分母种类是否足够多。[图 11.55.1](chapters/3-11-shared-grid.md#figure) · [三次方下界](chapters/3-12-shared-grid-rule.md#main) · [达到下界的构造](chapters/3-12-shared-grid-sharp.md#main) · [完整方差比较](chapters/3-12-shared-grid-compare.md#main) · [素因子判据](chapters/3-12-shared-grid-cover.md#main) · [结论与后续](chapters/3-12-shared-grid-limits.md#main)
 
 **精确筛选和近似筛选能差多少？** 在同一组实际出现的邻波上，精确消零需要指数多个平移取值，近似消零只需两个。逐层增加素数分母能使两端的新增能量相互抵消，目标中心仍然保留。[图 11.56.1](chapters/3-11-actual-frequency.md#figure) · [必要残差](chapters/3-12-actual-frequency-cost.md#main) · [完整方差](chapters/3-12-actual-frequency-total.md#main) · [精确与近似](chapters/3-12-actual-frequency-exact.md#main) · [绕数的整数关系](chapters/3-12-actual-frequency-relation.md#main) · [结论与后续](chapters/3-12-actual-frequency-limits.md#main)
+
+**让接收邻波的整数端同时补偿中心，会怎样？** 共享筛孔的绕数可以产生 $8+18=26$ 这样的实际偏移关系。新构造让配对邻波反相，也消去了原始第一中心的主项。完整方差却被更窄的旁瓣抬高。若要沿稀疏高度子列突破四次根下界，缩小观测带宽后仍须有足够能量抵抗少数平移。[图 11.57.1](chapters/3-11-difference-network.md#figure) · [联合补偿](chapters/3-12-difference-network-rule.md#main) · [完整方差](chapters/3-12-difference-network-total.md#main) · [缩窗检验](chapters/3-12-difference-network-window.md#main) · [后续问题](chapters/3-12-difference-network-limits.md#next)
 
 **先读[全书主线与核心假设](framework.md)。** 其中用同一个模 30 的例子串起筛词、层间更新和谱读数，并列出把模型用于真实素数所需的额外估计。各章内容、原论文出处和图表另有索引。[全书大纲](outline.md) · [原论文对照](source-audit.md) · [图录与绘图代码](figures/README.md)
 

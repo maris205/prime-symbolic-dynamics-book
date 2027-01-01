@@ -206,4 +206,6 @@ $$
 
 平移的误差按实际偏移上已合并的振幅平方计费。若存在四次根以下的稀疏窗，在相应记忆范围内，删去一批最强偏移后仍须留下大量能量，参与的绕数还须满足一定的整数关系。稠密频率网络给出一组对照，完整倍数类和实际有限段的精确消零都需要指数多个平移取值，而实际段的近似消零只需两个。物理返回仍须另行核算目标中心及整个方差。[截尾条件](chapters/3-12-actual-frequency-tail.md#main) · [稠密构造](chapters/3-12-actual-frequency-plan.md#main) · [完整谱](chapters/3-12-actual-frequency-total.md#main) · [整数关系](chapters/3-12-actual-frequency-relation.md#main)
 
+多种绕数共用嵌套的筛孔前缀时，实际差频可组成加法三元组。同一整数端能配对大量邻波，并在原始第一中心补回振幅 $\lambda$。本构造仍须为非零旁瓣支付 $\lambda^3/\xi^2$ 量级的主项，其中 $\xi\to0$。对一般网络，固定宽度内有大量能量还不够。观测半宽收缩到 $z^{-\kappa}$（固定 $0<\kappa<1$）后，去掉已配对的列仍要满足相应的必要残差界，具体列权条件见定理 12.702。[联合返回](chapters/3-12-difference-network-rule.md#main) · [完整方差](chapters/3-12-difference-network-total.md#main) · [列质量限制](chapters/3-12-difference-network-floor.md#main) · [缩窗与列权](chapters/3-12-difference-network-window.md#main)
+
 原生成元和上述几种离散模型都未给出希尔伯特–波利亚所需的谱。仍待解决的是整轮平均差 $D_z$ 的精确渐近、临界分布的精确维数，以及自然素数窗中同一间距在奇偶序号之间的抵消强度。[两状态历史权重](chapters/3-12-henon-history.md#repeats)在 $p^2,p^3,pq$ 三处均未能给出正确的欧拉系数。仍需说明哪一种返回机制能产生这些系数。最终要独立构造自伴算子及其定义域，并证明谱与全部非平凡零点经 $\rho\mapsto(\rho-\tfrac12)/i$ 变换后的数值和重数相符。
