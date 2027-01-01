@@ -85,11 +85,13 @@ lean CrossChain.lean
 lean CriticalFocus.lean
 lean SynchronousFocus.lean
 lean NeighborRelay.lean
+lean OffCenter.lean
 lean EndpointSpectrum.lean
 ~~~
 
 | 正文位置 | Lean 声明 | 已检查的数学命题 |
 |---|---|---|
+| 第 12.354、12.357、12.359–12.360 节 | <code>lifted_mask_iff</code>、<code>center_missed</code>、<code>rough_hit</code>、<code>hit_count</code> 等 | [非整倍数的共振与计数](OffCenter.lean)。[原权重](../chapters/3-12-offcenter-energy.md#main)及[完整下界](../chapters/3-12-offcenter-lower.md#main)见正文。 |
 | 第 12.339、12.345 节 | <code>resonance_iff</code>、<code>consecutive_hits</code>、<code>parent_hit_iff</code>、<code>iterated_lift</code> 等 | [邻阶整数命中与网格提升](NeighborRelay.lean)。[逐链相消](../chapters/3-12-relay-telescope.md#main)和[一般下界](../chapters/3-12-relay-lower.md#main)的分析证明见正文。 |
 | 第 12.326–12.328 节 | <code>spacing_dvd_iff</code>、<code>alias_period</code>、<code>match_divisors</code>、<code>shared_dvd</code> 等 | [同频命中及共同因子](SynchronousFocus.lean)。取目标整数为角阶的平方。[逐窗下界](../chapters/3-12-sync-floor.md#main)和[同步构造](../chapters/3-12-sync-construction.md#main)的分析证明见正文。 |
 | 第 12.313、12.318、12.320 节 | <code>focused_order</code>、<code>off_multiple_gap</code>、<code>same_remainder</code>、<code>grid_iff</code>、<code>grid_cover</code> 等 | [集中角阶、检测同余及重复网格](CriticalFocus.lean)。[跨尺度界](../chapters/3-12-critical-scale.md#main)和[高度分布](../chapters/3-12-critical-density.md#density)的分析证明见正文。 |

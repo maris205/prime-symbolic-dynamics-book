@@ -242,6 +242,8 @@
 
 第 11.52 节按有限列计算接力前后的期望振幅，核对有理网格与补零正核。[图 11.52.1](chapters/3-11-relay.md#figure) · [复算](chapters/3-11-relay.md#run)
 
+第 11.53 节对照不同绕数比能命中的偏移，复算单条邻波的两侧合并误差。[图 11.53.1](chapters/3-11-offcenter.md#figure) · [复算](chapters/3-11-offcenter.md#run)
+
 ### 第 12 章　谱的可辨识性与长期问题
 
 固定要恢复的读数，在允许的窗口中检验它是否由所选谱观测唯一决定。第十章的一对同谱窗口给出反例，带平移的矩阵元则恢复指定的两点计数。从有限层走向长期增长率需要指定时钟和归一化。自然筛的长期谱与素数误差项的联系仍属开放问题。[第十二章正文](chapters/3-12-spectral-identifiability.md)
@@ -459,6 +461,12 @@
 第 12.342–12.346 节构造嵌套接收表，逐链回收旧邻阶，同时追踪所有倍角与末节点的能量。[能量](chapters/3-12-relay-energy.md#main) · [日程](chapters/3-12-relay-schedule.md#main) · [固定表](chapters/3-12-relay-samples.md#main) · [逐链相消](chapters/3-12-relay-telescope.md#main) · [末节点](chapters/3-12-relay-terminal.md#main)
 
 第 12.347–12.353 节对任意接力规则移动检测频率，补回零阶并控制负贡献，给出逐窗定量界及去掉损失的条件。[移动投影](chapters/3-12-relay-packet.md#main) · [非负核](chapters/3-12-relay-positive.md#main) · [密箱](chapters/3-12-relay-guard.md#main) · [疏箱](chapters/3-12-relay-mask.md#main) · [通用下界](chapters/3-12-relay-lower.md#main) · [调和和判据](chapters/3-12-relay-harmonic.md#main) · [待解范围](chapters/3-12-relay-limits.md#main)
+
+第 12.354–12.358 节构造能错开中心的接收层。[两种接法](chapters/3-12-offcenter-rule.md#main) · [有限相位](chapters/3-12-offcenter-table.md#main) · [原权重](chapters/3-12-offcenter-energy.md#main) · [余数类](chapters/3-12-offcenter-class.md#main) · [单条波](chapters/3-12-offcenter-single.md#main)
+
+第 12.359–12.361 节用频率分子的筛法限制任意非整倍数增补。[逐块振幅](chapters/3-12-offcenter-budget.md#main) · [下界筛](chapters/3-12-offcenter-sieve.md#main) · [剩余方差](chapters/3-12-offcenter-lower.md#energy)
+
+第 12.362–12.366 节允许重排全表，研究共同频率的连通性及多尺度代价。[中心分量](chapters/3-12-offcenter-graph.md#main) · [移除集](chapters/3-12-offcenter-mask.md#main) · [净贡献反例](chapters/3-12-offcenter-event.md#main) · [必要条件](chapters/3-12-offcenter-scales.md#main) · [交叉振幅](chapters/3-12-offcenter-scales.md#cut) · [结论](chapters/3-12-offcenter-limits.md#main)
 
 ## 核心命题之间的依赖
 

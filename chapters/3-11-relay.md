@@ -44,4 +44,4 @@ lean NeighborRelay.lean
 - [移动投影](../examples/relay_packet_checks.py)在七组有理位置比上核对 138 次中心命中和 2 209 次邻近命中。后者有 697 次来自完全无法命中所测中心的绕数。直接合成与按列重排的最大相对误差约 $2.19\times10^{-11}$。测试还核对了[补回零阶](3-12-relay-positive.md#main)和[空间平移](3-12-relay-mask.md#main)。
 - [Lean 文件](../lean/NeighborRelay.lean)核对整数命中、相邻偏移及多次提升关系。连续核估计和无穷角阶尾的证明在正文中。
 
-[§11.51　同步抵消](3-11-sync-focus.md#figure) · [§12.339　匹配](3-12-relay-resonance.md#main) · [§12.341　递归定理](3-12-relay-rule.md#main) · [绘图脚本](../figures/henon-relay.py)
+[§11.51　同步抵消](3-11-sync-focus.md#figure) · [§12.339　匹配](3-12-relay-resonance.md#main) · [§12.341　递归定理](3-12-relay-rule.md#main) · [绘图脚本](../figures/henon-relay.py) · [§11.53　非整倍数接收](3-11-offcenter.md#figure)

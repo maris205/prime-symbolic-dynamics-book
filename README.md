@@ -99,6 +99,8 @@
 
 **把邻阶继续传下去，能避免倍角回升吗？** 用嵌套的素数乘积接力，可以使中心与所有非末节点指定邻阶的倍角加权和一起趋零。末节点仍留下不同分母的波。任意逐块有界的返回都不能沿稀疏高度节省固定正幂的对数因子。满足层距求和条件时仍有一致四次根下界。[图 11.52.1](chapters/3-11-relay.md#figure) · [接力定理](chapters/3-12-relay-rule.md#main) · [逐链相消](chapters/3-12-relay-telescope.md#main) · [末节点](chapters/3-12-relay-terminal.md#main) · [通用下界](chapters/3-12-relay-lower.md#main) · [调和和判据](chapters/3-12-relay-harmonic.md#main) · [待解范围](chapters/3-12-relay-limits.md#main)
 
+**错开中心的层能接走末波吗？** 一张表能接收一个余数类的波，超大分母也能逐条反相。固定原链时，总有一批分子避开小素因子的波留下。对重新设计的表，只需检查与中心相连的频率以及切开连接时损失的实际振幅。[图 11.53.1](chapters/3-11-offcenter.md#figure) · [交叉接收](chapters/3-12-offcenter-rule.md#main) · [剩余下界](chapters/3-12-offcenter-lower.md#energy) · [连通分量](chapters/3-12-offcenter-graph.md#main) · [移除集反例](chapters/3-12-offcenter-mask.md#main) · [跨尺度判据](chapters/3-12-offcenter-scales.md#main) · [结论与后续](chapters/3-12-offcenter-limits.md#main)
+
 **先读[全书主线与核心假设](framework.md)。** 其中用同一个模 30 的例子串起筛词、层间更新和谱读数，并列出把模型用于真实素数所需的额外估计。各章内容、原论文出处和图表另有索引。[全书大纲](outline.md) · [原论文对照](source-audit.md) · [图录与绘图代码](figures/README.md)
 
 | 篇 | 章节 | 从这里读各章 |
