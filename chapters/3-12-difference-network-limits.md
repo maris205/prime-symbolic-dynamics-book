@@ -23,4 +23,4 @@
 
 一般长记忆网络能否在稀疏高度子列上突破四次根下界仍开放。自伴算子的谱能否与全部黎曼零点对应是另一项未完成的工作。
 
-[§11.57　图与复算](3-11-difference-network.md#run) · [§12.413　主定理](3-12-difference-network-rule.md#main) · [§12.422　一般必要条件](3-12-difference-network-window.md#main) · [全书路线图](../roadmap.html#ch12)
+[§11.57　图与复算](3-11-difference-network.md#run) · [§12.413　主定理](3-12-difference-network-rule.md#main) · [§12.422　一般必要条件](3-12-difference-network-window.md#main) · [全书路线图](../roadmap.html#ch12) · [§12.424　递归构造](3-12-recursive-lobes-rule.md#main)

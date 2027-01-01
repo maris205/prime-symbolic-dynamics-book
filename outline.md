@@ -252,6 +252,8 @@
 
 第 11.57 节用共用周期的十一种分母检验差频关系、两端反相与补偿后的旁瓣。[图 11.57.1](chapters/3-11-difference-network.md#figure) · [复算](chapters/3-11-difference-network.md#run)
 
+第 11.58 节用五对分母逐轮复算局部能量，并穷举一个小规模的双重树置换。[图 11.58.1](chapters/3-11-recursive-lobes.md#figure) · [复算](chapters/3-11-recursive-lobes.md#run)
+
 ### 第 12 章　谱的可辨识性与长期问题
 
 固定要恢复的读数，在允许的窗口中检验它是否由所选谱观测唯一决定。第十章的一对同谱窗口给出反例，带平移的矩阵元则恢复指定的两点计数。从有限层走向长期增长率需要指定时钟和归一化。自然筛的长期谱与素数误差项的联系仍属开放问题。[第十二章正文](chapters/3-12-spectral-identifiability.md)
@@ -507,6 +509,12 @@
 第 12.417–12.420 节从实际列读数计算平移残差和完整方差。[逐块预算](chapters/3-12-difference-network-budget.md#main) · [合并公式](chapters/3-12-difference-network-coupling.md#main) · [三角权](chapters/3-12-difference-network-resistance.md#main) · [完整谱](chapters/3-12-difference-network-total.md#main)
 
 第 12.421–12.423 节给出两个适用于更一般相位表的必要条件。[列质量与中心代价](chapters/3-12-difference-network-floor.md#main) · [缩窗后的必要残差](chapters/3-12-difference-network-window.md#main) · [下一步](chapters/3-12-difference-network-limits.md#next)
+
+第 12.424–12.427 节让更多列同时参加中心和旁瓣的递归合并。[主定理](chapters/3-12-recursive-lobes-rule.md#main) · [层距](chapters/3-12-recursive-lobes-grid.md#main) · [非负乘积](chapters/3-12-recursive-lobes-product.md#main) · [实际列角](chapters/3-12-recursive-lobes-table.md#main)
+
+第 12.428–12.431 节用两次树随机化控制全部角阶，计算第一阶整段的渐近常数。[抽样](chapters/3-12-recursive-lobes-sampling.md#main) · [两个求和范围](chapters/3-12-recursive-lobes-energy.md#main) · [原权重](chapters/3-12-recursive-lobes-budget.md#main) · [第一频段](chapters/3-12-recursive-lobes-band.md#main)
+
+第 12.432–12.436 节证明完整谱的匹配上下界和两个不同的算术限制。[完整方差](chapters/3-12-recursive-lobes-upper.md#main) · [其他空间模](chapters/3-12-recursive-lobes-lower.md#main) · [跨块相关](chapters/3-12-recursive-lobes-trade.md#main) · [旧相位下界](chapters/3-12-recursive-lobes-old.md#main) · [新接收端](chapters/3-12-recursive-lobes-limits.md#next)
 
 ## 核心命题之间的依赖
 

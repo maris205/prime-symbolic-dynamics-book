@@ -145,7 +145,8 @@
       {"title": "§11.1　三个窗口的精确校验", "file": "chapters/3-11-numerical-observables.md#111先用一对精确的奇异值校验算法", "kind": "实验"},
       {"title": "§11.7　有限截断与相位反演", "file": "chapters/3-11-endpoint-experiment.md#curve", "kind": "实验"},
       {"title": "§11.56　八个分母的两点筛选", "file": "chapters/3-11-actual-frequency.md#data", "kind": "实验"},
-      {"title": "§11.57　邻波相消后的中心旁瓣", "file": "chapters/3-11-difference-network.md#figure", "kind": "实验"}
+      {"title": "§11.57　邻波相消后的中心旁瓣", "file": "chapters/3-11-difference-network.md#figure", "kind": "实验"},
+      {"title": "§11.58　逐层合并和多组补偿", "file": "chapters/3-11-recursive-lobes.md#figure", "kind": "实验"}
     ]
   },
   {
@@ -163,7 +164,10 @@
       {"title": "§12.324　固定高度窗的四次根下界", "file": "chapters/3-12-sync-rule.md#main", "kind": "定理"},
       {"title": "§12.398　突破下界所需的剩余能量", "file": "chapters/3-12-actual-frequency-cost.md#main", "kind": "定理"},
       {"title": "§12.401　差频集合给出的秩下界", "file": "chapters/3-12-actual-frequency-rank.md#main", "kind": "定理"},
-      {"title": "§12.420　中心抵消后的完整方差", "file": "chapters/3-12-difference-network-total.md", "kind": "定理"}
+      {"title": "§12.420　中心抵消后的完整方差", "file": "chapters/3-12-difference-network-total.md", "kind": "定理"},
+      {"title": "§12.431　整个第一阶频段趋零", "file": "chapters/3-12-recursive-lobes-band.md#main", "kind": "定理"},
+      {"title": "§12.434　局部抵消与完整方差的权衡", "file": "chapters/3-12-recursive-lobes-trade.md#main", "kind": "定理"},
+      {"title": "§12.436　怎样接住其他空间模", "file": "chapters/3-12-recursive-lobes-limits.md#next", "kind": "开放"}
     ]
   }
 ]

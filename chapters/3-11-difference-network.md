@@ -100,4 +100,4 @@ python -B figures/henon-difference-network.py
 
 这里固定一组理想系数，省去实际列的舍入和物理块排布。图内只计算 $y=1$ 附近的无权模方和，没有对全部高度频率 $\delta$ 求和，也没有模拟原高度参数 $R$ 下的计数。全覆盖时本窗归零，不能由此推出完整方差下降的阶数。
 
-[§11.56　平移筛选](3-11-actual-frequency.md#figure) · [§12.413　主结论](3-12-difference-network-rule.md#main) · [§12.420　完整方差](3-12-difference-network-total.md#main) · [§12.423　小结](3-12-difference-network-limits.md#main)
+[§11.56　平移筛选](3-11-actual-frequency.md#figure) · [§12.413　主结论](3-12-difference-network-rule.md#main) · [§12.420　完整方差](3-12-difference-network-total.md#main) · [§12.423　小结](3-12-difference-network-limits.md#main) · [§11.58　递归消去旁瓣](3-11-recursive-lobes.md#figure)
