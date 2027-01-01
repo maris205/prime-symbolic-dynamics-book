@@ -22,4 +22,4 @@
 
 本轮没有得到 $V_*\to0$ 的稀疏窗列。对所有允许的分母、记忆与近层设计同时成立的统一下界也仍然开放。
 
-[§11.55　图与复算](3-11-shared-grid.md#figure) · [§12.383　下界](3-12-shared-grid-rule.md#main) · [§12.390　完整谱](3-12-shared-grid-total.md#main) · [§12.395　必要条件](3-12-shared-grid-dense.md#main)
+[§11.55　图与复算](3-11-shared-grid.md#figure) · [§12.383　下界](3-12-shared-grid-rule.md#main) · [§12.390　完整谱](3-12-shared-grid-total.md#main) · [§12.395　必要条件](3-12-shared-grid-dense.md#main) · [§12.397　近似筛选](3-12-actual-frequency-rule.md#main)

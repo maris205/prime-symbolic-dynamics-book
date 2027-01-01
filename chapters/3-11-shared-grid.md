@@ -40,4 +40,4 @@ lean SharedGrid.lean
 - 同一脚本核对九组[层距分配恒等式](3-12-shared-grid-sharp.md#allocation)，再取素数二、三、五、七，显式展开至多十六个平移，检查 1 632 条应被消去的频率，最大绝对误差小于 $10^{-12}$。
 - [Lean](../lean/SharedGrid.lean)核对十条整数命题，涉及交点、分母整除和复制后的相位剩余类。集中估计、完整谱渐近和两点平移判据由正文证明。
 
-[§11.54　共用网格](3-11-mixed-network.md#figure) · [§12.383　中心代价](3-12-shared-grid-rule.md#main) · [§12.396　结论与后续](3-12-shared-grid-limits.md#main)
+[§11.54　共用网格](3-11-mixed-network.md#figure) · [§12.383　中心代价](3-12-shared-grid-rule.md#main) · [§12.396　结论与后续](3-12-shared-grid-limits.md#main) · [§11.56　实际频率](3-11-actual-frequency.md#figure)

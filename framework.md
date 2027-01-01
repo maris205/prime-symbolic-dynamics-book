@@ -204,4 +204,6 @@ $$
 
 非嵌套周期的交点由最大公因子指定。复制整数相位区间，就能使原来的近邻波移到公共网格。对层距倒数和为 $\eta$ 的一批远层，若其中心振幅 $M$ 远大于 $\eta$，合并后的第一阶频率段能量至少为常数乘 $M^3/\eta^2$。这一量级可以达到。允许更多后层参与时，还可按素数分别平移，保留中心并消去分母中素数幂过高的贡献。[代价](chapters/3-12-shared-grid-rule.md#main) · [非嵌套构造](chapters/3-12-shared-grid-schedule.md#main) · [完整谱](chapters/3-12-shared-grid-total.md#main) · [密集层距的检验](chapters/3-12-shared-grid-cover.md#main)
 
+平移的误差按实际偏移上已合并的振幅平方计费。若存在四次根以下的稀疏窗，在相应记忆范围内，删去一批最强偏移后仍须留下大量能量，参与的绕数还须满足一定的整数关系。稠密频率网络给出一组对照，完整倍数类和实际有限段的精确消零都需要指数多个平移取值，而实际段的近似消零只需两个。物理返回仍须另行核算目标中心及整个方差。[截尾条件](chapters/3-12-actual-frequency-tail.md#main) · [稠密构造](chapters/3-12-actual-frequency-plan.md#main) · [完整谱](chapters/3-12-actual-frequency-total.md#main) · [整数关系](chapters/3-12-actual-frequency-relation.md#main)
+
 原生成元和上述几种离散模型都未给出希尔伯特–波利亚所需的谱。仍待解决的是整轮平均差 $D_z$ 的精确渐近、临界分布的精确维数，以及自然素数窗中同一间距在奇偶序号之间的抵消强度。[两状态历史权重](chapters/3-12-henon-history.md#repeats)在 $p^2,p^3,pq$ 三处均未能给出正确的欧拉系数。仍需说明哪一种返回机制能产生这些系数。最终要独立构造自伴算子及其定义域，并证明谱与全部非平凡零点经 $\rho\mapsto(\rho-\tfrac12)/i$ 变换后的数值和重数相符。

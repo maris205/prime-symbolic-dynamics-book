@@ -248,6 +248,8 @@
 
 第 11.55 节比较四张非嵌套网格上的中心分配与邻波抵消。[图 11.55.1](chapters/3-11-shared-grid.md#figure) · [复算](chapters/3-11-shared-grid.md#run)
 
+第 11.56 节比较八个素数分母的相消与两点筛选，并在舍入后的列上检查残差。[图 11.56.1](chapters/3-11-actual-frequency.md#figure) · [复算](chapters/3-11-actual-frequency.md#run)
+
 ### 第 12 章　谱的可辨识性与长期问题
 
 固定要恢复的读数，在允许的窗口中检验它是否由所选谱观测唯一决定。第十章的一对同谱窗口给出反例，带平移的矩阵元则恢复指定的两点计数。从有限层走向长期增长率需要指定时钟和归一化。自然筛的长期谱与素数误差项的联系仍属开放问题。[第十二章正文](chapters/3-12-spectral-identifiability.md)
@@ -489,6 +491,14 @@
 第 12.390–12.392 节从频率段过渡到完整谱。[完整方差](chapters/3-12-shared-grid-total.md#main) · [达到下界](chapters/3-12-shared-grid-sharp.md#main) · [远层重排的比较](chapters/3-12-shared-grid-compare.md#main)
 
 第 12.393–12.396 节用平移筛选稠密网络的分母。[两点平移](chapters/3-12-shared-grid-filter.md#main) · [素因子判据](chapters/3-12-shared-grid-cover.md#main) · [必要的素数个数](chapters/3-12-shared-grid-dense.md#main) · [最小支撑](chapters/3-12-shared-grid-dense.md#optimal) · [结论与后续](chapters/3-12-shared-grid-limits.md#main)
+
+第 12.397–12.401 节按实际偏移的同频合并能量研究近似消零。[加权残差](chapters/3-12-actual-frequency-rule.md#main) · [必要代价](chapters/3-12-actual-frequency-cost.md#main) · [约束舍入](chapters/3-12-actual-frequency-rounding.md#main) · [去掉强偏移](chapters/3-12-actual-frequency-tail.md#main) · [差集秩下界](chapters/3-12-actual-frequency-rank.md#main)
+
+第 12.402–12.405 节设计由新素数分母驱动的稠密返回。[层距与分母](chapters/3-12-actual-frequency-plan.md#main) · [两点筛选](chapters/3-12-actual-frequency-sieve.md#main) · [实际相位表](chapters/3-12-actual-frequency-table.md#main) · [整段反相](chapters/3-12-actual-frequency-waves.md#main)
+
+第 12.406–12.408 节核算完整谱并比较两种精度。[完整方差](chapters/3-12-actual-frequency-total.md#main) · [指数差距](chapters/3-12-actual-frequency-exact.md#main) · [两点最小残差](chapters/3-12-actual-frequency-window.md#main)
+
+第 12.409–12.412 节研究抵抗少数平移所需的算术结构。[整数关系](chapters/3-12-actual-frequency-relation.md#main) · [同余选择](chapters/3-12-actual-frequency-crt.md#main) · [连续偏移](chapters/3-12-actual-frequency-hard.md#main) · [结论与后续](chapters/3-12-actual-frequency-limits.md#main)
 
 ## 核心命题之间的依赖
 

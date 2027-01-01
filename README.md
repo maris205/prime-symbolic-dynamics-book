@@ -105,6 +105,8 @@
 
 **不同筛孔周期能共享邻波吗？** 可以把相位区间按公因子复制，在四张网格上分别抵消。补回中心的代价按振幅的三次方增长。只改很远的少数层，能节省的完整方差有限。层距很密时，还能用素数平移检验分母种类是否足够多。[图 11.55.1](chapters/3-11-shared-grid.md#figure) · [三次方下界](chapters/3-12-shared-grid-rule.md#main) · [达到下界的构造](chapters/3-12-shared-grid-sharp.md#main) · [完整方差比较](chapters/3-12-shared-grid-compare.md#main) · [素因子判据](chapters/3-12-shared-grid-cover.md#main) · [结论与后续](chapters/3-12-shared-grid-limits.md#main)
 
+**精确筛选和近似筛选能差多少？** 在同一组实际出现的邻波上，精确消零需要指数多个平移取值，近似消零只需两个。逐层增加素数分母能使两端的新增能量相互抵消，目标中心仍然保留。[图 11.56.1](chapters/3-11-actual-frequency.md#figure) · [必要残差](chapters/3-12-actual-frequency-cost.md#main) · [完整方差](chapters/3-12-actual-frequency-total.md#main) · [精确与近似](chapters/3-12-actual-frequency-exact.md#main) · [绕数的整数关系](chapters/3-12-actual-frequency-relation.md#main) · [结论与后续](chapters/3-12-actual-frequency-limits.md#main)
+
 **先读[全书主线与核心假设](framework.md)。** 其中用同一个模 30 的例子串起筛词、层间更新和谱读数，并列出把模型用于真实素数所需的额外估计。各章内容、原论文出处和图表另有索引。[全书大纲](outline.md) · [原论文对照](source-audit.md) · [图录与绘图代码](figures/README.md)
 
 | 篇 | 章节 | 从这里读各章 |
