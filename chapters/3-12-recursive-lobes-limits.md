@@ -34,3 +34,5 @@ $$
 一般长记忆模型在稀疏高度子列上能否突破四次根仍开放，算子谱与黎曼零点的对应也仍待证明。
 
 [§11.58　图与复算](3-11-recursive-lobes.md#figure) · [§12.424　主定理](3-12-recursive-lobes-rule.md#main) · [§12.434　权衡](3-12-recursive-lobes-trade.md#main) · [全书路线图](../roadmap.html#research)
+
+[§12.437　跨层复用同一分母](3-12-shared-denominator-rule.md#main) · [§12.446　逐列响应的代价](3-12-shared-denominator-cost.md#main)

@@ -82,3 +82,5 @@ python -B figures/henon-recursive-lobes.py
 另有一个独立的[抽样核验](../examples/recursive_sampling.py)，运行 <code>python -B examples/recursive_sampling.py</code>。它用八个编号、十六格等长分位区间上的零均值正负函数，枚举两个深度三的树各自的 128 种置换。末位独立余量直接积分。全部 $16\,384$ 对树给出的二阶矩矩阵，在标准正交 Haar 基下的 56 个非对角元全为零。长度 $2,4,8$ 的系数均方分别为 $17/16,1,5/4$。这是对[正交计算](3-12-recursive-lobes-sampling.md#haar)的有限核验，未模拟渐近相位密度。
 
 [§11.57　中心旁瓣](3-11-difference-network.md#figure) · [§12.424　主结论](3-12-recursive-lobes-rule.md#main) · [§12.431　第一阶](3-12-recursive-lobes-band.md#main) · [§12.434　完整谱](3-12-recursive-lobes-trade.md#main)
+
+[§11.59　同分母复制的频带检验](3-11-shared-denominator.md#figure)

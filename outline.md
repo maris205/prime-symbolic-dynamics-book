@@ -254,6 +254,8 @@
 
 第 11.58 节用五对分母逐轮复算局部能量，并穷举一个小规模的双重树置换。[图 11.58.1](chapters/3-11-recursive-lobes.md#figure) · [复算](chapters/3-11-recursive-lobes.md#run)
 
+第 11.59 节比较三叉平移的两个频段，核验根组、平移重数和三角权和。[图 11.59.1](chapters/3-11-shared-denominator.md#figure) · [复算](chapters/3-11-shared-denominator.md#run)
+
 ### 第 12 章　谱的可辨识性与长期问题
 
 固定要恢复的读数，在允许的窗口中检验它是否由所选谱观测唯一决定。第十章的一对同谱窗口给出反例，带平移的矩阵元则恢复指定的两点计数。从有限层走向长期增长率需要指定时钟和归一化。自然筛的长期谱与素数误差项的联系仍属开放问题。[第十二章正文](chapters/3-12-spectral-identifiability.md)
@@ -515,6 +517,12 @@
 第 12.428–12.431 节用两次树随机化控制全部角阶，计算第一阶整段的渐近常数。[抽样](chapters/3-12-recursive-lobes-sampling.md#main) · [两个求和范围](chapters/3-12-recursive-lobes-energy.md#main) · [原权重](chapters/3-12-recursive-lobes-budget.md#main) · [第一频段](chapters/3-12-recursive-lobes-band.md#main)
 
 第 12.432–12.436 节证明完整谱的匹配上下界和两个不同的算术限制。[完整方差](chapters/3-12-recursive-lobes-upper.md#main) · [其他空间模](chapters/3-12-recursive-lobes-lower.md#main) · [跨块相关](chapters/3-12-recursive-lobes-trade.md#main) · [旧相位下界](chapters/3-12-recursive-lobes-old.md#main) · [新接收端](chapters/3-12-recursive-lobes-limits.md#next)
+
+第 12.437–12.440 节让新增筛孔扩大周期，让原有分母和频率比留在新层。[主结论](chapters/3-12-shared-denominator-rule.md#main) · [日程与均匀分列](chapters/3-12-shared-denominator-grid.md#main) · [逐块原权重](chapters/3-12-shared-denominator-budget.md#main) · [实际读数](chapters/3-12-shared-denominator-spectrum.md#main)
+
+第 12.441–12.444 节研究旧检测区的衰减和其他频带的代价。[三叉平移](chapters/3-12-shared-denominator-recursion.md#main) · [逐点方差](chapters/3-12-shared-denominator-cone.md#main) · [任意平移的限制](chapters/3-12-shared-denominator-fejer.md#main) · [三倍位置的窄峰](chapters/3-12-shared-denominator-total.md#main)
+
+第 12.445–12.447 节允许逐列响应，给出新增接收质量的必要下界。[正测度](chapters/3-12-shared-denominator-mass.md#main) · [多尺度检验](chapters/3-12-shared-denominator-cost.md#main) · [份数和后续问题](chapters/3-12-shared-denominator-limits.md#main)
 
 ## 核心命题之间的依赖
 

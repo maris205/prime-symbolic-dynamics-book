@@ -210,4 +210,6 @@ $$
 
 中心相位和接收支路可以一开始就按同一套同余条件分配。每对支路去掉一个余弦因子，剩余包络的中心合并，非零频率分离。采用本书的双重随机化，共同宽度参数为 $\theta$ 时，第一阶频段的合并能量 $\mathcal P_1\sim151\theta/140$，完整归一化方差却满足 $V_*\asymp\theta^{-1/2}$。关键在于两个投影的比值 $f\delta/|\omega|=j/C$。对产生下界的波，这个比值把贡献限定在唯一的支路上。[递归恒等式](chapters/3-12-recursive-lobes-product.md#main) · [第一阶频段](chapters/3-12-recursive-lobes-band.md#main) · [完整谱与跨块相关](chapters/3-12-recursive-lobes-trade.md#main) · [接收条件](chapters/3-12-recursive-lobes-limits.md#next)
 
+若保留分母 $C$，变换 $(G,q,k,j)\mapsto(PG,q/P,Pk,j)$ 使 $kq$ 和 $kj/G$ 同时不变。整表平移的响应在原波上乘 $\sum_d e(k\beta_d-j\tau_d)$。原检测区可以整体衰减，但同时考察一段斜率就有 $V_*\gg S$。任意逐列响应在保留本组旧表时还满足 $\mathcal M_{\rm add}\ge c\log(S/V_*)-C_0$，其中一列服务多个分母时按分母计重。[逐块原权重](chapters/3-12-shared-denominator-budget.md#main) · [合并公式](chapters/3-12-shared-denominator-spectrum.md#main) · [平移下界](chapters/3-12-shared-denominator-fejer.md#main) · [质量定义](chapters/3-12-shared-denominator-mass.md#main) · [多尺度下界](chapters/3-12-shared-denominator-cost.md#main)
+
 原生成元和上述几种离散模型都未给出希尔伯特–波利亚所需的谱。仍待解决的是整轮平均差 $D_z$ 的精确渐近、临界分布的精确维数，以及自然素数窗中同一间距在奇偶序号之间的抵消强度。[两状态历史权重](chapters/3-12-henon-history.md#repeats)在 $p^2,p^3,pq$ 三处均未能给出正确的欧拉系数。仍需说明哪一种返回机制能产生这些系数。最终要独立构造自伴算子及其定义域，并证明谱与全部非平凡零点经 $\rho\mapsto(\rho-\tfrac12)/i$ 变换后的数值和重数相符。

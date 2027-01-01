@@ -146,7 +146,8 @@
       {"title": "§11.7　有限截断与相位反演", "file": "chapters/3-11-endpoint-experiment.md#curve", "kind": "实验"},
       {"title": "§11.56　八个分母的两点筛选", "file": "chapters/3-11-actual-frequency.md#data", "kind": "实验"},
       {"title": "§11.57　邻波相消后的中心旁瓣", "file": "chapters/3-11-difference-network.md#figure", "kind": "实验"},
-      {"title": "§11.58　逐层合并和多组补偿", "file": "chapters/3-11-recursive-lobes.md#figure", "kind": "实验"}
+      {"title": "§11.58　逐层合并和多组补偿", "file": "chapters/3-11-recursive-lobes.md#figure", "kind": "实验"},
+      {"title": "§11.59　同分母复制的两个频段", "file": "chapters/3-11-shared-denominator.md#figure", "kind": "实验"}
     ]
   },
   {
@@ -167,7 +168,11 @@
       {"title": "§12.420　中心抵消后的完整方差", "file": "chapters/3-12-difference-network-total.md", "kind": "定理"},
       {"title": "§12.431　整个第一阶频段趋零", "file": "chapters/3-12-recursive-lobes-band.md#main", "kind": "定理"},
       {"title": "§12.434　局部抵消与完整方差的权衡", "file": "chapters/3-12-recursive-lobes-trade.md#main", "kind": "定理"},
-      {"title": "§12.436　怎样接住其他空间模", "file": "chapters/3-12-recursive-lobes-limits.md#next", "kind": "开放"}
+      {"title": "§12.436　怎样接住其他空间模", "file": "chapters/3-12-recursive-lobes-limits.md#next", "kind": "定理"},
+      {"title": "§12.437　跨层复用同一分母", "file": "chapters/3-12-shared-denominator-rule.md#main", "kind": "构造"},
+      {"title": "§12.443　平移复制的下界", "file": "chapters/3-12-shared-denominator-fejer.md#main", "kind": "定理"},
+      {"title": "§12.446　逐列响应的质量代价", "file": "chapters/3-12-shared-denominator-cost.md#main", "kind": "定理"},
+      {"title": "§12.447　按尺度逐列重排", "file": "chapters/3-12-shared-denominator-limits.md#next", "kind": "开放"}
     ]
   }
 ]
