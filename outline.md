@@ -264,6 +264,8 @@
 
 第 11.63 节比较三轮校正后的中心读数与第一组留下的 128 条旁瓣。[图 11.63.1](chapters/3-11-integer-growth.md#figure) · [复算](chapters/3-11-integer-growth.md#run)
 
+第 11.64 节比较同一接收端的匹配、错配和分数模，另验奇偶筛选与地址分离。[图 11.64.1](chapters/3-11-joint-modes.md#figure) · [复算](chapters/3-11-joint-modes.md#run)
+
 ### 第 12 章　谱的可辨识性与长期问题
 
 固定要恢复的读数，在允许的窗口中检验它是否由所选谱观测唯一决定。第十章的一对同谱窗口给出反例，带平移的矩阵元则恢复指定的两点计数。从有限层走向长期增长率需要指定时钟和归一化。自然筛的长期谱与素数误差项的联系仍属开放问题。[第十二章正文](chapters/3-12-spectral-identifiability.md)
@@ -557,6 +559,12 @@
 第 12.491–12.493 节给出单中心的三次下界及任意目标相位的两阶空间检验。[第三倍角](chapters/3-12-integer-growth-cost.md#main) · [变化目标](chapters/3-12-integer-growth-moving.md#main) · [三叉复制支路](chapters/3-12-integer-growth-legacy.md#main)
 
 第 12.494–12.498 节用两个方向的列角逐组校正倍角，计算完整谱的首项，并与旧日程合用。[列角](chapters/3-12-integer-growth-packet.md#main) · [逐块原权重](chapters/3-12-integer-growth-budget.md#main) · [整条射线](chapters/3-12-integer-growth-ray.md#main) · [完整代价](chapters/3-12-integer-growth-full.md#main) · [联合日程与开放问题](chapters/3-12-integer-growth-limits.md#main)
+
+第 12.499–12.502 节区分冻结整数表和两端共同演化，构造同一接收端的双空间模返回。[结论](chapters/3-12-joint-modes-rule.md#main) · [旧表下界](chapters/3-12-joint-modes-fixed.md#main) · [相对偏移](chapters/3-12-joint-modes-grid.md#main) · [四类联合表](chapters/3-12-joint-modes-table.md#main)
+
+第 12.503–12.507 节合计邻带与分数空间模的代价，把第一、第三倍角的配对推广到全部倍角邻带。[预算](chapters/3-12-joint-modes-budget.md#main) · [中心与邻带](chapters/3-12-joint-modes-bands.md#main) · [分数模](chapters/3-12-joint-modes-fraction.md#main) · [两种精度](chapters/3-12-joint-modes-balance.md#main) · [成对分配](chapters/3-12-joint-modes-ladder.md#main)
+
+第 12.508–12.511 节从不同早层观测完整计数，在任意重排下检验接收位置和总列质量。[两个奇偶条件](chapters/3-12-joint-modes-early.md#main) · [提前观测下界](chapters/3-12-joint-modes-guard.md#main) · [地址分离与必要质量](chapters/3-12-joint-modes-mass.md#main) · [移动接收端](chapters/3-12-joint-modes-limits.md#main)
 
 ## 核心命题之间的依赖
 

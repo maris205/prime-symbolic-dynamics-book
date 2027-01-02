@@ -50,4 +50,4 @@ python -B examples/integer_growth.py --check
 python -B figures/henon-integer-growth.py
 ~~~
 
-[频率核验](../examples/integer_growth.py) · [绘图程序](../figures/henon-integer-growth.py) · [交互实验](../roadmap.html#research) · [§11.62　双坐标](3-11-growth-exponent.md#figure) · [§12.487　主定理](3-12-integer-growth-rule.md#main) · [§12.496　中心公式](3-12-integer-growth-ray.md#main)
+[频率核验](../examples/integer_growth.py) · [绘图程序](../figures/henon-integer-growth.py) · [交互实验](../roadmap.html#research) · [§11.62　双坐标](3-11-growth-exponent.md#figure) · [§12.487　主定理](3-12-integer-growth-rule.md#main) · [§12.496　中心公式](3-12-integer-growth-ray.md#main) · [§11.64　联合空间模](3-11-joint-modes.md#figure)

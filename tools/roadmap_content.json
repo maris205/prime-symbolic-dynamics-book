@@ -151,7 +151,8 @@
       {"title": "§11.60　逐列分配六个尺度", "file": "chapters/3-11-column-scales.md#figure", "kind": "实验"},
       {"title": "§11.61　整组根联合分层", "file": "chapters/3-11-root-strata.md#figure", "kind": "实验"},
       {"title": "§11.62　双坐标取根与分数空间模", "file": "chapters/3-11-growth-exponent.md#figure", "kind": "实验"},
-      {"title": "§11.63　前七个倍角与中心旁瓣", "file": "chapters/3-11-integer-growth.md#figure", "kind": "实验"}
+      {"title": "§11.63　前七个倍角与中心旁瓣", "file": "chapters/3-11-integer-growth.md#figure", "kind": "实验"},
+      {"title": "§11.64　联合空间模与分数模对照", "file": "chapters/3-11-joint-modes.md#figure", "kind": "实验"}
     ]
   },
   {
@@ -195,7 +196,14 @@
       {"title": "§12.492　逐列变化的目标", "file": "chapters/3-12-integer-growth-moving.md#main", "kind": "定理"},
       {"title": "§12.494　递归校正倍角", "file": "chapters/3-12-integer-growth-packet.md#main", "kind": "构造"},
       {"title": "§12.497　完整方差的首项", "file": "chapters/3-12-integer-growth-full.md#main", "kind": "定理"},
-      {"title": "§12.498　联合日程与下一步", "file": "chapters/3-12-integer-growth-limits.md#next", "kind": "开放"}
+      {"title": "§12.498　联合日程与下一步", "file": "chapters/3-12-integer-growth-limits.md#next", "kind": "开放"},
+      {"title": "§12.499　第一、第三倍角的联合返回", "file": "chapters/3-12-joint-modes-rule.md#main", "kind": "定理"},
+      {"title": "§12.502　同一列的四类分配", "file": "chapters/3-12-joint-modes-table.md#main", "kind": "构造"},
+      {"title": "§12.505　分数空间模的代价", "file": "chapters/3-12-joint-modes-fraction.md#main", "kind": "定理"},
+      {"title": "§12.507　全部倍角邻带", "file": "chapters/3-12-joint-modes-ladder.md#main", "kind": "定理"},
+      {"title": "§12.509　提前观测的四次根下界", "file": "chapters/3-12-joint-modes-guard.md#main", "kind": "定理"},
+      {"title": "§12.510　非整数商的必要质量", "file": "chapters/3-12-joint-modes-mass.md#main", "kind": "定理"},
+      {"title": "§12.511　移动接收端", "file": "chapters/3-12-joint-modes-limits.md#next", "kind": "开放"}
     ]
   }
 ]

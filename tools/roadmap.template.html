@@ -122,8 +122,13 @@ footer a{margin-right:16px}footer a:hover{text-decoration:underline}
 .packet-sums div{font-size:13px;color:var(--leaf);background:var(--light);padding:9px;border-radius:7px}
 .packet-sums div+div{color:var(--rust);background:#fbf2e9}#integer .packet-sums output{display:block;color:inherit;margin-top:4px}
 #integer .refs{margin-top:10px}
-@media(min-width:441px){.exp-tabs{grid-template-columns:repeat(4,minmax(0,1fr))}.exp-tabs button:first-child{grid-column:span 2}}
-@media(max-width:440px){.exp-tabs button:first-child{grid-column:span 2}#integer .packet-sums output{font-size:17px}.packet-sums div{font-size:12px;padding:7px}}
+@media(min-width:441px){.exp-tabs{grid-template-columns:repeat(4,minmax(0,1fr))}}
+#joint .row{flex-wrap:wrap;gap:6px}#joint p{font-size:14px;color:var(--sub);margin-top:9px}
+#joint .experiment{padding:14px 0 4px}#joint input{display:block;margin:0 0 8px;height:27px}
+#joint output{font-size:19px}#joint svg{max-width:510px;margin:0 auto 8px}
+#joint .minor{margin-bottom:14px}#joint .refs{margin-top:10px}
+#joint .packet-sums output{display:block;color:inherit;margin-top:4px;font-size:clamp(15px,1.5vw,19px)}
+@media(max-width:440px){#integer .packet-sums output{font-size:17px}.packet-sums div{font-size:12px;padding:7px}}
 #growth .row{flex-wrap:wrap;gap:6px}#growth .experiment{padding:14px 0}
 #growth input{display:block;margin:4px 0 6px;height:28px}
 #growth .powers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
@@ -180,7 +185,7 @@ footer a{margin-right:16px}footer a:hover{text-decoration:underline}
 </section>
 <a class="focus" href="#research">
 <svg viewBox="0 0 120 60" aria-hidden="true"><path d="M3 48H117" stroke="#a8d4c0"/><path d="M11 48V44 M19 48V41 M28 48V36 M37 48V26 M46 48V12 M74 48V12 M83 48V26 M92 48V36 M101 48V41 M109 48V44" stroke="#e8bd79" stroke-width="4"/><circle cx="60" cy="48" r="5" fill="#15483d" stroke="#95d7bf" stroke-width="2"/></svg>
-<div><small>研究前沿　/　§12.487–498</small><strong>前七个倍角消失后，能量去了哪里？</strong></div><i>↗</i></a>
+<div><small>研究前沿　/　§12.499–511</small><strong>同一接收端能同时接走两条波吗？</strong></div><i>↗</i></a>
 <div class="bottom"><span>按问题读</span><a href="#index?q=间隙">素数间隙</a><a href="#index?q=Hénon">Hénon 映射</a><a href="#index?q=重整化">重整化</a><a href="#index?q=四次根">四次根下界</a></div>
 </div>
 <aside class="card detail" aria-live="polite" id="detail"></aside>
@@ -209,11 +214,29 @@ footer a{margin-right:16px}footer a:hover{text-decoration:underline}
 <li><h3>09　让整组根共同分层 <span class="badge" data-kind="定理">下界</span></h3><p>保留旧表，每个指定分母至多接入 d 个同分母后层。若逐块原权重一致有界，完整归一化方差至少为常数乘 S/(1+d²)。原日程满足 d = O(√S)，仍有四次根下界。</p><a data-ref="12.463">§12.463　主结论 ↗</a><a data-ref="12.473">§12.473　方差下界 ↗</a></li>
 <li><h3>10　同时给空间和角度取根 <span class="badge" data-kind="定理">下界</span></h3><p>把不同周期的波放到同一张网格上。即使用满后层，只要 β &lt; 1/2，指定支路的单锥下界仍随 b 增长。保留原目标且整数端总活动质量有界时，目标倍角对所有 0 &lt; β &lt; 1 都给出完整归一化方差的正下界。</p><a data-ref="12.475">§12.475　主结论 ↗</a><a data-ref="12.479">§12.479　目标倍角 ↗</a><a data-ref="12.485">§12.485　单锥下界 ↗</a></li>
 <li><h3>11　目标和整数端共同演化 <span class="badge" data-kind="定理">同阶界</span></h3><p>两种朝向的列能逐组消去前 L 个倍角。对共同相位目标，只把第三倍角压低固定比例，附近的旁瓣就至少付出 (b / log b)² 量级的归一化方差。构造达到同阶。</p><a data-ref="12.487">§12.487　主定理 ↗</a><a data-ref="12.491">§12.491　旁瓣下界 ↗</a><a data-ref="12.492">§12.492　逐列变化 ↗</a></li>
-<li><h3>12　非整数商能接走第三倍角的旁瓣吗？ <span class="badge" data-kind="开放">开放</span></h3><p>原来的三叉返回可以保留。若一个非整数接收端同时读取空间模 C 和 3C，怎样控制新增的分数空间模？</p><a data-ref="12.498">§12.498　联合日程与下一步 ↗</a></li>
+<li><h3>12　让 C 和 3C 共用一张表 <span class="badge" data-kind="构造">构造</span></h3><p>同一列只抽一次相位，第三阶的偏移跟着第一阶乘三。两条邻带可以同时衰减。成对扩展到所有倍角，分数空间模仍承担增长的方差。</p><a data-ref="12.499">§12.499　联合返回 ↗</a><a data-ref="12.507">§12.507　全部倍角 ↗</a></li>
+<li><h3>13　把观测位置提前 <span class="badge" data-kind="定理">下界</span></h3><p>在原来按绕数比预留的层对上，即使允许任意关联，完整方差仍有四次根对应的下界。用多个早层观测，还能估计非整数商所需的总质量。</p><a data-ref="12.509">§12.509　完整方差 ↗</a><a data-ref="12.510">§12.510　位置分离 ↗</a></li>
+<li><h3>14　能否让接收端跟着早层移动？ <span class="badge" data-kind="开放">开放</span></h3><p>先试两个提前位置，检查共享分母能否让分数行真正同频。</p><a data-ref="12.511">§12.511　下一步 ↗</a></li>
 </ol></section>
 <article class="card">
-<div class="exp-tabs" role="group" aria-label="选择实验"><button aria-pressed="true" aria-controls="integer">倍角校正</button><button aria-pressed="false" aria-controls="growth">筛层增长</button><button aria-pressed="false" aria-controls="roots">整组根分层</button><button aria-pressed="false" aria-controls="columns">逐列分尺度</button><button aria-pressed="false" aria-controls="replicas">同分母复制</button><button aria-pressed="false" aria-controls="cascade">递归旁瓣</button><button aria-pressed="false" aria-controls="rectangular">中心补偿</button></div>
-<div id="integer">
+<div class="exp-tabs" role="group" aria-label="选择实验"><button aria-pressed="true" aria-controls="joint">联合空间模</button><button aria-pressed="false" aria-controls="integer">倍角校正</button><button aria-pressed="false" aria-controls="growth">筛层增长</button><button aria-pressed="false" aria-controls="roots">整组根分层</button><button aria-pressed="false" aria-controls="columns">逐列分尺度</button><button aria-pressed="false" aria-controls="replicas">同分母复制</button><button aria-pressed="false" aria-controls="cascade">递归旁瓣</button><button aria-pressed="false" aria-controls="rectangular">中心补偿</button></div>
+<div id="joint">
+<div class="row"><h2>同一列怎样接住两条波？</h2><span class="badge" data-kind="实验">联合返回</span></div>
+<p>取 G = 769、C = 11、载频 K = 70。两条波使用同一个相位。选择第一条波的角阶偏移 v，第三条波的偏移跟着变成 3v。</p>
+<div class="experiment">
+<div class="row"><label for="mode-v">第一条波的偏移 v</label><output id="mode-offset" for="mode-v"></output></div>
+<input type="range" min="-8" max="8" step="1" value="2" id="mode-v" aria-describedby="mode-read">
+<svg id="mode-plot" viewBox="0 0 424 217" role="img" aria-label="两条邻带的均值振幅，第三阶的横向间距为第一阶的三倍"></svg>
+<div class="minor">横轴是各自的角阶偏移。两图纵轴都按同一系数归一化，实心点表示所选位置。</div>
+<div class="row"><label for="mode-p">活动列比例 p</label><output id="mode-share" for="mode-p"></output></div>
+<input type="range" min="0.10" max="1" step="0.05" value="0.50" id="mode-p" aria-describedby="mode-read">
+<div class="packet-sums"><div>两条匹配线的振幅模<output id="mode-amp" for="mode-v mode-p"></output></div><div>独立列的单线方差<output id="mode-var" for="mode-p"></output></div></div>
+<div class="callout" id="mode-read" aria-live="polite"></div>
+</div>
+<p>四类概率表在分数行上的均值为零。右侧数值是独立列抽样在载频 K 和 3K 的对照方差，正文另算分层抽样的完整代价。</p>
+<div class="refs"><a data-ref="11.64">§11.64　复算 ↗</a><a data-ref="12.502">§12.502　四类表 ↗</a><a data-ref="12.505">§12.505　分数模 ↗</a></div>
+</div>
+<div id="integer" hidden>
 <div class="row"><h2>中心消失后，能量去了哪里？</h2><span class="badge" data-kind="实验">有限表</span></div>
 <p>每轮加入两种朝向的列，校正一段新的倍角。拖动轮数看中心的变化，再调节包络参数，观察第一组正角侧的旁瓣。</p>
 <div class="experiment">
@@ -470,6 +493,37 @@ function indexPage(args){
 }
 function research(){
   $('#main').innerHTML=template('frontier');
+
+  function jointModes(){
+    const v=+$('#mode-v').value,p=+$('#mode-p').value;
+    const tri=x=>Math.max(0,5-Math.abs(x));
+    function coeff(i){
+      let s=0;
+      for(let j=-4;j<=4;j++)s+=tri(j)*tri(i-j);
+      return s/85;
+    }
+    const ticks=[-24,-12,0,12,24],x=t=>220+7.6*t;
+    let html='<g fill="#425f59" font-size="14" text-anchor="middle">';
+    for(const h of [1,3]){
+      const y=h===1?88:188,c=h===1?'#116658':'#b45020';
+      html+='<path d="M30 '+y+'H410" stroke="#bdccc7"/><text x="36" y="'+(y-63)+'" fill="'+c+'" font-weight="bold" text-anchor="start">j = '+(h*11)+'</text>';
+      for(let i=-8;i<=8;i++){
+        const dx=x(i*h),dy=y-69*coeff(i),chosen=i===v;
+        html+='<path d="M'+dx+' '+y+'V'+dy+'" stroke="'+c+'" stroke-opacity="'+(chosen?1:.42)+'" stroke-width="'+(chosen?2.8:1.1)+'"/>';
+        if(!chosen)html+='<circle cx="'+dx+'" cy="'+dy+'" r="2.6" fill="white" stroke="'+c+'" stroke-width="1.5"/>';
+      }
+      html+='<circle cx="'+x(h*v)+'" cy="'+(y-69*coeff(v))+'" r="5.7" fill="'+c+'" stroke="white" stroke-width="1.2"/>';
+      html+='<text x="399" y="'+(y-63)+'" fill="'+c+'" text-anchor="end">k = '+(h*(70+v))+'</text>';
+      for(const t of ticks)html+='<text x="'+x(t)+'" y="'+(y+18)+'">'+t+'</text>';
+    }
+    $('#mode-plot').innerHTML=html+'</g>';
+    $('#mode-offset').textContent=v;
+    $('#mode-share').textContent=p.toFixed(2);
+    $('#mode-amp').textContent=(p*coeff(v)/8).toFixed(6);
+    $('#mode-var').textContent=((p-p*p/32)/769).toFixed(8);
+    $('#mode-read').textContent='偏移分别为 '+v+' 和 '+(3*v)+'。两条波的 y/z 都等于 '+(11*(70+v))+'/769，在同一位置读数。交换空间模后，两个均值均为零。';
+  }
+  $('#mode-v').oninput=$('#mode-p').oninput=jointModes;jointModes();
 
   function integerPacket(){
     const r=Number($('#packet-round').value),m=Number($('#packet-m').value),first=2**r;

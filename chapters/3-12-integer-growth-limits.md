@@ -44,4 +44,4 @@ $$
 
 以上未排除任意非整数商网络，也未排除目标绕数分散到许多不同频率且每个占比都趋零的情形。结果限于本书的模型和预定高度窗，没有给出希尔伯特–波利亚猜想的证明。
 
-[§12.487　主结论](3-12-integer-growth-rule.md#main) · [§11.63　读图](3-11-integer-growth.md#figure) · [§12.497　完整代价](3-12-integer-growth-full.md#main) · [交互路线图](../roadmap.html#research)
+[§12.487　主结论](3-12-integer-growth-rule.md#main) · [§11.63　读图](3-11-integer-growth.md#figure) · [§12.497　完整代价](3-12-integer-growth-full.md#main) · [交互路线图](../roadmap.html#research) · [§12.499　联合返回](3-12-joint-modes-rule.md#main)
