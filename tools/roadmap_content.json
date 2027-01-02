@@ -148,7 +148,8 @@
       {"title": "§11.57　邻波相消后的中心旁瓣", "file": "chapters/3-11-difference-network.md#figure", "kind": "实验"},
       {"title": "§11.58　逐层合并和多组补偿", "file": "chapters/3-11-recursive-lobes.md#figure", "kind": "实验"},
       {"title": "§11.59　同分母复制的两个频段", "file": "chapters/3-11-shared-denominator.md#figure", "kind": "实验"},
-      {"title": "§11.60　逐列分配六个尺度", "file": "chapters/3-11-column-scales.md#figure", "kind": "实验"}
+      {"title": "§11.60　逐列分配六个尺度", "file": "chapters/3-11-column-scales.md#figure", "kind": "实验"},
+      {"title": "§11.61　整组根联合分层", "file": "chapters/3-11-root-strata.md#figure", "kind": "实验"}
     ]
   },
   {
@@ -177,7 +178,11 @@
       {"title": "§12.457　新增质量的线性门槛", "file": "chapters/3-12-column-scales-bound.md#main", "kind": "定理"},
       {"title": "§12.459　旧投影的能量同阶界", "file": "chapters/3-12-column-scales-tail.md#main", "kind": "定理"},
       {"title": "§12.461　独立排入新列的代价", "file": "chapters/3-12-column-scales-leak.md#main", "kind": "反例"},
-      {"title": "§12.462　怎样给整组根分配相位", "file": "chapters/3-12-column-scales-limits.md#next", "kind": "开放"}
+      {"title": "§12.462　怎样给整组根分配相位", "file": "chapters/3-12-column-scales-limits.md#next", "kind": "开放"},
+      {"title": "§12.463　整组根的层数下界", "file": "chapters/3-12-root-strata-rule.md#main", "kind": "定理"},
+      {"title": "§12.465　按筛除重数分配分位层", "file": "chapters/3-12-root-strata-sample.md#main", "kind": "构造"},
+      {"title": "§12.473　任意跨层相关下的完整方差", "file": "chapters/3-12-root-strata-bound.md#main", "kind": "定理"},
+      {"title": "§12.474　逼近连续密度的代价", "file": "chapters/3-12-root-strata-limits.md#main", "kind": "定理"}
     ]
   }
 ]

@@ -27,4 +27,4 @@
 
 重数记录在本组决定了具体的分配次序。循环置换使总条件均值与次序无关，所以负响应的形状还依赖人为选择的相位密度。尚未证明真实素数筛会自然产生这种密度。一般返回的四次根问题及谱与黎曼零点的对应都仍开放。
 
-[§11.60　实验](3-11-column-scales.md#figure) · [§12.448　主结论](3-12-column-scales-rule.md#main) · [§12.457　线性门槛](3-12-column-scales-bound.md#main) · [§12.459　同阶界](3-12-column-scales-tail.md#main) · [路线图](../roadmap.html#research)
+[§11.60　实验](3-11-column-scales.md#figure) · [§12.448　主结论](3-12-column-scales-rule.md#main) · [§12.457　线性门槛](3-12-column-scales-bound.md#main) · [§12.459　同阶界](3-12-column-scales-tail.md#main) · [路线图](../roadmap.html#research) · [§12.463　整组根的联合分层](3-12-root-strata-rule.md#main)

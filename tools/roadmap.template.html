@@ -83,9 +83,22 @@ footer a{margin-right:16px}footer a:hover{text-decoration:underline}
 .experiment{padding:18px 0}.experiment input{width:100%;accent-color:var(--leaf)}.experiment svg{display:block;width:100%;margin-top:12px}
 .experiment output{font:600 25px var(--mono);color:var(--leaf)}
 .exp-tabs{display:flex;gap:5px;padding:4px;margin:0 0 17px;background:#edf1ed;border-radius:8px}
-.exp-tabs button{flex:1;font-size:14px;padding:7px 3px;border-radius:6px}
+.exp-tabs button{flex:1 1 auto;font-size:14px;padding:7px 3px;border-radius:6px}
 .exp-tabs button[aria-pressed="true"]{background:#15594d;color:white}
 .experiment .callout{padding:10px 13px;border-radius:7px;background:var(--light);margin-top:12px;font-size:14px}
+#roots p{font-size:14px;color:var(--sub);margin-top:9px}
+#roots .row{gap:6px;flex-wrap:wrap}#roots .experiment{padding:15px 0}
+#roots input{margin:10px 0 0}#roots output{font-size:20px}
+#roots .reading{margin:15px 0}#roots .reading .minor{font-size:13px;font-variant-numeric:tabular-nums}
+#roots .reading .minor span:first-child{color:var(--leaf)}
+#roots .reading .minor span:last-child{color:var(--rust)}
+#roots .band{display:flex;overflow:hidden;border-radius:4px;background:#edf1ed;height:17px;margin:5px 0}
+#roots .band i:first-child{background:var(--leaf)}#roots .band i:last-child{background:var(--rust)}
+#roots details{font-size:14px;margin-bottom:13px}#roots summary{cursor:pointer;color:var(--leaf)}
+#roots select{padding:3px 7px;margin:9px 0 7px}
+#root-order{display:grid;grid-template-columns:repeat(17,1fr);gap:2px}
+#root-order span{font:600 clamp(10px,1vw,14px) var(--mono);text-align:center;padding:7px 0;border-radius:3px;background:#e5f1eb;color:var(--leaf)}
+#root-order span:nth-child(2n){background:#cde4d9}
 #cascade .experiment{padding:10px 0 15px}#cascade .experiment output{font-size:21px}
 #cascade p{font-size:14px;color:var(--sub);margin-top:8px}#cascade p.note{margin-top:15px}
 #replicas p{font-size:14px;color:var(--sub);margin-top:9px}#replicas .experiment{padding:14px 0}
@@ -96,7 +109,7 @@ footer a{margin-right:16px}footer a:hover{text-decoration:underline}
 #columns .experiment{padding:12px 0}#columns p{font-size:14px;color:var(--sub);margin-top:9px}
 #columns .row{gap:6px;flex-wrap:wrap}#columns select{padding:4px 9px;font-size:14px}
 #columns .gains span{font-size:13px}#columns .gains output{font-size:clamp(13px,1.2vw,17px)}
-@media(max-width:1080px){.exp-tabs{display:grid;grid-template-columns:1fr 1fr}}
+@media(max-width:1080px){.exp-tabs{display:grid;grid-template-columns:1fr 1fr}.exp-tabs button:first-child{grid-column:1/-1}}
 @media(min-width:821px) and (max-width:1024px){#columns .gains{grid-template-columns:1fr}#columns .gains span{display:flex;align-items:center;justify-content:space-between;padding:5px 10px}}
 .gains{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin:13px 0}
 .gains span{padding:10px 4px;background:#fbf2e9;color:#96431e;border-radius:7px;font-size:13px;text-align:center}
@@ -142,7 +155,7 @@ footer a{margin-right:16px}footer a:hover{text-decoration:underline}
 </section>
 <a class="focus" href="#research">
 <svg viewBox="0 0 120 60" aria-hidden="true"><path d="M2 33H118" stroke="#a8d4c0" opacity=".5"/><path d="M7 33v-2m9 2v-6m9 6v-3m9 3V23m9 10V12m9 21V5m16 28V5m9 28V12m9 21V23m9 10v-3m9 3v-6m9 6v-2" stroke="#95d7bf" stroke-width="3" stroke-linecap="round"/><path d="M16 33v3m18-3v5m9-5v10m9-10v16m16-16v16m9-16v10m9-10v5m18-5v3" stroke="#e8bd79" stroke-width="3" stroke-linecap="round"/><circle cx="60" cy="33" r="3.3" stroke="#fcdf9b" stroke-width="2" fill="#173f3e"/></svg>
-<div><small>研究前沿　/　§12.448–462</small><strong>逐列接收不同尺度的波，负相关够用吗？</strong></div><i>↗</i></a>
+<div><small>研究前沿　/　§12.463–474</small><strong>整组根联合分层，波动转移到了哪些角阶？</strong></div><i>↗</i></a>
 <div class="bottom"><span>按问题读</span><a href="#index?q=间隙">素数间隙</a><a href="#index?q=Hénon">Hénon 映射</a><a href="#index?q=重整化">重整化</a><a href="#index?q=四次根">四次根下界</a></div>
 </div>
 <aside class="card detail" aria-live="polite" id="detail"></aside>
@@ -167,11 +180,42 @@ footer a{margin-right:16px}footer a:hover{text-decoration:underline}
 <li><h3>05　把中心旁瓣分给更多列</h3><p>每轮两支波共同消去一个因子。新相位表能让第一阶整个频段的能量趋零，其他空间模却带来新的波动。</p><a data-ref="12.431">§12.431　第一阶 ↗</a><a data-ref="12.434">§12.434　完整谱 ↗</a></li>
 <li><h3>06　给孤立的波找到同频伙伴</h3><p>新周期复用旧分母，三叉平移让原检测区整体衰减。约三倍位置又出现窄峰。即使预先任意调整整表的空间与角度平移，也有完整方差下界。</p><a data-ref="12.437">§12.437　跨层复用 ↗</a><a data-ref="12.443">§12.443　平移下界 ↗</a></li>
 <li><h3>07　让同一次筛除决定各列的尺度</h3><p>按模三、模五的重数分配尺度，能把负交叉项铺成连续频带。固定旧表时，要让完整归一化方差有界，新增质量至少要与 S 同阶。</p><a data-ref="12.452">§12.452　负响应 ↗</a><a data-ref="12.457">§12.457　线性门槛 ↗</a></li>
-<li><h3>08　如何控制新角阶？ <span class="badge" data-kind="开放">开放</span></h3><p>允许连续补偿时，质量 T 可将指定旧投影的最小能量降至 S/T 量级。独立排成真实列会放大非倍数角阶。怎样让整组根彼此协调？</p><a data-ref="12.459">§12.459　同阶界 ↗</a><a data-ref="12.462">§12.462　下一步 ↗</a></li>
+<li><h3>08　把连续补偿排进真实列</h3><p>允许连续补偿时，质量 T 可将指定旧投影的最小能量降至 S/T 量级。逐列独立抽样能逼近旧投影，却放大了新周期独有的非倍数角阶。</p><a data-ref="12.459">§12.459　同阶界 ↗</a><a data-ref="12.461">§12.461　新角阶 ↗</a></li>
+<li><h3>09　让整组根共同分层 <span class="badge" data-kind="定理">下界</span></h3><p>保留旧表，每个指定分母至多接入 d 个同分母后层。若逐块原权重一致有界，完整归一化方差至少为常数乘 S/(1+d²)。原日程满足 d = O(√S)，仍有四次根下界。</p><a data-ref="12.463">§12.463　主结论 ↗</a><a data-ref="12.473">§12.473　方差下界 ↗</a></li>
+<li><h3>10　后层数和旧表能否一起调整？ <span class="badge" data-kind="开放">开放</span></h3><p>怎样改变后层数与旧表规模的关系，才能让更多筛层共同抵消波动，同时控制每块的原权重？</p><a data-ref="12.474">§12.474　下一步 ↗</a></li>
 </ol></section>
 <article class="card">
-<div class="exp-tabs"><button aria-pressed="true" aria-controls="columns">逐列分尺度</button><button aria-pressed="false" aria-controls="replicas">同分母复制</button><button aria-pressed="false" aria-controls="cascade">递归旁瓣</button><button aria-pressed="false" aria-controls="rectangular">中心补偿</button></div>
-<div id="columns">
+<div class="exp-tabs"><button aria-pressed="true" aria-controls="roots">整组根分层</button><button aria-pressed="false" aria-controls="columns">逐列分尺度</button><button aria-pressed="false" aria-controls="replicas">同分母复制</button><button aria-pressed="false" aria-controls="cascade">递归旁瓣</button><button aria-pressed="false" aria-controls="rectangular">中心补偿</button></div>
+<div id="roots">
+<div class="row"><h2>倍数角阶减弱了，波动去了哪里？</h2><span class="badge" data-kind="实验">有限频带</span></div>
+<p>每组 17 个根。锁定时全组共用一次抽样，分层时每个根各取一个分位区间。哪些角阶能和旧波重合？只有 17 的倍数。</p>
+<div class="experiment">
+<div class="row"><label for="root-j">空间指标上限 j = <b id="root-j-value"></b></label><span class="minor">从 j = 1 开始累加</span></div>
+<input type="range" min="1" max="9" value="9" step="1" id="root-j">
+<div class="minor">条长表示累计条件方差除以 BC，满格为 0.020。下方数字为各类角阶占本组总和的比例。</div>
+<div class="reading">
+<div class="row"><b>整组锁定</b><output id="locked-total" for="root-j"></output></div>
+<div class="band" id="locked-band" aria-hidden="true"><i></i><i></i></div>
+<div class="row minor"><span>倍数 <b id="locked-multiple"></b></span><span>非倍数 <b id="locked-other"></b></span></div>
+</div>
+<div class="reading">
+<div class="row"><b>联合分层</b><output id="stratified-total" for="root-j"></output></div>
+<div class="band" id="stratified-band" aria-hidden="true"><i></i><i></i></div>
+<div class="row minor"><span>倍数 <b id="stratified-multiple"></b></span><span>非倍数 <b id="stratified-other"></b></span></div>
+</div>
+<div class="callout" id="root-explain" aria-live="polite"></div>
+</div>
+<details>
+<summary>同一次多重筛除如何分配 17 个根？</summary>
+<p>根从左到右编号 v = 0 至 16。若模 3、模 5 共命中 c 次，就按步长 1+c 轮转分位区间。下图固定起点为 0，数字是区间编号。</p>
+<label for="root-hits">筛除重数 c　</label><select id="root-hits"><option value="0">0 次</option><option value="1">1 次</option><option value="2" selected>2 次</option></select>
+<div id="root-order" aria-live="polite"></div>
+<p>改变步长后，每个区间仍只用一次。上方方差已对全部起点及三种重数按出现频率求平均。</p>
+</details>
+<div class="refs"><a data-ref="11.61">§11.61　有限复算 ↗</a><a data-ref="12.463">§12.463　主结论 ↗</a><a data-ref="12.473">§12.473　完整谱下界 ↗</a></div>
+<p class="note">这里取 240 组，C = 43，B = 240/443760，只统计 4080j ≤ k′ ≤ 1.01 × 4080j 内的加权条件方差。均值模方、旧波及其余频带尚未计入。</p>
+</div>
+<div id="columns" hidden>
 <div class="row"><h2>负相关为何没能压低波动？</h2><span class="badge" data-kind="实验">单列实验</span></div>
 <p>每一格对应一段旧相位。数字表示本轮接收的尺度编号。浅绿、深绿、橙色依次表示未命中筛孔、命中一个、同时命中两个。</p>
 <div class="experiment">
@@ -346,6 +390,53 @@ function indexPage(args){
 }
 function research(){
   $('#main').innerHTML=template('frontier');
+  // examples/root_strata.py compute(): j = 1,...,9, each row split by 17 | k'.
+  const rootData={
+    locked:[
+      [0.012421833011302829,5.84019152410141e-07],
+      [0.0025874271416952525,5.392146111348975e-07],
+      [0.001225015442132008,5.831295755713146e-07],
+      [0.0006459128729020549,5.60893663784042e-07],
+      [0.0004294995963251653,5.646359218964294e-07],
+      [0.0002866714093715618,5.682472766922439e-07],
+      [0.00020447682251313056,5.574813651062926e-07],
+      [0.00016097488255537528,5.714183027342965e-07],
+      [0.0001242592181716211,5.625942112351649e-07]
+    ],
+    stratified:[
+      [0.0007301500251503225,0.009245074227767136],
+      [0.00015223109356423355,0.0023414765623208673],
+      [7.209119032264885e-05,0.0010361864656558179],
+      [3.802875336801977e-05,0.0005853689124114253],
+      [2.5300142105303082e-05,0.00037367087160965955],
+      [1.6897405275550594e-05,0.0002590462381140459],
+      [1.2061555627548567e-05,0.00019078897827151165],
+      [9.503607546068577e-06,0.00014587069618520452],
+      [7.343123072000848e-06,0.00011546286198584039]
+    ]
+  };
+  function roots(){
+    const n=+$('#root-j').value;
+    $('#root-j-value').textContent=n;
+    function reading(mode){
+      const sums=rootData[mode].slice(0,n).reduce(([x,y],[a,b])=>[x+a,y+b],[0,0]);
+      const total=sums[0]+sums[1];
+      $('#'+mode+'-total').textContent=total.toFixed(8);
+      ['multiple','other'].forEach((kind,i)=>{
+        $('#'+mode+'-'+kind).textContent=(100*sums[i]/total).toFixed(3)+'%';
+        $('#'+mode+'-band').children[i].style.width=(100*sums[i]/.020)+'%';
+      });
+      return {total,multiple:sums[0]};
+    }
+    const a=reading('locked'),b=reading('stratified');
+    $('#root-explain').textContent='分层后，倍数角阶的方差只剩原来的 '+(100*b.multiple/a.multiple).toFixed(2)+'%。非倍数角阶承担了大部分波动，所选频带的总方差下降 '+(100*(1-b.total/a.total)).toFixed(2)+'%。';
+  }
+  function rootOrder(){
+    const step=1+Number($('#root-hits').value);
+    $('#root-order').innerHTML=Array.from({length:17},(_,v)=>'<span>'+(step*v%17)+'</span>').join(' ');
+  }
+  $('#root-j').oninput=roots;roots();
+  $('#root-hits').onchange=rootOrder;rootOrder();
   function render(){
     const j=+$('#coverage').value,w=j/8;
     $('#fraction').textContent=['','1/8','1/4','3/8','1/2','5/8','3/4','7/8','1'][j];

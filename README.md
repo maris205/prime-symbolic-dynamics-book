@@ -3,7 +3,7 @@
 **从筛词的算术结构到自治与非自治动力系统，再到谱分析**  
 中文数学专著 · 三篇十二章 · 初稿于 2026 年 11 月 25 日，本版更新于 2027 年 1 月 2 日
 
-**[打开全书路线图](roadmap.html)**　选择章节查看问题和结论，按节号或关键词查正文。研究前沿页可切换逐列分尺度、同分母复制、递归旁瓣和中心补偿四项实验。在本地用浏览器打开书库根目录的 <code>roadmap.html</code>，无需启动服务。页脚可切换同目录正文和 GitHub 排版。GitHub 仓库里的 HTML 链接显示源文件，下载后打开即可交互。
+**[打开全书路线图](roadmap.html)**　选择章节查看问题和结论，按节号或关键词查正文。研究前沿页可切换整组根分层、逐列分尺度、同分母复制、递归旁瓣和中心补偿五项实验。在本地用浏览器打开书库根目录的 <code>roadmap.html</code>，无需启动服务。页脚可切换同目录正文和 GitHub 排版。GitHub 仓库里的 HTML 链接显示源文件，下载后打开即可交互。
 
 更新大纲或章节后运行 <code>python tools/build_roadmap.py</code> 重建，追加 <code>--check</code> 可核对现有页面。脚本按篇章编号扫描正文，章节导读单独维护在 [roadmap_content.json](tools/roadmap_content.json)。
 
@@ -118,6 +118,8 @@
 **给孤立的空间模找到同频伙伴，能突破四次根吗？** 新增筛孔扩大周期后，按相同比例提高角阶、降低绕数，可以保留两个频率。三叉平移能压低原来整片检测区，约三倍位置又出现窄峰。任意预定的整表平移仍受下界约束。若允许逐列改写相位，保持旧表时仅让完整归一化方差有界，新增接收质量就至少要按 $\log S$ 增长。[图 11.59.1](chapters/3-11-shared-denominator.md#figure) · [跨层复用](chapters/3-12-shared-denominator-rule.md#main) · [平移下界](chapters/3-12-shared-denominator-fejer.md#main) · [新增质量](chapters/3-12-shared-denominator-cost.md#main) · [下一步](chapters/3-12-shared-denominator-limits.md#main)
 
 **达到对数级新增质量后，逐列返回能突破四次根吗？** 同一批模三、模五的筛除记录能给不同列安排不同的接收尺度，并在一段角阶上产生负相关。保留旧表时，完整归一化方差要有界，新增质量至少要与 $S$ 同阶。只测原有的一段斜率，允许连续分配质量 $T$，则最小剩余能量与 $S/T$ 同阶。独立排入真实列会放大新增角阶。[图 11.60.1](chapters/3-11-column-scales.md#figure) · [逐列返回](chapters/3-12-column-scales-rule.md#main) · [线性门槛](chapters/3-12-column-scales-bound.md#main) · [同阶界](chapters/3-12-column-scales-tail.md#main) · [新增角阶](chapters/3-12-column-scales-leak.md#main) · [下一步](chapters/3-12-column-scales-limits.md#main)
+
+**让一整组根联合分层，能把新角阶也消掉吗？** 模三和模五的重数可给每个根分配不同分位层。旧锥能量可降到 $O(1/S)$，但这套直接抽样的原权重无界。若要求逐块原权重有界，在保留旧表、每个指定分母最多接入 $d$ 个同分母后层的模型中，即使所有根和后层任意相关，完整归一化方差仍有 $V_*\gg S/(1+d^2)$。原日程 $d=O(\sqrt S)$ 下不能突破四次根。[图 11.61.1](chapters/3-11-root-strata.md#figure) · [定理](chapters/3-12-root-strata-rule.md#main) · [分位层分配](chapters/3-12-root-strata-sample.md#main) · [原权重](chapters/3-12-root-strata-kernel.md#main) · [完整谱下界](chapters/3-12-root-strata-bound.md#main) · [角带密度与下一步](chapters/3-12-root-strata-limits.md#main)
 
 **先读[全书主线与核心假设](framework.md)。** 其中用同一个模 30 的例子串起筛词、层间更新和谱读数，并列出把模型用于真实素数所需的额外估计。各章内容、原论文出处和图表另有索引。[全书大纲](outline.md) · [原论文对照](source-audit.md) · [图录与绘图代码](figures/README.md)
 

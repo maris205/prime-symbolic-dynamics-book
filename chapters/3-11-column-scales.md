@@ -87,4 +87,4 @@ python -B figures/henon-column-scales.py
 
 [另一项核验](../examples/column_cone.py)展开[确定性末位多项式](3-12-column-scales-deterministic.md#main)，再在 $512\times512$ 周期网格上模拟[连续补偿](3-12-column-scales-relax.md#kernels)的一个角度层。有限网格用分段线性截顶和逐角度最大值补足非负性，选 $C=43$、$a=86$、$T=2,4,8$。三组新增密度均非负，在 2,489 个锥内指标上，合并读数与预期乘子公式的最大绝对差小于 $10^{-11}$。该网格只检验符号和支撑关系，不验证质量的渐近常数或物理块预算。
 
-[§11.59　同分母复制](3-11-shared-denominator.md#figure) · [§12.452　响应公式](3-12-column-scales-response.md#main) · [§12.459　旧锥同阶界](3-12-column-scales-tail.md#main) · [§12.461　独立排列表的代价](3-12-column-scales-leak.md#main)
+[§11.59　同分母复制](3-11-shared-denominator.md#figure) · [§12.452　响应公式](3-12-column-scales-response.md#main) · [§12.459　旧锥同阶界](3-12-column-scales-tail.md#main) · [§12.461　独立排列表的代价](3-12-column-scales-leak.md#main) · [§11.61　整组根分层](3-11-root-strata.md#figure)

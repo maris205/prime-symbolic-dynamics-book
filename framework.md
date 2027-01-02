@@ -214,4 +214,6 @@ $$
 
 在同一旧表上，沿整数斜率叠加正核给出更强的 $V_*\gg S/(1+\mathcal M_{\rm add})$。固定旧表且新增质量为对数量级时，逐列响应可在连续角阶产生负交叉项，完整方差仍发散。在指定旧投影锥上，若允许连续正测度，则 $2\le T\le S^2$ 时最小能量 $\asymp S/T$。独立列可近似锥内读数，但新增非倍数角阶使原权重失控。[条件交叉项](chapters/3-12-column-scales-response.md#main) · [正核](chapters/3-12-column-scales-kernel.md#main) · [线性门槛](chapters/3-12-column-scales-bound.md#main) · [同阶界](chapters/3-12-column-scales-tail.md#main) · [排列表的限制](chapters/3-12-column-scales-leak.md#main)
 
+整组根提升到最长前缀后可同时读取倍数阶和非倍数阶。用两次角带分层与逐块原权重，保留固定比例的旧原子，使至多 $d$ 个同分母后层能接近它们的总质量按全组平均只有 $O(1+d^2)$。在固定旧表和本组的同分母日程下有 $V_*\gg S/(1+d^2)$，允许根、包及层之间任意相关。[频率合并](chapters/3-12-root-strata-lift.md#main) · [角带覆盖](chapters/3-12-root-strata-cover.md#main) · [零角阶](chapters/3-12-root-strata-axis.md#main) · [按层合计](chapters/3-12-root-strata-test.md#main) · [四次根下界](chapters/3-12-root-strata-bound.md#main) · [范围](chapters/3-12-root-strata-limits.md#main)
+
 原生成元和上述几种离散模型都未给出希尔伯特–波利亚所需的谱。仍待解决的是整轮平均差 $D_z$ 的精确渐近、临界分布的精确维数，以及自然素数窗中同一间距在奇偶序号之间的抵消强度。[两状态历史权重](chapters/3-12-henon-history.md#repeats)在 $p^2,p^3,pq$ 三处均未能给出正确的欧拉系数。仍需说明哪一种返回机制能产生这些系数。最终要独立构造自伴算子及其定义域，并证明谱与全部非平凡零点经 $\rho\mapsto(\rho-\tfrac12)/i$ 变换后的数值和重数相符。

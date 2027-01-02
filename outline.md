@@ -258,6 +258,8 @@
 
 第 11.60 节用十五格重数分配六个尺度，比较负交叉项、均值和平均模方。[图 11.60.1](chapters/3-11-column-scales.md#figure) · [复算](chapters/3-11-column-scales.md#run)
 
+第 11.61 节比较整包锁根和分层抽样在倍数阶与非倍数阶的条件方差。[图 11.61.1](chapters/3-11-root-strata.md#figure) · [复算](chapters/3-11-root-strata.md#run)
+
 ### 第 12 章　谱的可辨识性与长期问题
 
 固定要恢复的读数，在允许的窗口中检验它是否由所选谱观测唯一决定。第十章的一对同谱窗口给出反例，带平移的矩阵元则恢复指定的两点计数。从有限层走向长期增长率需要指定时钟和归一化。自然筛的长期谱与素数误差项的联系仍属开放问题。[第十二章正文](chapters/3-12-spectral-identifiability.md)
@@ -533,6 +535,12 @@
 第 12.455–12.457 节对任意逐列响应给出线性质量门槛。[斜率正核](chapters/3-12-column-scales-kernel.md#main) · [整倍数行](chapters/3-12-column-scales-remove.md#main) · [完整谱下界](chapters/3-12-column-scales-bound.md#main)
 
 第 12.458–12.462 节求解旧投影的正测度放松问题，并把补偿放到新筛孔上。[连续密度](chapters/3-12-column-scales-relax.md#main) · [最小能量](chapters/3-12-column-scales-tail.md#main) · [独立排入真实列](chapters/3-12-column-scales-round.md#main) · [非倍数角阶](chapters/3-12-column-scales-leak.md#main) · [待解问题](chapters/3-12-column-scales-limits.md#main)
+
+第 12.463–12.467 节由共同筛除记录给整组根分配分位层，比较包内与跨包相关。[主定理](chapters/3-12-root-strata-rule.md#main) · [所有根的共同周期](chapters/3-12-root-strata-lift.md#main) · [分层精度](chapters/3-12-root-strata-sample.md#main) · [非倍数阶](chapters/3-12-root-strata-leak.md#main) · [独立包簇](chapters/3-12-root-strata-cluster.md#main)
+
+第 12.468–12.471 节由逐块原权重估计能够接近旧角的新增质量，允许任意活动列掩码。[双正核](chapters/3-12-root-strata-kernel.md#main) · [粗带覆盖](chapters/3-12-root-strata-cover.md#main) · [空间轴](chapters/3-12-root-strata-axis.md#main) · [细带分层](chapters/3-12-root-strata-split.md#main)
+
+第 12.472–12.474 节保留旧表，允许最多 $d$ 个同分母后层，证明 $V_*\gg S/(1+d^2)$。[联合删带](chapters/3-12-root-strata-test.md#main) · [完整谱与新增角阶](chapters/3-12-root-strata-bound.md#main) · [逼近连续密度的代价](chapters/3-12-root-strata-limits.md#main)
 
 ## 核心命题之间的依赖
 
