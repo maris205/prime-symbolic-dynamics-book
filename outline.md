@@ -256,6 +256,8 @@
 
 第 11.59 节比较三叉平移的两个频段，核验根组、平移重数和三角权和。[图 11.59.1](chapters/3-11-shared-denominator.md#figure) · [复算](chapters/3-11-shared-denominator.md#run)
 
+第 11.60 节用十五格重数分配六个尺度，比较负交叉项、均值和平均模方。[图 11.60.1](chapters/3-11-column-scales.md#figure) · [复算](chapters/3-11-column-scales.md#run)
+
 ### 第 12 章　谱的可辨识性与长期问题
 
 固定要恢复的读数，在允许的窗口中检验它是否由所选谱观测唯一决定。第十章的一对同谱窗口给出反例，带平移的矩阵元则恢复指定的两点计数。从有限层走向长期增长率需要指定时钟和归一化。自然筛的长期谱与素数误差项的联系仍属开放问题。[第十二章正文](chapters/3-12-spectral-identifiability.md)
@@ -523,6 +525,14 @@
 第 12.441–12.444 节研究旧检测区的衰减和其他频带的代价。[三叉平移](chapters/3-12-shared-denominator-recursion.md#main) · [逐点方差](chapters/3-12-shared-denominator-cone.md#main) · [任意平移的限制](chapters/3-12-shared-denominator-fejer.md#main) · [三倍位置的窄峰](chapters/3-12-shared-denominator-total.md#main)
 
 第 12.445–12.447 节允许逐列响应，给出新增接收质量的必要下界。[正测度](chapters/3-12-shared-denominator-mass.md#main) · [多尺度检验](chapters/3-12-shared-denominator-cost.md#main) · [份数和后续问题](chapters/3-12-shared-denominator-limits.md#main)
+
+第 12.448–12.451 节由同一份筛除记录分配尺度，并在保持原权重的同时保护第一阶。[主结论](chapters/3-12-column-scales-rule.md#main) · [分配规则](chapters/3-12-column-scales-grid.md#main) · [逐格预算](chapters/3-12-column-scales-budget.md#main) · [配对保护](chapters/3-12-column-scales-first.md#main)
+
+第 12.452–12.454 节把负交叉项、随机平移的代价和确定性的振幅压低分开。[连续和二进覆盖](chapters/3-12-column-scales-response.md#main) · [低阶回升](chapters/3-12-column-scales-variance.md#main) · [多个区间](chapters/3-12-column-scales-deterministic.md#main)
+
+第 12.455–12.457 节对任意逐列响应给出线性质量门槛。[斜率正核](chapters/3-12-column-scales-kernel.md#main) · [整倍数行](chapters/3-12-column-scales-remove.md#main) · [完整谱下界](chapters/3-12-column-scales-bound.md#main)
+
+第 12.458–12.462 节求解旧投影的正测度放松问题，并把补偿放到新筛孔上。[连续密度](chapters/3-12-column-scales-relax.md#main) · [最小能量](chapters/3-12-column-scales-tail.md#main) · [独立排入真实列](chapters/3-12-column-scales-round.md#main) · [非倍数角阶](chapters/3-12-column-scales-leak.md#main) · [待解问题](chapters/3-12-column-scales-limits.md#main)
 
 ## 核心命题之间的依赖
 

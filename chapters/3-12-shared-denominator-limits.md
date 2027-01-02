@@ -35,3 +35,5 @@ $$
 [数值图](3-11-shared-denominator.md#figure)和[程序](../examples/shared_denominator.py)检验有限乘子。[Lean](../lean/SharedDenominator.lean)核验整数命中与三叉系数。预算、抽样下界、正核与完整方差均为书面推导。
 
 [§12.437　主结论](3-12-shared-denominator-rule.md#main) · [§12.443　任意平移](3-12-shared-denominator-fejer.md#main) · [§12.446　逐列响应](3-12-shared-denominator-cost.md#main) · [全书路线图](../roadmap.html#research)
+
+[§12.448　逐列选择接收尺度](3-12-column-scales-rule.md#main) · [§12.457　从对数门槛到线性门槛](3-12-column-scales-bound.md#main)

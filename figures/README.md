@@ -135,6 +135,8 @@
 
 第 11.59 节比较同分母复制在目标段与低频段的振幅倍率，核对三角权和。用 <code>python figures/henon-shared-denominator.py</code> 生成。[图 11.59.1](henon-shared-denominator.png) · [读图与复算](../chapters/3-11-shared-denominator.md#run)
 
+第 11.60 节画出逐列的筛除重数和两种中心排法的条件交叉项。用 <code>python figures/henon-column-scales.py</code> 生成。[图 11.60.1](henon-column-scales.png) · [读图与复算](../chapters/3-11-column-scales.md#run)
+
 在书稿根目录运行以下命令可生成两张中文图。脚本使用 Python 3、NumPy、Matplotlib，图 8 的程序会输出实际计数。重算图 9 的原始 notebook 还使用 SciPy。八份 notebook 保留归档的输入、输出及内核元数据，可直接在书稿目录中打开。
 
 ~~~sh

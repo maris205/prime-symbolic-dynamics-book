@@ -212,4 +212,6 @@ $$
 
 若保留分母 $C$，变换 $(G,q,k,j)\mapsto(PG,q/P,Pk,j)$ 使 $kq$ 和 $kj/G$ 同时不变。整表平移的响应在原波上乘 $\sum_d e(k\beta_d-j\tau_d)$。原检测区可以整体衰减，但同时考察一段斜率就有 $V_*\gg S$。任意逐列响应在保留本组旧表时还满足 $\mathcal M_{\rm add}\ge c\log(S/V_*)-C_0$，其中一列服务多个分母时按分母计重。[逐块原权重](chapters/3-12-shared-denominator-budget.md#main) · [合并公式](chapters/3-12-shared-denominator-spectrum.md#main) · [平移下界](chapters/3-12-shared-denominator-fejer.md#main) · [质量定义](chapters/3-12-shared-denominator-mass.md#main) · [多尺度下界](chapters/3-12-shared-denominator-cost.md#main)
 
+在同一旧表上，沿整数斜率叠加正核给出更强的 $V_*\gg S/(1+\mathcal M_{\rm add})$。固定旧表且新增质量为对数量级时，逐列响应可在连续角阶产生负交叉项，完整方差仍发散。在指定旧投影锥上，若允许连续正测度，则 $2\le T\le S^2$ 时最小能量 $\asymp S/T$。独立列可近似锥内读数，但新增非倍数角阶使原权重失控。[条件交叉项](chapters/3-12-column-scales-response.md#main) · [正核](chapters/3-12-column-scales-kernel.md#main) · [线性门槛](chapters/3-12-column-scales-bound.md#main) · [同阶界](chapters/3-12-column-scales-tail.md#main) · [排列表的限制](chapters/3-12-column-scales-leak.md#main)
+
 原生成元和上述几种离散模型都未给出希尔伯特–波利亚所需的谱。仍待解决的是整轮平均差 $D_z$ 的精确渐近、临界分布的精确维数，以及自然素数窗中同一间距在奇偶序号之间的抵消强度。[两状态历史权重](chapters/3-12-henon-history.md#repeats)在 $p^2,p^3,pq$ 三处均未能给出正确的欧拉系数。仍需说明哪一种返回机制能产生这些系数。最终要独立构造自伴算子及其定义域，并证明谱与全部非平凡零点经 $\rho\mapsto(\rho-\tfrac12)/i$ 变换后的数值和重数相符。

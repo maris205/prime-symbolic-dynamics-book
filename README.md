@@ -3,7 +3,7 @@
 **从筛词的算术结构到自治与非自治动力系统，再到谱分析**  
 中文数学专著 · 三篇十二章 · 初稿于 2026 年 11 月 25 日，本版更新于 2027 年 1 月 2 日
 
-**[打开全书路线图](roadmap.html)**　选择章节查看问题和结论，按节号或关键词查正文。研究前沿页可调节跨层复制轮数，对照不同频带的振幅变化，也可切换到递归旁瓣和中心补偿实验。在本地用浏览器打开书库根目录的 <code>roadmap.html</code>，无需启动服务。页脚可切换同目录正文和 GitHub 排版。GitHub 仓库里的 HTML 链接显示源文件，下载后打开即可交互。
+**[打开全书路线图](roadmap.html)**　选择章节查看问题和结论，按节号或关键词查正文。研究前沿页可切换逐列分尺度、同分母复制、递归旁瓣和中心补偿四项实验。在本地用浏览器打开书库根目录的 <code>roadmap.html</code>，无需启动服务。页脚可切换同目录正文和 GitHub 排版。GitHub 仓库里的 HTML 链接显示源文件，下载后打开即可交互。
 
 更新大纲或章节后运行 <code>python tools/build_roadmap.py</code> 重建，追加 <code>--check</code> 可核对现有页面。脚本按篇章编号扫描正文，章节导读单独维护在 [roadmap_content.json](tools/roadmap_content.json)。
 
@@ -116,6 +116,8 @@
 **中心两侧的波能递归消掉吗？** 让更多列共同参与，重新设计整数端的相位密度。每次用两支波消去一个因子，含中心的单组理想能量剩下 $2/3$。在真实返回中，第一阶整个固定频段的能量可以趋零。新的代价来自其他空间模。在这组分母和块内抽样律下，即使不同物理块任意相关，也不能突破四次根。[图 11.58.1](chapters/3-11-recursive-lobes.md#figure) · [递归构造](chapters/3-12-recursive-lobes-rule.md#main) · [完整谱权衡](chapters/3-12-recursive-lobes-trade.md#main) · [新接收端的必要条件](chapters/3-12-recursive-lobes-limits.md#next)
 
 **给孤立的空间模找到同频伙伴，能突破四次根吗？** 新增筛孔扩大周期后，按相同比例提高角阶、降低绕数，可以保留两个频率。三叉平移能压低原来整片检测区，约三倍位置又出现窄峰。任意预定的整表平移仍受下界约束。若允许逐列改写相位，保持旧表时仅让完整归一化方差有界，新增接收质量就至少要按 $\log S$ 增长。[图 11.59.1](chapters/3-11-shared-denominator.md#figure) · [跨层复用](chapters/3-12-shared-denominator-rule.md#main) · [平移下界](chapters/3-12-shared-denominator-fejer.md#main) · [新增质量](chapters/3-12-shared-denominator-cost.md#main) · [下一步](chapters/3-12-shared-denominator-limits.md#main)
+
+**达到对数级新增质量后，逐列返回能突破四次根吗？** 同一批模三、模五的筛除记录能给不同列安排不同的接收尺度，并在一段角阶上产生负相关。保留旧表时，完整归一化方差要有界，新增质量至少要与 $S$ 同阶。只测原有的一段斜率，允许连续分配质量 $T$，则最小剩余能量与 $S/T$ 同阶。独立排入真实列会放大新增角阶。[图 11.60.1](chapters/3-11-column-scales.md#figure) · [逐列返回](chapters/3-12-column-scales-rule.md#main) · [线性门槛](chapters/3-12-column-scales-bound.md#main) · [同阶界](chapters/3-12-column-scales-tail.md#main) · [新增角阶](chapters/3-12-column-scales-leak.md#main) · [下一步](chapters/3-12-column-scales-limits.md#main)
 
 **先读[全书主线与核心假设](framework.md)。** 其中用同一个模 30 的例子串起筛词、层间更新和谱读数，并列出把模型用于真实素数所需的额外估计。各章内容、原论文出处和图表另有索引。[全书大纲](outline.md) · [原论文对照](source-audit.md) · [图录与绘图代码](figures/README.md)
 

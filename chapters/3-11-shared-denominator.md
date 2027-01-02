@@ -95,3 +95,5 @@ python -B figures/henon-shared-denominator.py
 另用[小表核验](../examples/shared_columns.py)检查实际占列带来的差异。取 $G=151$，$P=35$，两组原活动列分别占 17、13 列。按[欠额舍入](3-12-shared-denominator-grid.md#columns)排入扩展表，选 $\lambda=13$。在 32 组匹配读数上，[半格乘子](3-12-shared-denominator-spectrum.md#main)与逐列重复的直接求和相符。搬到均匀掩码后，相对中间表的最大绝对误差约为 $0.02294033$，各项满足按位移给出的三角不等式。脚本另在四分之一圈网格上用整数核对八条斜率的[双变量正核恒等式](3-12-shared-denominator-fejer.md#main)，并以 $\lambda=q/q'=10/3$ 测试[有理折回](3-12-shared-denominator-mass.md#measure)，216 对指标中恰有 12 对保留。这里后一个 $\lambda$ 表示绕数比。有限核对不替代渐近估计。
 
 [§11.58　中心旁瓣](3-11-recursive-lobes.md#figure) · [§12.440　实际列误差](3-12-shared-denominator-spectrum.md#main) · [§12.444　完整方差](3-12-shared-denominator-total.md#main) · [§12.446　新增列质量](3-12-shared-denominator-cost.md#main)
+
+[§11.60　按筛除重数分配尺度](3-11-column-scales.md#figure)

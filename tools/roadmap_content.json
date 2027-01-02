@@ -147,7 +147,8 @@
       {"title": "§11.56　八个分母的两点筛选", "file": "chapters/3-11-actual-frequency.md#data", "kind": "实验"},
       {"title": "§11.57　邻波相消后的中心旁瓣", "file": "chapters/3-11-difference-network.md#figure", "kind": "实验"},
       {"title": "§11.58　逐层合并和多组补偿", "file": "chapters/3-11-recursive-lobes.md#figure", "kind": "实验"},
-      {"title": "§11.59　同分母复制的两个频段", "file": "chapters/3-11-shared-denominator.md#figure", "kind": "实验"}
+      {"title": "§11.59　同分母复制的两个频段", "file": "chapters/3-11-shared-denominator.md#figure", "kind": "实验"},
+      {"title": "§11.60　逐列分配六个尺度", "file": "chapters/3-11-column-scales.md#figure", "kind": "实验"}
     ]
   },
   {
@@ -172,7 +173,11 @@
       {"title": "§12.437　跨层复用同一分母", "file": "chapters/3-12-shared-denominator-rule.md#main", "kind": "构造"},
       {"title": "§12.443　平移复制的下界", "file": "chapters/3-12-shared-denominator-fejer.md#main", "kind": "定理"},
       {"title": "§12.446　逐列响应的质量代价", "file": "chapters/3-12-shared-denominator-cost.md#main", "kind": "定理"},
-      {"title": "§12.447　按尺度逐列重排", "file": "chapters/3-12-shared-denominator-limits.md#next", "kind": "开放"}
+      {"title": "§12.448　逐列分尺度的返回", "file": "chapters/3-12-column-scales-rule.md#main", "kind": "构造"},
+      {"title": "§12.457　新增质量的线性门槛", "file": "chapters/3-12-column-scales-bound.md#main", "kind": "定理"},
+      {"title": "§12.459　旧投影的能量同阶界", "file": "chapters/3-12-column-scales-tail.md#main", "kind": "定理"},
+      {"title": "§12.461　独立排入新列的代价", "file": "chapters/3-12-column-scales-leak.md#main", "kind": "反例"},
+      {"title": "§12.462　怎样给整组根分配相位", "file": "chapters/3-12-column-scales-limits.md#next", "kind": "开放"}
     ]
   }
 ]

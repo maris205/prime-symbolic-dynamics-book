@@ -90,6 +90,14 @@ footer a{margin-right:16px}footer a:hover{text-decoration:underline}
 #cascade p{font-size:14px;color:var(--sub);margin-top:8px}#cascade p.note{margin-top:15px}
 #replicas p{font-size:14px;color:var(--sub);margin-top:9px}#replicas .experiment{padding:14px 0}
 #replicas .row{gap:8px;flex-wrap:wrap}#replicas .row output{font-size:21px}
+#assignments{display:grid;grid-template-columns:repeat(15,1fr);gap:3px;margin:10px 0 7px}
+#assignments span{text-align:center;background:#e1ede6;color:#174c43;border-radius:3px;padding:6px 0;font:600 14px var(--mono)}
+#assignments [data-c="1"]{background:#287467;color:white}#assignments [data-c="2"]{background:#ae4e24;color:white}
+#columns .experiment{padding:12px 0}#columns p{font-size:14px;color:var(--sub);margin-top:9px}
+#columns .row{gap:6px;flex-wrap:wrap}#columns select{padding:4px 9px;font-size:14px}
+#columns .gains span{font-size:13px}#columns .gains output{font-size:clamp(13px,1.2vw,17px)}
+@media(max-width:1080px){.exp-tabs{display:grid;grid-template-columns:1fr 1fr}}
+@media(min-width:821px) and (max-width:1024px){#columns .gains{grid-template-columns:1fr}#columns .gains span{display:flex;align-items:center;justify-content:space-between;padding:5px 10px}}
 .gains{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin:13px 0}
 .gains span{padding:10px 4px;background:#fbf2e9;color:#96431e;border-radius:7px;font-size:13px;text-align:center}
 .gains span:first-child{background:#eaf3ed;color:#165f53}
@@ -134,7 +142,7 @@ footer a{margin-right:16px}footer a:hover{text-decoration:underline}
 </section>
 <a class="focus" href="#research">
 <svg viewBox="0 0 120 60" aria-hidden="true"><path d="M2 33H118" stroke="#a8d4c0" opacity=".5"/><path d="M7 33v-2m9 2v-6m9 6v-3m9 3V23m9 10V12m9 21V5m16 28V5m9 28V12m9 21V23m9 10v-3m9 3v-6m9 6v-2" stroke="#95d7bf" stroke-width="3" stroke-linecap="round"/><path d="M16 33v3m18-3v5m9-5v10m9-10v16m16-16v16m9-16v10m9-10v5m18-5v3" stroke="#e8bd79" stroke-width="3" stroke-linecap="round"/><circle cx="60" cy="33" r="3.3" stroke="#fcdf9b" stroke-width="2" fill="#173f3e"/></svg>
-<div><small>研究前沿　/　§12.437–447</small><strong>孤立的波有了同频伙伴，能量去哪了？</strong></div><i>↗</i></a>
+<div><small>研究前沿　/　§12.448–462</small><strong>逐列接收不同尺度的波，负相关够用吗？</strong></div><i>↗</i></a>
 <div class="bottom"><span>按问题读</span><a href="#index?q=间隙">素数间隙</a><a href="#index?q=Hénon">Hénon 映射</a><a href="#index?q=重整化">重整化</a><a href="#index?q=四次根">四次根下界</a></div>
 </div>
 <aside class="card detail" aria-live="polite" id="detail"></aside>
@@ -158,11 +166,31 @@ footer a{margin-right:16px}footer a:hover{text-decoration:underline}
 <li><h3>04　让同一批筛层接收邻波与中心</h3><p>三条实际偏移可以满足 8 + 18 = 26。新构造同时抵消配对邻波和第一中心，剩余旁瓣使完整归一化方差反而增大。</p><a data-ref="12.413">§12.413　联合补偿 ↗</a><a data-ref="12.420">§12.420　完整方差 ↗</a></li>
 <li><h3>05　把中心旁瓣分给更多列</h3><p>每轮两支波共同消去一个因子。新相位表能让第一阶整个频段的能量趋零，其他空间模却带来新的波动。</p><a data-ref="12.431">§12.431　第一阶 ↗</a><a data-ref="12.434">§12.434　完整谱 ↗</a></li>
 <li><h3>06　给孤立的波找到同频伙伴</h3><p>新周期复用旧分母，三叉平移让原检测区整体衰减。约三倍位置又出现窄峰。即使预先任意调整整表的空间与角度平移，也有完整方差下界。</p><a data-ref="12.437">§12.437　跨层复用 ↗</a><a data-ref="12.443">§12.443　平移下界 ↗</a></li>
-<li><h3>07　逐列响应能否突破四次根？ <span class="badge" data-kind="开放">开放</span></h3><p>保留旧表时，要让完整归一化方差有界，新增接收质量至少要按 log S 增长。达到这个量级后能否逐尺度反相？谱与黎曼零点的对应也仍待建立。</p><a data-ref="12.446">§12.446　质量代价 ↗</a><a data-ref="12.447">§12.447　开放问题 ↗</a></li>
+<li><h3>07　让同一次筛除决定各列的尺度</h3><p>按模三、模五的重数分配尺度，能把负交叉项铺成连续频带。固定旧表时，要让完整归一化方差有界，新增质量至少要与 S 同阶。</p><a data-ref="12.452">§12.452　负响应 ↗</a><a data-ref="12.457">§12.457　线性门槛 ↗</a></li>
+<li><h3>08　如何控制新角阶？ <span class="badge" data-kind="开放">开放</span></h3><p>允许连续补偿时，质量 T 可将指定旧投影的最小能量降至 S/T 量级。独立排成真实列会放大非倍数角阶。怎样让整组根彼此协调？</p><a data-ref="12.459">§12.459　同阶界 ↗</a><a data-ref="12.462">§12.462　下一步 ↗</a></li>
 </ol></section>
 <article class="card">
-<div class="exp-tabs"><button aria-pressed="true" aria-controls="replicas">同分母复制</button><button aria-pressed="false" aria-controls="cascade">递归旁瓣</button><button aria-pressed="false" aria-controls="rectangular">中心补偿</button></div>
-<div id="replicas">
+<div class="exp-tabs"><button aria-pressed="true" aria-controls="columns">逐列分尺度</button><button aria-pressed="false" aria-controls="replicas">同分母复制</button><button aria-pressed="false" aria-controls="cascade">递归旁瓣</button><button aria-pressed="false" aria-controls="rectangular">中心补偿</button></div>
+<div id="columns">
+<div class="row"><h2>负相关为何没能压低波动？</h2><span class="badge" data-kind="实验">单列实验</span></div>
+<p>每一格对应一段旧相位。数字表示本轮接收的尺度编号。浅绿、深绿、橙色依次表示未命中筛孔、命中一个、同时命中两个。</p>
+<div class="experiment">
+<div class="row"><label for="pair-index">层对 h = <b id="pair-label"></b></label><span class="minor">模 3 与模 5 · 同一份记录</span></div>
+<input type="range" id="pair-index" min="0" max="5" value="0" step="1">
+<div id="assignments" aria-live="polite"></div>
+<div class="minor">各格的读取顺序不同，读完六轮后都涵盖同样的六个尺度。</div>
+</div>
+<div class="experiment">
+<div class="row"><label for="column-k">角阶 k = <b id="column-k-label"></b></label><select id="center-mode" aria-label="接收中心的排法"><option value="consecutive">等距中心</option><option value="dyadic">倍增中心</option></select></div>
+<input id="column-k" type="range" min="16" max="256" step="1" value="64">
+<svg viewBox="0 0 460 164" id="column-plot" role="img" aria-label="六轮合计的条件交叉项随角阶的变化"></svg>
+<div class="minor">横轴为角阶 k，纵轴为六轮合计的条件交叉项 H。只画出前 256 阶中的一段。</div>
+<div class="gains" aria-live="polite"><span>交叉项 H<output id="column-H"></output></span><span>均值的模<output id="column-mean"></output></span><span>平均模方<output id="column-square"></output></span></div>
+<div class="callout" id="column-explain"></div></div>
+<div class="refs"><a data-ref="11.60">§11.60　复算 ↗</a><a data-ref="12.453">§12.453　完整代价 ↗</a><a data-ref="12.461">§12.461　新角阶 ↗</a></div>
+<p class="note">取 S = 64，角阶间距为 32，旧读数为 1。层对之间独立抽取平移。这里的平均模方只计算单列，完整计数方差还要合并不同列和其他频率。</p>
+</div>
+<div id="replicas" hidden>
 <div class="row"><h2>同一轮平移，哪些波会变大？</h2><span class="badge" data-kind="实验">振幅倍率</span></div>
 <p>每轮保留原件，再加两份不同平移的副本。周期和角阶一起增长，绕数等比例减小，两种频率都保留。拖动轮数，比较同一组平移在不同位置的读数。</p>
 <div class="experiment">
@@ -335,6 +363,45 @@ function research(){
     $('#lobes').innerHTML='<g font-size="12" fill="#4d6361" font-family="Consolas,monospace">'+html+'</g><text fill="#4d6361" x="250" y="229" font-size="12" text-anchor="middle">偏移 d</text>';
     $('#sum').textContent='图中 24 个非零偏移合计 '+sum.toFixed(4)+'，更远处合计 '+Math.max(0,1/w-1-sum).toFixed(4)+'。';
   }
+  function columns(){
+    const h=+$('#pair-index').value, k=+$('#column-k').value, dy=$('#center-mode').value==='dyadic';
+    $('#pair-label').textContent=h;
+    $('#column-k-label').textContent=k;
+    const classes=Array.from({length:15},(_,l)=>{
+      const v=2*(65536+l)+7;
+      return Number(v%3===0)+Number(v%5===0);
+    });
+    $('#assignments').innerHTML=classes.map((c,l)=>'<span data-c="'+c+'" title="第 '+l+' 格，重数 '+c+'">'+(1+(h+c)%6)+'</span>').join('');
+    const tri=x=>Math.max(1-Math.abs(x),0);
+    function read(k){
+      let H=0,V=0;
+      const f=2*Math.cos(Math.PI*k/(2*131072));
+      for(let d=1;d<=6;d++){
+        const b=tri(k/32)-.5*tri(k/32-(dy?2**d:d+1));
+        H+=f*b;V+=f*f*(1-b*b);
+      }
+      return {H,M:Math.abs(1+H),Q:(1+H)**2+V}
+    }
+    const {H,M,Q}=read(k);
+    $('#column-H').textContent=H.toFixed(6);
+    $('#column-mean').textContent=M<.0001?M.toExponential(2):M.toFixed(5);
+    $('#column-square').textContent=Q.toFixed(5);
+    const xx=t=>36+402*(t-16)/240,yy=v=>114-16*v;
+    let svg='';
+    for(const n of [6,3,1,0,-1]){
+      const y=yy(n);
+      svg+='<path d="M36 '+y+'H438" stroke="'+(n?'#dce4dd':'#8aa69c')+'"/><text x="26" y="'+(y+4)+'" text-anchor="end">'+n+'</text>';
+    }
+    for(const n of [16,32,64,96,128,160,192,224,256]){
+      svg+='<text x="'+xx(n)+'" y="153" text-anchor="middle">'+n+'</text>';
+    }
+    let line='';
+    for(let t=16;t<=256;t++)line+=(t===16?'M':'L')+xx(t)+' '+yy(read(t).H);
+    $('#column-plot').innerHTML='<g font-size="12" fill="#4d6361">'+svg+'<path d="'+line+'" stroke="#176757" stroke-width="2.4" fill="none"/><path d="M'+xx(k)+' 14V133" stroke="#ae4e24" stroke-dasharray="3 3"/><circle cx="'+xx(k)+'" cy="'+yy(H)+'" r="5" fill="#ae4e24" stroke="white" stroke-width="1.4"/></g>';
+    $('#column-explain').textContent=H<-.85?'新旧读数接近反相。平均振幅很小，新增平移的随机性仍使平均模方很大。':H<0?'交叉项为负。合并后的波动还取决于平移产生的条件方差。':H>0?'各层在低角阶同向叠加。试把角阶 k 调到 64，对照负响应。':'交叉项为零，新增各层仍有自己的振幅。';
+  }
+  $('#pair-index').oninput=$('#column-k').oninput=$('#center-mode').onchange=columns;
+  columns();
   function replicas(){
     const L=+$('#depth').value,C=10000019,X=1/1024,u=2037/2;
     const m=x=>Math.abs(1+2*Math.cos(2*Math.PI*u*X*x/3))**L;
