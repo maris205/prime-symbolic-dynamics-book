@@ -145,6 +145,8 @@
 
 第 11.64 节用四类联合表比较两个空间模和独立列抽样的分数模方差。用 <code>python figures/henon-joint-modes.py</code> 生成。[图 11.64.1](henon-joint-modes.png) · [读图与复算](../chapters/3-11-joint-modes.md#run)
 
+第 11.65 节比较两个移动接收端的共同地址、反号振幅和相对能量。用 <code>python figures/henon-moving-receivers.py</code> 生成。[图 11.65.1](henon-moving-receivers.png) · [读图与复算](../chapters/3-11-moving-receivers.md#run)
+
 在书稿根目录运行以下命令可生成两张中文图。脚本使用 Python 3、NumPy、Matplotlib，图 8 的程序会输出实际计数。重算图 9 的原始 notebook 还使用 SciPy。八份 notebook 保留归档的输入、输出及内核元数据，可直接在书稿目录中打开。
 
 ~~~sh

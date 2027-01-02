@@ -28,4 +28,4 @@ $$
 
 本组没有在稀疏高度子列上突破完整计数的四次根障碍。多位置条件是必要条件，尚未证明有满足这些条件并使 $V_*\to0$ 的返回。自伴算子与黎曼零点的一一对应也仍待证明。
 
-[§12.499　主结论](3-12-joint-modes-rule.md#main) · [§11.64　有限表](3-11-joint-modes.md#figure) · [§12.510　分离的地址](3-12-joint-modes-mass.md#main) · [交互路线图](../roadmap.html#research)
+[§12.499　主结论](3-12-joint-modes-rule.md#main) · [§11.64　有限表](3-11-joint-modes.md#figure) · [§12.510　分离的地址](3-12-joint-modes-mass.md#main) · [交互路线图](../roadmap.html#research) · [§12.512　两个接收端的同频抵消](3-12-moving-receivers-rule.md#main)

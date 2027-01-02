@@ -266,6 +266,8 @@
 
 第 11.64 节比较同一接收端的匹配、错配和分数模，另验奇偶筛选与地址分离。[图 11.64.1](chapters/3-11-joint-modes.md#figure) · [复算](chapters/3-11-joint-modes.md#run)
 
+第 11.65 节用两个不同物理层对核验共用分母的五条频率，比较同号、独立与反号的条件均值能量。[图 11.65.1](chapters/3-11-moving-receivers.md#figure) · [复算](chapters/3-11-moving-receivers.md#run)
+
 ### 第 12 章　谱的可辨识性与长期问题
 
 固定要恢复的读数，在允许的窗口中检验它是否由所选谱观测唯一决定。第十章的一对同谱窗口给出反例，带平移的矩阵元则恢复指定的两点计数。从有限层走向长期增长率需要指定时钟和归一化。自然筛的长期谱与素数误差项的联系仍属开放问题。[第十二章正文](chapters/3-12-spectral-identifiability.md)
@@ -565,6 +567,12 @@
 第 12.503–12.507 节合计邻带与分数空间模的代价，把第一、第三倍角的配对推广到全部倍角邻带。[预算](chapters/3-12-joint-modes-budget.md#main) · [中心与邻带](chapters/3-12-joint-modes-bands.md#main) · [分数模](chapters/3-12-joint-modes-fraction.md#main) · [两种精度](chapters/3-12-joint-modes-balance.md#main) · [成对分配](chapters/3-12-joint-modes-ladder.md#main)
 
 第 12.508–12.511 节从不同早层观测完整计数，在任意重排下检验接收位置和总列质量。[两个奇偶条件](chapters/3-12-joint-modes-early.md#main) · [提前观测下界](chapters/3-12-joint-modes-guard.md#main) · [地址分离与必要质量](chapters/3-12-joint-modes-mass.md#main) · [移动接收端](chapters/3-12-joint-modes-limits.md#main)
+
+第 12.512–12.515 节让不同接收端跟随不同早层，逐项核对共有筛孔、物理地址与同频条件。[主结论](chapters/3-12-moving-receivers-rule.md#main) · [共同指标](chapters/3-12-moving-receivers-match.md#main) · [日程](chapters/3-12-moving-receivers-grid.md#main) · [条件振幅](chapters/3-12-moving-receivers-table.md#main)
+
+第 12.516–12.518 节在保持单块分布时比较完整方差，再估计既有抽样涨落能进入共同投影的部分。[原权重](chapters/3-12-moving-receivers-budget.md#main) · [交叉项](chapters/3-12-moving-receivers-energy.md#main) · [共同投影的容量](chapters/3-12-moving-receivers-thin.md#main)
+
+第 12.519–12.523 节按实际层距合计原权重，用多张空间窗检测同一个早层，给出任意后层网络的必要条件。[位置加权](chapters/3-12-moving-receivers-weight.md#main) · [统一角窗](chapters/3-12-moving-receivers-cover.md#main) · [多窗下界](chapters/3-12-moving-receivers-guard.md#main) · [分母尺度](chapters/3-12-moving-receivers-scales.md#main) · [下一步](chapters/3-12-moving-receivers-limits.md#main)
 
 ## 核心命题之间的依赖
 

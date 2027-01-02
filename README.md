@@ -3,7 +3,7 @@
 **从筛词的算术结构到自治与非自治动力系统，再到谱分析**  
 中文数学专著 · 三篇十二章 · 初稿于 2026 年 11 月 25 日，本版更新于 2027 年 1 月 2 日
 
-**[打开全书路线图](roadmap.html)**　选择章节查看问题和结论，按节号或关键词查正文。研究前沿页可切换联合空间模、倍角校正、筛层增长、整组根分层、逐列分尺度、同分母复制、递归旁瓣和中心补偿八项实验。在本地用浏览器打开书库根目录的 <code>roadmap.html</code>，无需启动服务。页脚可切换同目录正文和 GitHub 排版。GitHub 仓库里的 HTML 链接显示源文件，下载后打开即可交互。
+**[打开全书路线图](roadmap.html)**　选择章节查看问题和结论，按节号或关键词查正文。研究前沿页可切换移动接收端、联合空间模、倍角校正、筛层增长等九项实验。在本地用浏览器打开书库根目录的 <code>roadmap.html</code>，无需启动服务。页脚可切换同目录正文和 GitHub 排版。GitHub 仓库里的 HTML 链接显示源文件，下载后打开即可交互。
 
 更新大纲或章节后运行 <code>python tools/build_roadmap.py</code> 重建，追加 <code>--check</code> 可核对现有页面。脚本按篇章编号扫描正文，章节导读单独维护在 [roadmap_content.json](tools/roadmap_content.json)。
 
@@ -126,6 +126,8 @@
 **让目标和整数端一起变，能消去多少个倍角？** 按 $1$、$2$ 至 $3$、$4$ 至 $7$ 阶依次校正，能把整条倍角射线的能量降到活动质量平方的倒数。若一个共同相位目标的第三倍角被压低固定比例，附近的旁瓣就至少付出 $(b/\log b)^2$ 量级的归一化方差。构造达到同阶。允许目标逐列改变时，第二和第四角阶的整组空间模仍给出四次根下界。结论覆盖所有整数商和原有三叉复制表。[图 11.63.1](chapters/3-11-integer-growth.md#figure) · [结论与范围](chapters/3-12-integer-growth-rule.md#main) · [旁瓣代价](chapters/3-12-integer-growth-cost.md#main) · [目标变化](chapters/3-12-integer-growth-moving.md#main) · [分组构造](chapters/3-12-integer-growth-packet.md#main) · [完整方差](chapters/3-12-integer-growth-full.md#main) · [联合日程](chapters/3-12-integer-growth-limits.md#main)
 
 **同一接收端能接走第一和第三倍角的旁瓣吗？** 同一列只取一个角，按相同的相对偏移处理 $C$ 与 $3C$，两条邻带可同时趋零。成对推广后，所有倍角邻带的能量之和也能趋零，但分层抽样在分数空间模上留下增长的方差。即使自由重排，只要非整数商仍按自身绕数比匹配原层对，提前观测也给出完整谱的四次根下界。[图 11.64.1](chapters/3-11-joint-modes.md#figure) · [联合返回](chapters/3-12-joint-modes-rule.md#main) · [四类表](chapters/3-12-joint-modes-table.md#main) · [分数模](chapters/3-12-joint-modes-fraction.md#main) · [全部倍角](chapters/3-12-joint-modes-ladder.md#main) · [提前观测](chapters/3-12-joint-modes-guard.md#main) · [位置与质量](chapters/3-12-joint-modes-mass.md#main) · [下一步](chapters/3-12-joint-modes-limits.md#main)
+
+**跟随不同早层的两端能否消去分数模？** 提前三层与六层，主绕数相差八倍，共有筛孔与各自的筛孔一起确定同频指标。固定每块分布，改变两端符号的相关性，新增分数能量可趋零，完整归一化方差从 $\asymp\log b$ 降到 $\asymp1$。在早层绕数整除 $f$ 时，若后层非整数商只占固定个数的固定倍率层距区间，任意重排仍有四次根下界。[图 11.65.1](chapters/3-11-moving-receivers.md#figure) · [主定理](chapters/3-12-moving-receivers-rule.md#main) · [地址与频率](chapters/3-12-moving-receivers-match.md#main) · [相消](chapters/3-12-moving-receivers-energy.md#main) · [旧表限制](chapters/3-12-moving-receivers-thin.md#main) · [位置权重](chapters/3-12-moving-receivers-weight.md#main) · [多窗下界](chapters/3-12-moving-receivers-guard.md#main) · [分母尺度](chapters/3-12-moving-receivers-scales.md#main) · [下一步](chapters/3-12-moving-receivers-limits.md#main)
 
 **先读[全书主线与核心假设](framework.md)。** 其中用同一个模 30 的例子串起筛词、层间更新和谱读数，并列出把模型用于真实素数所需的额外估计。各章内容、原论文出处和图表另有索引。[全书大纲](outline.md) · [原论文对照](source-audit.md) · [图录与绘图代码](figures/README.md)
 

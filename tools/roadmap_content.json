@@ -152,7 +152,8 @@
       {"title": "§11.61　整组根联合分层", "file": "chapters/3-11-root-strata.md#figure", "kind": "实验"},
       {"title": "§11.62　双坐标取根与分数空间模", "file": "chapters/3-11-growth-exponent.md#figure", "kind": "实验"},
       {"title": "§11.63　前七个倍角与中心旁瓣", "file": "chapters/3-11-integer-growth.md#figure", "kind": "实验"},
-      {"title": "§11.64　联合空间模与分数模对照", "file": "chapters/3-11-joint-modes.md#figure", "kind": "实验"}
+      {"title": "§11.64　联合空间模与分数模对照", "file": "chapters/3-11-joint-modes.md#figure", "kind": "实验"},
+      {"title": "§11.65　两个移动接收端的逐频抵消", "file": "chapters/3-11-moving-receivers.md#figure", "kind": "实验"}
     ]
   },
   {
@@ -203,7 +204,16 @@
       {"title": "§12.507　全部倍角邻带", "file": "chapters/3-12-joint-modes-ladder.md#main", "kind": "定理"},
       {"title": "§12.509　提前观测的四次根下界", "file": "chapters/3-12-joint-modes-guard.md#main", "kind": "定理"},
       {"title": "§12.510　非整数商的必要质量", "file": "chapters/3-12-joint-modes-mass.md#main", "kind": "定理"},
-      {"title": "§12.511　移动接收端", "file": "chapters/3-12-joint-modes-limits.md#next", "kind": "开放"}
+      {"title": "§12.511　移动接收端的问题", "file": "chapters/3-12-joint-modes-limits.md#next", "kind": "问题"},
+      {"title": "§12.512　保持单块分布的跨层抵消", "file": "chapters/3-12-moving-receivers-rule.md#main", "kind": "定理"},
+      {"title": "§12.513　地址与同频条件", "file": "chapters/3-12-moving-receivers-match.md#main", "kind": "定理"},
+      {"title": "§12.515　共享符号的两类表", "file": "chapters/3-12-moving-receivers-table.md#main", "kind": "构造"},
+      {"title": "§12.517　完整方差中的交叉项", "file": "chapters/3-12-moving-receivers-energy.md#main", "kind": "定理"},
+      {"title": "§12.518　共同投影的容量", "file": "chapters/3-12-moving-receivers-thin.md#main", "kind": "定理"},
+      {"title": "§12.519　按层距加权的必要条件", "file": "chapters/3-12-moving-receivers-weight.md#main", "kind": "定理"},
+      {"title": "§12.521　多窗方差下界", "file": "chapters/3-12-moving-receivers-guard.md#main", "kind": "定理"},
+      {"title": "§12.522　分母尺度的必要条件", "file": "chapters/3-12-moving-receivers-scales.md#main", "kind": "定理"},
+      {"title": "§12.523　跨尺度的奇数空间模", "file": "chapters/3-12-moving-receivers-limits.md#next", "kind": "开放"}
     ]
   }
 ]

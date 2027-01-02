@@ -44,4 +44,4 @@ python -B examples/joint_modes.py --check
 python -B figures/henon-joint-modes.py
 ~~~
 
-[实验脚本](../examples/joint_modes.py) · [绘图程序](../figures/henon-joint-modes.py) · [交互实验](../roadmap.html#research) · [§11.63　整数端](3-11-integer-growth.md#figure) · [§12.499　联合返回](3-12-joint-modes-rule.md#main)
+[实验脚本](../examples/joint_modes.py) · [绘图程序](../figures/henon-joint-modes.py) · [交互实验](../roadmap.html#research) · [§11.63　整数端](3-11-integer-growth.md#figure) · [§12.499　联合返回](3-12-joint-modes-rule.md#main) · [§11.65　两个移动接收端](3-11-moving-receivers.md#figure)

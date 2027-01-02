@@ -122,7 +122,13 @@ footer a{margin-right:16px}footer a:hover{text-decoration:underline}
 .packet-sums div{font-size:13px;color:var(--leaf);background:var(--light);padding:9px;border-radius:7px}
 .packet-sums div+div{color:var(--rust);background:#fbf2e9}#integer .packet-sums output{display:block;color:inherit;margin-top:4px}
 #integer .refs{margin-top:10px}
-@media(min-width:441px){.exp-tabs{grid-template-columns:repeat(4,minmax(0,1fr))}}
+#moving .row{flex-wrap:wrap;gap:6px}#moving p{font-size:14px;color:var(--sub);margin-top:9px}
+#moving .experiment{padding:14px 0 4px}#moving input{display:block;margin:0 0 5px;height:26px}
+#moving output{font-size:19px}#moving svg{max-width:520px;margin:4px auto}
+#moving .minor{margin:5px 0 10px}#moving .refs{margin-top:10px}
+#moving .packet-sums output{display:block;color:inherit;margin-top:3px}
+#moving .guide{display:flex;justify-content:space-between;color:var(--sub);font-size:12px;margin-top:-5px}
+#moving .packet-sums{margin-top:8px}
 #joint .row{flex-wrap:wrap;gap:6px}#joint p{font-size:14px;color:var(--sub);margin-top:9px}
 #joint .experiment{padding:14px 0 4px}#joint input{display:block;margin:0 0 8px;height:27px}
 #joint output{font-size:19px}#joint svg{max-width:510px;margin:0 auto 8px}
@@ -139,7 +145,7 @@ footer a{margin-right:16px}footer a:hover{text-decoration:underline}
 #growth .powers output{display:block;margin-top:3px;font-size:21px;color:inherit}
 #growth svg{max-width:550px;margin:10px auto 0}
 #growth .refs{margin-top:10px}
-@media(max-width:440px){.exp-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}#growth .powers div{padding:8px}#growth .powers b{font-size:12px}}
+@media(max-width:440px){#growth .powers div{padding:8px}#growth .powers b{font-size:12px}}
 @media(min-width:821px) and (max-width:1024px){#columns .gains{grid-template-columns:1fr}#columns .gains span{display:flex;align-items:center;justify-content:space-between;padding:5px 10px}}
 .gains{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin:13px 0}
 .gains span{padding:10px 4px;background:#fbf2e9;color:#96431e;border-radius:7px;font-size:13px;text-align:center}
@@ -185,7 +191,7 @@ footer a{margin-right:16px}footer a:hover{text-decoration:underline}
 </section>
 <a class="focus" href="#research">
 <svg viewBox="0 0 120 60" aria-hidden="true"><path d="M3 48H117" stroke="#a8d4c0"/><path d="M11 48V44 M19 48V41 M28 48V36 M37 48V26 M46 48V12 M74 48V12 M83 48V26 M92 48V36 M101 48V41 M109 48V44" stroke="#e8bd79" stroke-width="4"/><circle cx="60" cy="48" r="5" fill="#15483d" stroke="#95d7bf" stroke-width="2"/></svg>
-<div><small>研究前沿　/　§12.499–511</small><strong>同一接收端能同时接走两条波吗？</strong></div><i>↗</i></a>
+<div><small>研究前沿　/　§12.512–523</small><strong>不同筛层的分数波如何逐频抵消？</strong></div><i>↗</i></a>
 <div class="bottom"><span>按问题读</span><a href="#index?q=间隙">素数间隙</a><a href="#index?q=Hénon">Hénon 映射</a><a href="#index?q=重整化">重整化</a><a href="#index?q=四次根">四次根下界</a></div>
 </div>
 <aside class="card detail" aria-live="polite" id="detail"></aside>
@@ -216,11 +222,31 @@ footer a{margin-right:16px}footer a:hover{text-decoration:underline}
 <li><h3>11　目标和整数端共同演化 <span class="badge" data-kind="定理">同阶界</span></h3><p>两种朝向的列能逐组消去前 L 个倍角。对共同相位目标，只把第三倍角压低固定比例，附近的旁瓣就至少付出 (b / log b)² 量级的归一化方差。构造达到同阶。</p><a data-ref="12.487">§12.487　主定理 ↗</a><a data-ref="12.491">§12.491　旁瓣下界 ↗</a><a data-ref="12.492">§12.492　逐列变化 ↗</a></li>
 <li><h3>12　让 C 和 3C 共用一张表 <span class="badge" data-kind="构造">构造</span></h3><p>同一列只抽一次相位，第三阶的偏移跟着第一阶乘三。两条邻带可以同时衰减。成对扩展到所有倍角，分数空间模仍承担增长的方差。</p><a data-ref="12.499">§12.499　联合返回 ↗</a><a data-ref="12.507">§12.507　全部倍角 ↗</a></li>
 <li><h3>13　把观测位置提前 <span class="badge" data-kind="定理">下界</span></h3><p>在原来按绕数比预留的层对上，即使允许任意关联，完整方差仍有四次根对应的下界。用多个早层观测，还能估计非整数商所需的总质量。</p><a data-ref="12.509">§12.509　完整方差 ↗</a><a data-ref="12.510">§12.510　位置分离 ↗</a></li>
-<li><h3>14　能否让接收端跟着早层移动？ <span class="badge" data-kind="开放">开放</span></h3><p>先试两个提前位置，检查共享分母能否让分数行真正同频。</p><a data-ref="12.511">§12.511　下一步 ↗</a></li>
+<li><h3>14　让两个接收端跟着不同早层移动 <span class="badge" data-kind="构造">构造</span></h3><p>主绕数相差八倍，提前三层和六层的两端可读到同一条分数波。固定每块的联合分布，只把共用符号反向，新增的分数能量就趋于零。</p><a data-ref="12.512">§12.512　双端返回 ↗</a><a data-ref="12.518">§12.518　旧表限制 ↗</a></li>
+<li><h3>15　按实际层距核算原权重 <span class="badge" data-kind="定理">下界</span></h3><p>早层绕数整除基准绕数时，若非整数商只分布在固定个数、固定倍率的层距区间内，任意跨层关联仍保留四次根下界。</p><a data-ref="12.519">§12.519　位置权重 ↗</a><a data-ref="12.521">§12.521　多窗检验 ↗</a></li>
+<li><h3>16　共享分母能覆盖多少位置？ <span class="badge" data-kind="定理">下界</span></h3><p>在相同早层条件下，即使后层位置任意，只让分母在一个二倍区间内变化也保留四次根下界。</p><a data-ref="12.522">§12.522　分母尺度 ↗</a></li>
+<li><h3>17　不同层距的接收端能否合力消去奇数行？ <span class="badge" data-kind="开放">开放</span></h3><p>在同一早层检验多个尺度，分别追踪中心、共同旁瓣和没有伙伴的奇数空间模。</p><a data-ref="12.523">§12.523　下一步 ↗</a></li>
 </ol></section>
 <article class="card">
-<div class="exp-tabs" role="group" aria-label="选择实验"><button aria-pressed="true" aria-controls="joint">联合空间模</button><button aria-pressed="false" aria-controls="integer">倍角校正</button><button aria-pressed="false" aria-controls="growth">筛层增长</button><button aria-pressed="false" aria-controls="roots">整组根分层</button><button aria-pressed="false" aria-controls="columns">逐列分尺度</button><button aria-pressed="false" aria-controls="replicas">同分母复制</button><button aria-pressed="false" aria-controls="cascade">递归旁瓣</button><button aria-pressed="false" aria-controls="rectangular">中心补偿</button></div>
-<div id="joint">
+<div class="exp-tabs" role="group" aria-label="选择实验"><button aria-pressed="true" aria-controls="moving">移动接收端</button><button aria-pressed="false" aria-controls="joint">联合空间模</button><button aria-pressed="false" aria-controls="integer">倍角校正</button><button aria-pressed="false" aria-controls="growth">筛层增长</button><button aria-pressed="false" aria-controls="roots">整组根分层</button><button aria-pressed="false" aria-controls="columns">逐列分尺度</button><button aria-pressed="false" aria-controls="replicas">同分母复制</button><button aria-pressed="false" aria-controls="cascade">递归旁瓣</button><button aria-pressed="false" aria-controls="rectangular">中心补偿</button></div>
+<div id="moving">
+<div class="row"><h2>两个筛层能否逐频相消？</h2><span class="badge" data-kind="实验">五条分数波</span></div>
+<p>两端分别跟随提前 3 层和 6 层的主绕数，在不同物理块读到同一组分数波。拖动高度看各自读哪一层，再调节两个符号的相关性。</p>
+<div class="experiment">
+<div class="row"><label for="move-t">高度参数 t</label><output id="move-time" for="move-t"></output></div>
+<input type="range" min="1" max="2" step="0.01" value="1.5" id="move-t" aria-describedby="move-legend">
+<svg id="move-plot" viewBox="0 0 424 210" role="img" aria-label="五条共同角频率在两端的实际层距以及合并后的期望能量"></svg>
+<div class="minor" id="move-legend">上两行是实际层号减去 r。下图按 δ 的 −3/2 次幂加权，虚线标出独立符号时的能量。</div>
+<div class="row"><label for="move-rho">两端符号相关系数 ρ</label><output id="move-corr" for="move-rho"></output></div>
+<input type="range" min="-1" max="1" step="0.05" value="-1" id="move-rho" aria-describedby="move-read">
+<div class="guide"><span>−1　反号</span><span>0　独立</span><span>同号　1</span></div>
+<div class="packet-sums"><div>交叉项 / 单端能量<output id="move-cross" for="move-rho"></output></div><div>合计 / 单端能量<output id="move-total" for="move-rho"></output></div></div>
+<div class="callout" id="move-read" aria-live="polite"></div>
+</div>
+<p>这里计算五条线的条件均值。正文把舍入、分层抽样和其他空间模也算进去，完整归一化方差仍有正下界。</p>
+<div class="refs"><a data-ref="11.65">§11.65　复算 ↗</a><a data-ref="12.513">§12.513　地址 ↗</a><a data-ref="12.517">§12.517　完整方差 ↗</a></div>
+</div>
+<div id="joint" hidden>
 <div class="row"><h2>同一列怎样接住两条波？</h2><span class="badge" data-kind="实验">联合返回</span></div>
 <p>取 G = 769、C = 11、载频 K = 70。两条波使用同一个相位。选择第一条波的角阶偏移 v，第三条波的偏移跟着变成 3v。</p>
 <div class="experiment">
@@ -493,6 +519,34 @@ function indexPage(args){
 }
 function research(){
   $('#main').innerHTML=template('frontier');
+
+  function movingReceivers(){
+    const t=+$('#move-t').value,rho=+$('#move-rho').value;
+    const G=375017,coeff=[1,4,6,4,1];
+    const energy=coeff.map((a,i)=>a*a/(5+i)**1.5);
+    const peak=Math.max(...energy);
+    let plot='<g font-size="14" fill="#405d58" text-anchor="middle">';
+    plot+='<text x="31" y="17">角频率</text><text x="31" y="44" fill="#105d4f">A 层距</text><text x="31" y="72" fill="#99430e">B 层距</text><text x="31" y="146">能量</text><path d="M60 196 H420" stroke="#cbd9d6"/>';
+    for(let i=0;i<5;i++){
+      const n=5+i,delta=8*n/G,x=99+70*i,scale=Math.sqrt(5*t/(4*delta));
+      const levelA=Math.floor(Math.log2(24*n*scale)),levelB=Math.floor(Math.log2(5*n*scale));
+      plot+='<text x="'+x+'" y="17">'+(1320*n)+'</text>';
+      for(const [level,y,bg,color] of [[levelA,39,'#e3f0e9','#105d4f'],[levelB,67,'#f9ecdf','#99430e']]){
+        plot+='<rect x="'+(x-30)+'" y="'+(y-12)+'" width="60" height="24" rx="4" fill="'+bg+'"/><text class="move-layer" x="'+x+'" y="'+(y+5)+'" fill="'+color+'" font-weight="bold">+'+level+'</text>';
+      }
+      const h=52*energy[i]/peak,bar=(1+rho)*h,fill=rho>0?'#b45020':'#126655';
+      plot+='<rect x="'+(x-15)+'" y="'+(196-bar)+'" width="30" height="'+bar+'" fill="'+fill+'" rx="2"/><path d="M'+(x-23)+' '+(196-h)+'h46" stroke="#526a7b" stroke-width="1.8" stroke-dasharray="5 3"/>';
+      if(rho===-1)plot+='<circle cx="'+x+'" cy="196" r="4.2" fill="white" stroke="#126655" stroke-width="2"/>';
+    }
+    $('#move-plot').innerHTML=plot+'</g>';
+    $('#move-time').textContent=t.toFixed(2);
+    $('#move-corr').textContent=rho.toFixed(2);
+    $('#move-cross').textContent=(2*rho).toFixed(2);
+    $('#move-total').textContent=(2+2*rho).toFixed(2);
+    const u=Math.sqrt(640*121*7*t/G);
+    $('#move-read').textContent='在 ω = 9240 处，A 取角阶 168、空间模 1，B 取角阶 35、空间模 8。两端的归一化位置都是 '+u.toFixed(4)+'，空间比均为 8/11。'+(rho===-1?'五条线的合并振幅均为零。':'合计为独立时的 '+(1+rho).toFixed(2)+' 倍。');
+  }
+  $('#move-t').oninput=$('#move-rho').oninput=movingReceivers;movingReceivers();
 
   function jointModes(){
     const v=+$('#mode-v').value,p=+$('#mode-p').value;
