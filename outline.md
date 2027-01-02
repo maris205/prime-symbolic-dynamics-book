@@ -272,6 +272,8 @@
 
 第 11.67 节比较顺排和递归分根的物理空间读数，逐步核对确定选择与十二份平移。[图 11.67.1](chapters/3-11-root-order.md#figure) · [复算](chapters/3-11-root-order.md#run)
 
+第 11.68 节核对扇区弧段与全部空间权重的恒等式，演示两个分母共同生成基础角和物理列。[图 11.68.1](chapters/3-11-sector-joint.md#figure) · [实际配位](chapters/3-11-sector-joint.md#joint) · [复算](chapters/3-11-sector-joint.md#run)
+
 ### 第 12 章　谱的可辨识性与长期问题
 
 固定要恢复的读数，在允许的窗口中检验它是否由所选谱观测唯一决定。第十章的一对同谱窗口给出反例，带平移的矩阵元则恢复指定的两点计数。从有限层走向长期增长率需要指定时钟和归一化。自然筛的长期谱与素数误差项的联系仍属开放问题。[第十二章正文](chapters/3-12-spectral-identifiability.md)
@@ -589,6 +591,12 @@
 第 12.541–12.543 节把短表和十一张长表放回实际层位，计算同一批原始涨落的去向。[实际分列](chapters/3-12-root-order-sieve.md#main) · [地址及尾项](chapters/3-12-root-order-address.md#main) · [平移乘子](chapters/3-12-root-order-return.md#main)
 
 第 12.544–12.548 节保留指定旧列，放开新根的排序、位置和跨块关联，对合并后的分数谱作下界。[公共网格](chapters/3-12-root-order-lift.md#main) · [旧角带](chapters/3-12-root-order-trim.md#main) · [局部计数](chapters/3-12-root-order-cover.md#main) · [共同锥下界](chapters/3-12-root-order-floor.md#main) · [适用范围与下一步](chapters/3-12-root-order-limits.md#main)
+
+第 12.549–12.553 节从第一张表起，用筛除记录决定扇区分组、载频根、基础角与物理列。[主结论](chapters/3-12-sector-joint-rule.md#main) · [标签](chapters/3-12-sector-joint-plan.md#main) · [返回规则](chapters/3-12-sector-joint-table.md#main) · [联合配位](chapters/3-12-sector-joint-place.md#main) · [原权重](chapters/3-12-sector-joint-budget.md#main)
+
+第 12.554–12.558 节由连续扇区上的计数偏差求空间权重，再以真实高度窗计算方差。[分色变换](chapters/3-12-sector-joint-spectrum.md#main) · [弧段恒等式](chapters/3-12-sector-joint-arc.md#main) · [地址上界](chapters/3-12-sector-joint-address.md#main) · [角阶段下界](chapters/3-12-sector-joint-variance.md#main) · [整数补偿](chapters/3-12-sector-joint-integer.md#main)
+
+第 12.559–12.564 节在异色独立抽样时给出同阶上下界，再讨论异色相关时的限制。[完整谱](chapters/3-12-sector-joint-balance.md#main) · [任意划分](chapters/3-12-sector-joint-optimal.md#main) · [同一批标签](chapters/3-12-sector-joint-geometry.md#main) · [逐点加权](chapters/3-12-sector-joint-kernel.md#main) · [两尺度聚集](chapters/3-12-sector-joint-crowd.md#main) · [下一步](chapters/3-12-sector-joint-limits.md#main)
 
 ## 核心命题之间的依赖
 

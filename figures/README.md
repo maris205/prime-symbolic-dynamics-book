@@ -151,6 +151,8 @@
 
 第 11.67 节比较根的物理次序、非倍数角阶的有限费用和十二份平移的频率响应。用 <code>python figures/henon-root-order.py</code> 生成。[图 11.67.1](henon-root-order.png) · [读图与复算](../chapters/3-11-root-order.md#run)
 
+第 11.68 节比较扇区轮排与同色连排在全部空间指标上的权重。用 <code>python figures/henon-sector-joint.py</code> 生成。[图 11.68.1](henon-sector-joint.png) · [读图与复算](../chapters/3-11-sector-joint.md#run)
+
 在书稿根目录运行以下命令可生成两张中文图。脚本使用 Python 3、NumPy、Matplotlib，图 8 的程序会输出实际计数。重算图 9 的原始 notebook 还使用 SciPy。八份 notebook 保留归档的输入、输出及内核元数据，可直接在书稿目录中打开。
 
 ~~~sh

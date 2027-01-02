@@ -155,7 +155,8 @@
       {"title": "§11.64　联合空间模与分数模对照", "file": "chapters/3-11-joint-modes.md#figure", "kind": "实验"},
       {"title": "§11.65　两个移动接收端的逐频抵消", "file": "chapters/3-11-moving-receivers.md#figure", "kind": "实验"},
       {"title": "§11.66　两个前缀的奇分母接收", "file": "chapters/3-11-odd-scale.md#figure", "kind": "实验"},
-      {"title": "§11.67　同一批根，换一种物理次序", "file": "chapters/3-11-root-order.md#figure", "kind": "实验"}
+      {"title": "§11.67　同一批根，换一种物理次序", "file": "chapters/3-11-root-order.md#figure", "kind": "实验"},
+      {"title": "§11.68　扇区分色与频率权重", "file": "chapters/3-11-sector-joint.md#figure", "kind": "实验"}
     ]
   },
   {
@@ -163,8 +164,8 @@
     "name": "谱的可辨识性与长期问题",
     "short": "谱与零点",
     "question": "让不同筛层的波互相抵消，能把完整计数的均方根误差压到四次根以下吗？",
-    "result": "在本章返回模型中，若 0 < α < 1/2，逐块原权重有界，记忆长度至多按层号的对数平方增长，则所有充分高的窗口都有四次根下界。对 0 < α < 1/3 的奇分母日程，保留指定旧列与抽样律且只接入规定的同分母支路时，后层重排仍受分数模下界限制。",
-    "next": "更长记忆下一般网络能否沿稀疏高度子列突破下界？自伴谱与黎曼零点的对应仍待证明。",
+    "result": "在本章返回模型中，若 0 < α < 1/2，逐块原权重有界，记忆长度至多按层号的对数平方增长，则所有充分高的窗口都有四次根下界。对 0 < α < 1/3 的奇分母日程，从第一张表开始给扇区分色，整数行的归一化方差趋零，分数行的代价仍然发散。",
+    "next": "不同颜色的基础角能否相互关联，继续压低分数行的代价？沿稀疏高度子列突破四次根下界、建立自伴谱与黎曼零点的对应仍是开放问题。",
     "read": [
       {"title": "§12.3　用两条带标签的对角线恢复位置", "file": "chapters/3-12-spectral-identifiability.md#refill-gram-inverse", "kind": "定理"},
       {"title": "§12.9　Hénon 周期迹与零点对应", "file": "chapters/3-12-henon-periodic-trace.md#hp", "kind": "开放"},
@@ -231,7 +232,21 @@
       {"title": "§12.543　消掉一类原始分数涨落，同时保留整数行", "file": "chapters/3-12-root-order-return.md#main", "kind": "定理"},
       {"title": "§12.544　同一奇分母的公共网格", "file": "chapters/3-12-root-order-lift.md#main", "kind": "构造"},
       {"title": "§12.547　保留指定旧列时的分数模下界", "file": "chapters/3-12-root-order-floor.md#main", "kind": "定理"},
-      {"title": "§12.548　从第一张表起联合生成基础角与物理列", "file": "chapters/3-12-root-order-limits.md#next", "kind": "开放"}
+      {"title": "§12.548　从第一张表起联合生成基础角与物理列", "file": "chapters/3-12-root-order-limits.md#next", "kind": "问题"},
+      {"title": "§12.549　扇区分色与完整方差", "file": "chapters/3-12-sector-joint-rule.md#main", "kind": "定理"},
+      {"title": "§12.550　按整数谱权选取要补偿的标签", "file": "chapters/3-12-sector-joint-plan.md#main", "kind": "构造"},
+      {"title": "§12.551　同时选择位置、根和基础角", "file": "chapters/3-12-sector-joint-table.md#main", "kind": "构造"},
+      {"title": "§12.553　同色扇区复用时的逐块原权重", "file": "chapters/3-12-sector-joint-budget.md#main", "kind": "定理"},
+      {"title": "§12.554　把扇区的共用关系变成空间频谱", "file": "chapters/3-12-sector-joint-spectrum.md#main", "kind": "定理"},
+      {"title": "§12.555　扇区弧段的偏差与全部空间权重", "file": "chapters/3-12-sector-joint-arc.md#main", "kind": "定理"},
+      {"title": "§12.556　真实高度窗中的频率权重", "file": "chapters/3-12-sector-joint-address.md#main", "kind": "定理"},
+      {"title": "§12.558　整数行的能量", "file": "chapters/3-12-sector-joint-integer.md#main", "kind": "定理"},
+      {"title": "§12.559　整数行与分数行的代价", "file": "chapters/3-12-sector-joint-balance.md#main", "kind": "定理"},
+      {"title": "§12.560　异色独立抽样的下界", "file": "chapters/3-12-sector-joint-optimal.md#main", "kind": "定理"},
+      {"title": "§12.561　保留旧列的条件在哪里失效", "file": "chapters/3-12-sector-joint-geometry.md#main", "kind": "定理"},
+      {"title": "§12.562　相关抽样的加权核", "file": "chapters/3-12-sector-joint-kernel.md#main", "kind": "定理"},
+      {"title": "§12.563　跨颜色的共同抽样", "file": "chapters/3-12-sector-joint-crowd.md#main", "kind": "定理"},
+      {"title": "§12.564　跨颜色关联基础角", "file": "chapters/3-12-sector-joint-limits.md#next", "kind": "开放"}
     ]
   }
 ]

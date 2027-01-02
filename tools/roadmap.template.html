@@ -86,6 +86,15 @@ footer a{margin-right:16px}footer a:hover{text-decoration:underline}
 .exp-tabs button{flex:1 0 max(77px,22%);font-size:14px;padding:7px 3px;border-radius:6px}
 @container (min-width:490px){.exp-tabs button{flex-basis:15%}}
 .exp-tabs button[aria-pressed="true"]{background:#15594d;color:white}
+#sector .row{flex-wrap:wrap;gap:6px}#sector p{font-size:14px;color:var(--sub);margin-top:9px}
+#sector .experiment{padding:14px 0 4px}#sector svg{max-width:540px;margin:10px auto 0}
+#sector output{font-size:19px}#sector .packet-sums output{display:block;color:inherit;margin-top:4px}
+#sector .sector-sum{margin-top:8px;padding:6px 10px;font-size:14px}
+.sector-options{display:grid;grid-template-columns:repeat(8,1fr);gap:4px;margin-top:7px}
+.sector-options button{padding:5px 0;border-radius:6px;border:1px solid #cad8d0;font-size:14px}
+.sector-options button[aria-pressed="true"]{background:var(--light);border-color:#689e8d;color:var(--leaf);font-weight:700}
+#sector details{font-size:14px;margin:9px 0 12px}#sector summary{cursor:pointer;color:var(--leaf)}
+#sector .refs{margin-top:10px}
 #order .row{flex-wrap:wrap;gap:6px}#order p{font-size:14px;color:var(--sub);margin-top:9px}
 #order .experiment{padding:14px 0 4px}#order input{display:block;margin:0 0 5px;height:26px}
 #order output{font-size:19px}#order svg{max-width:535px;margin:10px auto 2px}
@@ -204,8 +213,8 @@ footer a{margin-right:16px}footer a:hover{text-decoration:underline}
 <div class="legend"><span>按章阅读，或从感兴趣的问题进入</span><a href="#index">全部条目 →</a></div>
 </section>
 <a class="focus" href="#research">
-<svg viewBox="0 0 120 60" aria-hidden="true"><path d="M3 48H117" stroke="#a8d4c0"/><path d="M7 48V12.0 M14 48V45.0 M21 48V45.0 M28 48V32.3 M35 48V45.0 M42 48V34.3 M49 48V44.4 M56 48V45.0 M63 48V45.0 M70 48V39.8 M77 48V34.3 M84 48V45.0 M91 48V34.1 M98 48V45.0 M105 48V45.0" stroke="#e8bd79" stroke-width="4"/><circle cx="112" cy="48" r="5" fill="#15483d" stroke="#95d7bf" stroke-width="2"/></svg>
-<div><small>研究前沿　/　§12.536–548</small><strong>重排根编号，能消去原有的分数波吗？</strong></div><i>↗</i></a>
+<svg viewBox="0 0 120 60" aria-hidden="true"><g fill="none" stroke-width="9" stroke-dasharray="7 18.133"><circle cx="28" cy="30" r="20" stroke="#a1dfc5"/><circle cx="28" cy="30" r="20" stroke="#eabe7b" stroke-dashoffset="8.378"/><circle cx="28" cy="30" r="20" stroke="#709f9f" stroke-dashoffset="16.756"/></g><path d="M59 49H118" stroke="#a8d4c0"/><path d="M69 49V24 M80 49V14 M91 49V14 M102 49V24" stroke="#eabe7b" stroke-width="3.5"/><path d="M113 49V10" stroke="#a1dfc5" stroke-width="3.5"/></svg>
+<div><small>研究前沿　/　§12.549–564</small><strong>同色扇区共用基础角，能把波动降到哪里？</strong></div><i>↗</i></a>
 <div class="bottom"><span>按问题读</span><a href="#index?q=间隙">素数间隙</a><a href="#index?q=Hénon">Hénon 映射</a><a href="#index?q=重整化">重整化</a><a href="#index?q=四次根">四次根下界</a></div>
 </div>
 <aside class="card detail" aria-live="polite" id="detail"></aside>
@@ -244,11 +253,34 @@ footer a{margin-right:16px}footer a:hover{text-decoration:underline}
 <li><h3>19　把根编号排进物理列 <span class="badge" data-kind="定理">同阶界</span></h3><p>每 H 个活动位置用完一组根。角阶是 H 的倍数时，编号顺序没有影响。递归拆分相邻的根，可以把非倍数角阶的原权重费用控制在 √p log(2H) 量级。这里 p 是活动列比例。区间计数偏差有界时，下界同阶。</p><a data-ref="12.536">§12.536　主结论 ↗</a><a data-ref="12.538">§12.538　每档下界 ↗</a><a data-ref="12.540">§12.540　原权重 ↗</a></li>
 <li><h3>20　十一张长表与一张旧表 <span class="badge" data-kind="构造">构造</span></h3><p>在 0 &lt; α &lt; 1/3 的奇分母日程中，用十二个平移选择频率。对标签 d 与 30 互素的指定投影，整数波得到保留。余数 15 的分数波几乎相消，余数 0 的能量增至约 144 倍。合计的分数模能量仍与 S 同阶，按这组日程 S 约为 (log b)/192。</p><a data-ref="11.67">§11.67　物理次序 ↗</a><a data-ref="12.541">§12.541　实际筛层 ↗</a><a data-ref="12.543">§12.543　平移选择 ↗</a></li>
 <li><h3>21　所有后层一起抵消 <span class="badge" data-kind="定理">下界</span></h3><p>沿用上一步的奇分母日程，保留指定旧列和抽样律，逐块原权重有界，且测量范围只接入规定的同分母支路。即使任意关联这些后层，分数模的归一化方差仍至少为常数乘 S<sup>5/6</sup>。这组条件下仍有四次根障碍。</p><a data-ref="12.544">§12.544　保留条件 ↗</a><a data-ref="12.547">§12.547　共同下界 ↗</a></li>
-<li><h3>22　从第一张表起就改变抽样呢？ <span class="badge" data-kind="开放">开放</span></h3><p>让基础角与物理列号共同生成，能否保留整数端补偿，改变旧点在小矩形里的聚集程度，同时压低全部分数模？</p><a data-file="chapters/3-12-root-order-limits.md#next">§12.548　下一步 ↗</a></li>
+<li><h3>22　从第一张表起联合生成 <span class="badge" data-kind="构造">构造</span></h3><p>按乘积 ad ≤ P 选标签，取 P = ⌊√S⌋。每圈分成 dC 个扇区，同色共享基础角。在前 ⌈120 log S⌉ 轮，颜色数 L 取与 P log S 同阶的素数，之后只用一种颜色。</p><a data-ref="12.549">§12.549　主结论 ↗</a><a data-ref="12.550">§12.550　乘积截断 ↗</a><a data-ref="12.551">§12.551　扇区分色 ↗</a><a data-ref="12.553">§12.553　原权重 ↗</a></li>
+<li><h3>23　整数行省下多少，分数行增加多少？ <span class="badge" data-kind="定理">同阶界</span></h3><p>整数行的归一化方差降到 S<sup>−1/4</sup> log S 量级。分数行与全谱的归一化方差同为 S<sup>3/4</sup>(log S)<sup>3</sup> 量级。这个量比 S<sup>5/6</sup> 增长得慢，但仍趋于无穷，四次根障碍依然存在。新表改变了旧列和抽样方式，第 21 步的下界条件已不满足。</p><a data-ref="11.68">§11.68　有限复算 ↗</a><a data-ref="12.559">§12.559　两类代价 ↗</a><a data-ref="12.561">§12.561　旧列条件 ↗</a></li>
+<li><h3>24　换一种分色能再降吗？ <span class="badge" data-kind="定理">下界</span></h3><p>固定整数行的目标精度，不同颜色独立抽样时，任意预先确定的扇区划分都受同阶下界限制。要再改进，需要检查不同颜色之间的相关性。</p><a data-ref="12.560">§12.560　分色下界 ↗</a><a data-ref="12.562">§12.562　加权核 ↗</a><a data-ref="12.563">§12.563　共同抽样 ↗</a></li>
+<li><h3>25　不同颜色能否共用部分基础角？ <span class="badge" data-kind="开放">开放</span></h3><p>能否设计跨颜色的相关抽样，在保住整数行补偿的同时，进一步抵消低频分数波？</p><a data-file="chapters/3-12-sector-joint-limits.md#next">§12.564　下一步 ↗</a></li>
 </ol></section>
 <article class="card">
-<div class="exp-tabs" role="group" aria-label="选择实验"><button aria-pressed="true" aria-controls="order">十二份平移</button><button aria-pressed="false" aria-controls="odd">奇分母接收</button><button aria-pressed="false" aria-controls="moving">移动接收端</button><button aria-pressed="false" aria-controls="joint">联合空间模</button><button aria-pressed="false" aria-controls="integer">倍角校正</button><button aria-pressed="false" aria-controls="growth">筛层增长</button><button aria-pressed="false" aria-controls="roots">整组根分层</button><button aria-pressed="false" aria-controls="columns">逐列分尺度</button><button aria-pressed="false" aria-controls="replicas">同分母复制</button><button aria-pressed="false" aria-controls="cascade">递归旁瓣</button><button aria-pressed="false" aria-controls="rectangular">中心补偿</button></div>
-<div id="order">
+<div class="exp-tabs" role="group" aria-label="选择实验"><button aria-pressed="true" aria-controls="sector">扇区分色</button><button aria-pressed="false" aria-controls="order">十二份平移</button><button aria-pressed="false" aria-controls="odd">奇分母接收</button><button aria-pressed="false" aria-controls="moving">移动接收端</button><button aria-pressed="false" aria-controls="joint">联合空间模</button><button aria-pressed="false" aria-controls="integer">倍角校正</button><button aria-pressed="false" aria-controls="growth">筛层增长</button><button aria-pressed="false" aria-controls="roots">整组根分层</button><button aria-pressed="false" aria-controls="columns">逐列分尺度</button><button aria-pressed="false" aria-controls="replicas">同分母复制</button><button aria-pressed="false" aria-controls="cascade">递归旁瓣</button><button aria-pressed="false" aria-controls="rectangular">中心补偿</button></div>
+<div id="sector">
+<div class="row"><h2>同一张表，分几种颜色？</h2><span class="badge" data-kind="实验">3027 个扇区</span></div>
+<p>把一圈分成 H = 3 × 1009 个扇区。第 h 个扇区按 h 除以 L 的余数着色。同色共用一份角度样本，异色独立抽样。</p>
+<div class="experiment">
+<div class="row"><span>颜色数 L</span><span class="minor" id="sector-count"></span></div>
+<div class="sector-options" role="group" aria-label="选择颜色数 L"><button data-sector-l="1" aria-pressed="false">1</button><button data-sector-l="2" aria-pressed="false">2</button><button data-sector-l="5" aria-pressed="true">5</button><button data-sector-l="7" aria-pressed="false">7</button><button data-sector-l="11" aria-pressed="false">11</button><button data-sector-l="17" aria-pressed="false">17</button><button data-sector-l="23" aria-pressed="false">23</button><button data-sector-l="37" aria-pressed="false">37</button></div>
+<svg id="sector-plot" viewBox="0 0 452 250" role="img" aria-label="上方为前 48 个扇区的分色，下方为一周期的频率权重。绿色为整数行，橙色为分数行。"></svg>
+<div class="minor">横轴为频率 j。绿色表示 j 是 1009 的倍数，橙色表示其余频率。纵轴随 L 调整，一个周期内的权重和始终为 1。</div>
+<div class="packet-sums"><div>整数行加权和<output id="sector-integer"></output></div><div>分数行加权和<output id="sector-fraction"></output></div></div>
+<div class="row sector-sum"><span>两部分合计 B</span><output id="sector-total"></output></div>
+<div class="callout" id="sector-read" aria-live="polite"></div>
+</div>
+<p>这里只看扇区分色产生的频率权重。要算完整方差，还要计入各角阶的抽样涨落，以及真实高度窗能读到哪些频率。</p>
+<details><summary>怎样算出这两个加权和？</summary>
+<p>在每个频率 j，把同色扇区的 exp(−2πijh/H) 相加并除以 H。对各色的结果取模方，再相加，得到 w<sub>j</sub>。图中画出 j 从 1 到 H 的一个周期。</p>
+<p>低频权重更大。对所有正整数 j 求和得到 B = H² ∑ w<sub>j</sub>/j²。因为 H 是 1009 的倍数，整周期平移不会改变一行的类别。</p>
+<p>正的 H 倍数贡献 π²w<sub>0</sub>/6。利用 w<sub>j</sub> = w<sub>H−j</sub> 把其余项两两配对，在 1 ≤ j &lt; H 上累加 π²w<sub>j</sub> / [2 sin²(πj/H)]。这样就计入了全部周期。</p>
+</details>
+<div class="refs"><a data-file="chapters/3-11-sector-joint.md#figure">§11.68　复算 ↗</a><a data-file="chapters/3-12-sector-joint-spectrum.md#main">§12.554　扇区频谱 ↗</a><a data-file="chapters/3-12-sector-joint-arc.md#main">§12.555　弧段恒等式 ↗</a><a data-file="chapters/3-12-sector-joint-balance.md#main">§12.559　完整方差 ↗</a></div>
+</div>
+<div id="order" hidden>
 <div class="row"><h2>十二份波叠加，哪些会消失？</h2><span class="badge" data-kind="实验">模 30</span></div>
 <p>保留一张旧表，再给十一张长表各做一次平移。用 j 选择频率，观察十二个单位向量相加后，振幅和能量怎样变化。</p>
 <div class="experiment">
@@ -572,6 +604,61 @@ function indexPage(args){
 }
 function research(){
   $('#main').innerHTML=template('frontier');
+
+  // Each color contributes a geometric sum of length q or q+1.
+  function sectorWeights(L){
+    const C=1009,H=3*C,q=Math.floor(H/L),r=H%L;
+    const w=Array.from({length:H},(_,j)=>{
+      const t=j*L%H;
+      const power=n=>t===0?n*n:(Math.sin(Math.PI*((n*t)%H)/H)/Math.sin(Math.PI*t/H))**2;
+      return ((L-r)*power(q)+r*power(q+1))/(H*H);
+    });
+    let integer=Math.PI**2*w[0]/6,fraction=0;
+    for(let j=1;j<H;j++){
+      const term=(Math.PI**2/2)*w[j]/Math.sin(Math.PI*j/H)**2;
+      if(j%C===0)integer+=term;else fraction+=term;
+    }
+    return {C,H,L,w,integer,fraction,total:integer+fraction};
+  }
+  function sectorExperiment(L){
+    const {C,H,w,integer,fraction,total}=sectorWeights(L);
+    $$('.sector-options button').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.sectorL===L)));
+    $('#sector-integer').textContent=integer.toFixed(6);
+    $('#sector-fraction').textContent=fraction.toFixed(6);
+    $('#sector-total').textContent=total.toFixed(6);
+    const count=Math.floor(H/L);
+    $('#sector-count').textContent='每色 '+count+(H%L?' 或 '+(count+1):'')+' 个扇区';
+    let html='<text x="10" y="18">前 48 个扇区</text><text x="442" y="18" text-anchor="end">L = '+L+'</text>';
+    for(let h=0;h<48;h++){
+      const c=h%L,fill=c===0?'#125d4f':'hsl('+((c*137+24)%360)+',38%,'+(c%2?58:68)+'%)';
+      html+='<rect x="'+(10+9*h)+'" y="29" width="7.7" height="22" rx="1.5" fill="'+fill+'"/>';
+    }
+    const x=j=>52+374*j/H,y=v=>214-123*v/w[0];
+    html+='<text x="10" y="77">频率权重 w<tspan dy="3" font-size="11">j</tspan></text>';
+    html+='<text x="442" y="77" text-anchor="end">w₀ = '+w[0].toFixed(6)+'</text>';
+    for(const v of [0,.5,1]){
+      const yv=y(v*w[0]);
+      html+='<path d="M52 '+yv+'H426" stroke="#cfdbd4"/><text x="45" y="'+(yv+5)+'" text-anchor="end">'+(v?(v*w[0]).toFixed(3):'0')+'</text>';
+    }
+    let stems='';
+    for(let j=1;j<H;j++){
+      if(j%C===0||w[j]===0)continue;
+      stems+='M'+x(j).toFixed(2)+' 214V'+y(w[j]).toFixed(3);
+    }
+    if(stems)html+='<path d="'+stems+'" fill="none" stroke="#b75625" stroke-width="1.8"/>';
+    for(const j of [0,C,2*C,H]){
+      const u=x(j),v=y(w[j%H]);
+      html+='<text x="'+u+'" y="237" text-anchor="middle">'+j+'</text>';
+      if(j===0)continue;
+      html+='<path d="M'+u+' 91V214" stroke="#9fbdb4" stroke-dasharray="3 3"/>';
+      html+='<path d="M'+u+' 214V'+v+'" stroke="#126456" stroke-width="3"/><circle cx="'+u+'" cy="'+v+'" r="3.5" fill="#126456"/>';
+    }
+    $('#sector-plot').innerHTML='<g fill="#354d4e" font-size="14">'+html+'</g>';
+    $('#sector-read').textContent=L===1?'全部扇区共用一个样本。只有 3027 的倍数留下来，分数行的加权和为零。':
+      '整数行的加权和降至单色时的 '+(600*integer/Math.PI**2).toFixed(1)+'%。第一组分数峰靠近 j = '+Math.round(H/L)+'，它们离低频越近，1/j² 给出的权重越大。';
+  }
+  $$('.sector-options button').forEach(b=>b.onclick=()=>sectorExperiment(+b.dataset.sectorL));
+  sectorExperiment(5);
 
   const taps=[0,2,8,14,20,26,1,11,21,3,13,23],angle=r=>-2*Math.PI*r/30;
   const waves=Array.from({length:30},(_,j)=>{

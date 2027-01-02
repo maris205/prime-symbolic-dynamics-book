@@ -83,4 +83,4 @@ python -B examples/root_order_positions.py --check
 python -B figures/henon-root-order.py
 ~~~
 
-[物理列 Fourier 变换](../examples/root_order.py) · [确定选择](../examples/root_order_choice.py) · [物理搬动](../examples/root_order_positions.py) · [绘图程序](../figures/henon-root-order.py) · [交互实验](../roadmap.html#research) · [§11.66　两个前缀](3-11-odd-scale.md#figure) · [§12.536　主结论](3-12-root-order-rule.md#main)
+[物理列 Fourier 变换](../examples/root_order.py) · [确定选择](../examples/root_order_choice.py) · [物理搬动](../examples/root_order_positions.py) · [绘图程序](../figures/henon-root-order.py) · [交互实验](../roadmap.html#research) · [§11.66　两个前缀](3-11-odd-scale.md#figure) · [§12.536　主结论](3-12-root-order-rule.md#main) · [§11.68　扇区分色](3-11-sector-joint.md#figure)

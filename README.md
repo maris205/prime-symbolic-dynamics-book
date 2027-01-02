@@ -3,7 +3,7 @@
 **从筛词的算术结构到自治与非自治动力系统，再到谱分析**  
 中文数学专著 · 三篇十二章 · 初稿于 2026 年 11 月 25 日，本版更新于 2027 年 1 月 2 日
 
-**[打开全书路线图](roadmap.html)**　选择章节查看问题和结论，按节号或关键词查正文。研究前沿页可切换十二份平移、奇分母接收、移动接收端、联合空间模等十一项实验。在本地用浏览器打开书库根目录的 <code>roadmap.html</code>，无需启动服务。页脚可切换同目录正文和 GitHub 排版。GitHub 仓库里的 HTML 链接显示源文件，下载后打开即可交互。
+**[打开全书路线图](roadmap.html)**　选择章节查看问题和结论，按节号或关键词查正文。研究前沿页可切换扇区分色、十二份平移、奇分母接收、移动接收端等十二项实验。在本地用浏览器打开书库根目录的 <code>roadmap.html</code>，无需启动服务。页脚可切换同目录正文和 GitHub 排版。GitHub 仓库里的 HTML 链接显示源文件，下载后打开即可交互。
 
 更新大纲或章节后运行 <code>python tools/build_roadmap.py</code> 重建，追加 <code>--check</code> 可核对现有页面。脚本按篇章编号扫描正文，章节导读单独维护在 [roadmap_content.json](tools/roadmap_content.json)。
 
@@ -132,6 +132,8 @@
 **让层距和奇分母一起增长，能消去哪些波？** 让整数端同时补偿越来越多的角阶与空间指标，再用奇分母接走已有旁瓣。全部整数空间行的能量可以趋零，但在指定块内抽样律下，共享同一分母仍留下 $\asymp\log b$ 的分数能量。双 Fejér 核检验则取消了早层绕数限制，给出适用于任意固定对数幂记忆的下降速度下界。[图 11.66.1](chapters/3-11-odd-scale.md#figure) · [主结论](chapters/3-12-odd-scale-rule.md#main) · [全部整数行](chapters/3-12-odd-scale-integer.md#main) · [分数模](chapters/3-12-odd-scale-fraction.md#main) · [共有素因子](chapters/3-12-odd-scale-filter.md#main) · [普遍下界](chapters/3-12-odd-scale-positive.md#main) · [任意高度与下一步](chapters/3-12-odd-scale-limits.md#main)
 
 **筛除重数能直接给每个根编号吗？** 按真实物理列的多重筛除记录递归分根，用条件均值控制每次选择。均衡分列时，每包 $H$ 个根、活动列比例 $p$ 的非倍数角阶最小费用为 $\asymp\sqrt p\log H$。十二份跨层平移可消去一片原有分数涨落，也会放大另一片。在保留指定旧列及同分母绕数系列的条件下，任意重排新增列仍有分数谱下界。[图 11.67.1](chapters/3-11-root-order.md#figure) · [主结论](chapters/3-12-root-order-rule.md#main) · [不可省的费用](chapters/3-12-root-order-lower.md#main) · [确定选择](chapters/3-12-root-order-budget.md#main) · [抵消与放大](chapters/3-12-root-order-return.md#main) · [分数谱下界](chapters/3-12-root-order-floor.md#main) · [下一步](chapters/3-12-root-order-limits.md#main)
+
+**从第一张表起同时改变基础角和物理位置，会发生什么？** 用筛除记录选择共用组、根编号和配位顺序，同色扇区在远处复用相同的基础角。按乘积选取整数标签后，整数能量趋零，分数能量低于保留指定旧列时的条件下界。给定本次整数精度，异色独立抽样的任意分组都有同阶的完整谱下界，仍未突破四次根。[图 11.68.1](chapters/3-11-sector-joint.md#figure) · [主结论](chapters/3-12-sector-joint-rule.md#main) · [共同生成](chapters/3-12-sector-joint-table.md#main) · [弧段恒等式](chapters/3-12-sector-joint-arc.md#main) · [两部分能量](chapters/3-12-sector-joint-balance.md#main) · [分组下界](chapters/3-12-sector-joint-optimal.md#main) · [同一标签的对照](chapters/3-12-sector-joint-geometry.md#main) · [聚集条件](chapters/3-12-sector-joint-crowd.md#main) · [下一步](chapters/3-12-sector-joint-limits.md#main)
 
 **先读[全书主线与核心假设](framework.md)。** 其中用同一个模 30 的例子串起筛词、层间更新和谱读数，并列出把模型用于真实素数所需的额外估计。各章内容、原论文出处和图表另有索引。[全书大纲](outline.md) · [原论文对照](source-audit.md) · [图录与绘图代码](figures/README.md)
 

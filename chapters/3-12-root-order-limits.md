@@ -34,4 +34,4 @@ $$
 
 这个次序把最先需要改变的约束放到了接收端的基础角和列位置上。还可以另行考察含 $C$ 的复合分母，此时要重新核对投影的分离性。
 
-[§12.536　主结论](3-12-root-order-rule.md#main) · [§11.67　复算](3-11-root-order.md#figure) · [§12.547　共同锥下界](3-12-root-order-floor.md#main) · [交互路线图](../roadmap.html#research)
+[§12.536　主结论](3-12-root-order-rule.md#main) · [§11.67　复算](3-11-root-order.md#figure) · [§12.547　共同锥下界](3-12-root-order-floor.md#main) · [交互路线图](../roadmap.html#research) · [§12.549　共同生成](3-12-sector-joint-rule.md#main)
