@@ -149,6 +149,8 @@
 
 第 11.66 节显示两轮奇分母接收消去已有旁瓣的效果。用 <code>python figures/henon-odd-scale.py</code> 生成。[图 11.66.1](henon-odd-scale.png) · [读图与复算](../chapters/3-11-odd-scale.md#run)
 
+第 11.67 节比较根的物理次序、非倍数角阶的有限费用和十二份平移的频率响应。用 <code>python figures/henon-root-order.py</code> 生成。[图 11.67.1](henon-root-order.png) · [读图与复算](../chapters/3-11-root-order.md#run)
+
 在书稿根目录运行以下命令可生成两张中文图。脚本使用 Python 3、NumPy、Matplotlib，图 8 的程序会输出实际计数。重算图 9 的原始 notebook 还使用 SciPy。八份 notebook 保留归档的输入、输出及内核元数据，可直接在书稿目录中打开。
 
 ~~~sh

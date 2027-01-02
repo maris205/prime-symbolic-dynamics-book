@@ -3,7 +3,7 @@
 **从筛词的算术结构到自治与非自治动力系统，再到谱分析**  
 中文数学专著 · 三篇十二章 · 初稿于 2026 年 11 月 25 日，本版更新于 2027 年 1 月 2 日
 
-**[打开全书路线图](roadmap.html)**　选择章节查看问题和结论，按节号或关键词查正文。研究前沿页可切换奇分母接收、移动接收端、联合空间模、倍角校正等十项实验。在本地用浏览器打开书库根目录的 <code>roadmap.html</code>，无需启动服务。页脚可切换同目录正文和 GitHub 排版。GitHub 仓库里的 HTML 链接显示源文件，下载后打开即可交互。
+**[打开全书路线图](roadmap.html)**　选择章节查看问题和结论，按节号或关键词查正文。研究前沿页可切换十二份平移、奇分母接收、移动接收端、联合空间模等十一项实验。在本地用浏览器打开书库根目录的 <code>roadmap.html</code>，无需启动服务。页脚可切换同目录正文和 GitHub 排版。GitHub 仓库里的 HTML 链接显示源文件，下载后打开即可交互。
 
 更新大纲或章节后运行 <code>python tools/build_roadmap.py</code> 重建，追加 <code>--check</code> 可核对现有页面。脚本按篇章编号扫描正文，章节导读单独维护在 [roadmap_content.json](tools/roadmap_content.json)。
 
@@ -130,6 +130,8 @@
 **跟随不同早层的两端能否消去分数模？** 提前三层与六层，主绕数相差八倍，共有筛孔与各自的筛孔一起确定同频指标。固定每块分布，改变两端符号的相关性，新增分数能量可趋零，完整归一化方差从 $\asymp\log b$ 降到 $\asymp1$。在早层绕数整除 $f$ 时，若后层非整数商只占固定个数的固定倍率层距区间，任意重排仍有四次根下界。[图 11.65.1](chapters/3-11-moving-receivers.md#figure) · [主定理](chapters/3-12-moving-receivers-rule.md#main) · [地址与频率](chapters/3-12-moving-receivers-match.md#main) · [相消](chapters/3-12-moving-receivers-energy.md#main) · [旧表限制](chapters/3-12-moving-receivers-thin.md#main) · [位置权重](chapters/3-12-moving-receivers-weight.md#main) · [多窗下界](chapters/3-12-moving-receivers-guard.md#main) · [分母尺度](chapters/3-12-moving-receivers-scales.md#main) · [下一步](chapters/3-12-moving-receivers-limits.md#main)
 
 **让层距和奇分母一起增长，能消去哪些波？** 让整数端同时补偿越来越多的角阶与空间指标，再用奇分母接走已有旁瓣。全部整数空间行的能量可以趋零，但在指定块内抽样律下，共享同一分母仍留下 $\asymp\log b$ 的分数能量。双 Fejér 核检验则取消了早层绕数限制，给出适用于任意固定对数幂记忆的下降速度下界。[图 11.66.1](chapters/3-11-odd-scale.md#figure) · [主结论](chapters/3-12-odd-scale-rule.md#main) · [全部整数行](chapters/3-12-odd-scale-integer.md#main) · [分数模](chapters/3-12-odd-scale-fraction.md#main) · [共有素因子](chapters/3-12-odd-scale-filter.md#main) · [普遍下界](chapters/3-12-odd-scale-positive.md#main) · [任意高度与下一步](chapters/3-12-odd-scale-limits.md#main)
+
+**筛除重数能直接给每个根编号吗？** 按真实物理列的多重筛除记录递归分根，用条件均值控制每次选择。均衡分列时，每包 $H$ 个根、活动列比例 $p$ 的非倍数角阶最小费用为 $\asymp\sqrt p\log H$。十二份跨层平移可消去一片原有分数涨落，也会放大另一片。在保留指定旧列及同分母绕数系列的条件下，任意重排新增列仍有分数谱下界。[图 11.67.1](chapters/3-11-root-order.md#figure) · [主结论](chapters/3-12-root-order-rule.md#main) · [不可省的费用](chapters/3-12-root-order-lower.md#main) · [确定选择](chapters/3-12-root-order-budget.md#main) · [抵消与放大](chapters/3-12-root-order-return.md#main) · [分数谱下界](chapters/3-12-root-order-floor.md#main) · [下一步](chapters/3-12-root-order-limits.md#main)
 
 **先读[全书主线与核心假设](framework.md)。** 其中用同一个模 30 的例子串起筛词、层间更新和谱读数，并列出把模型用于真实素数所需的额外估计。各章内容、原论文出处和图表另有索引。[全书大纲](outline.md) · [原论文对照](source-audit.md) · [图录与绘图代码](figures/README.md)
 

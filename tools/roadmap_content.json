@@ -154,7 +154,8 @@
       {"title": "§11.63　前七个倍角与中心旁瓣", "file": "chapters/3-11-integer-growth.md#figure", "kind": "实验"},
       {"title": "§11.64　联合空间模与分数模对照", "file": "chapters/3-11-joint-modes.md#figure", "kind": "实验"},
       {"title": "§11.65　两个移动接收端的逐频抵消", "file": "chapters/3-11-moving-receivers.md#figure", "kind": "实验"},
-      {"title": "§11.66　两个前缀的奇分母接收", "file": "chapters/3-11-odd-scale.md#figure", "kind": "实验"}
+      {"title": "§11.66　两个前缀的奇分母接收", "file": "chapters/3-11-odd-scale.md#figure", "kind": "实验"},
+      {"title": "§11.67　同一批根，换一种物理次序", "file": "chapters/3-11-root-order.md#figure", "kind": "实验"}
     ]
   },
   {
@@ -162,7 +163,7 @@
     "name": "谱的可辨识性与长期问题",
     "short": "谱与零点",
     "question": "让不同筛层的波互相抵消，能把完整计数的均方根误差压到四次根以下吗？",
-    "result": "在本章返回模型中，若 0 < α < 1/2，逐块原权重有界，记忆长度至多按层号的对数平方增长，则所有充分高的窗口都有四次根下界。",
+    "result": "在本章返回模型中，若 0 < α < 1/2，逐块原权重有界，记忆长度至多按层号的对数平方增长，则所有充分高的窗口都有四次根下界。对 0 < α < 1/3 的奇分母日程，保留指定旧列与抽样律且只接入规定的同分母支路时，后层重排仍受分数模下界限制。",
     "next": "更长记忆下一般网络能否沿稀疏高度子列突破下界？自伴谱与黎曼零点的对应仍待证明。",
     "read": [
       {"title": "§12.3　用两条带标签的对角线恢复位置", "file": "chapters/3-12-spectral-identifiability.md#refill-gram-inverse", "kind": "定理"},
@@ -222,7 +223,15 @@
       {"title": "§12.531　共有素因子的必要数量", "file": "chapters/3-12-odd-scale-filter.md#main", "kind": "定理"},
       {"title": "§12.534　双 Fejér 核下界", "file": "chapters/3-12-odd-scale-positive.md#main", "kind": "定理"},
       {"title": "§12.535　对数幂记忆与任意高度", "file": "chapters/3-12-odd-scale-limits.md#main", "kind": "定理"},
-      {"title": "§12.535　根编号与抽样涨落", "file": "chapters/3-12-odd-scale-limits.md#next", "kind": "开放"}
+      {"title": "§12.536　根编号的代价与跨尺度抵消", "file": "chapters/3-12-root-order-rule.md#main", "kind": "定理"},
+      {"title": "§12.538　非倍数角阶的对数下界", "file": "chapters/3-12-root-order-lower.md#main", "kind": "定理"},
+      {"title": "§12.539　用筛除重数递归分配根编号", "file": "chapters/3-12-root-order-tree.md#main", "kind": "构造"},
+      {"title": "§12.540　非倍数角阶的原权重上界", "file": "chapters/3-12-root-order-budget.md#main", "kind": "定理"},
+      {"title": "§12.541　同一张旧表和十一张长表", "file": "chapters/3-12-root-order-sieve.md#main", "kind": "构造"},
+      {"title": "§12.543　消掉一类原始分数涨落，同时保留整数行", "file": "chapters/3-12-root-order-return.md#main", "kind": "定理"},
+      {"title": "§12.544　同一奇分母的公共网格", "file": "chapters/3-12-root-order-lift.md#main", "kind": "构造"},
+      {"title": "§12.547　保留指定旧列时的分数模下界", "file": "chapters/3-12-root-order-floor.md#main", "kind": "定理"},
+      {"title": "§12.548　从第一张表起联合生成基础角与物理列", "file": "chapters/3-12-root-order-limits.md#next", "kind": "开放"}
     ]
   }
 ]

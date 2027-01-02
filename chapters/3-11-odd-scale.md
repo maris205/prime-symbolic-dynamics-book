@@ -41,4 +41,4 @@ python -B examples/odd_scale.py --check
 python -B figures/henon-odd-scale.py
 ~~~
 
-[实验脚本](../examples/odd_scale.py) · [绘图程序](../figures/henon-odd-scale.py) · [交互实验](../roadmap.html#research) · [§11.65　移动接收端](3-11-moving-receivers.md#figure) · [§12.524　主结论](3-12-odd-scale-rule.md#main)
+[实验脚本](../examples/odd_scale.py) · [绘图程序](../figures/henon-odd-scale.py) · [交互实验](../roadmap.html#research) · [§11.65　移动接收端](3-11-moving-receivers.md#figure) · [§12.524　主结论](3-12-odd-scale-rule.md#main) · [§11.67　物理列中的根编号](3-11-root-order.md#figure)

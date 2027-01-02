@@ -55,4 +55,4 @@ $$
 
 [整组根的分层抽样](3-12-root-strata-kernel.md#main)已经给出相关限制。只靠在推导中把角阶换成 $Hk$ 不能推出实际列同时满足这三项。本组尚未突破完整谱的四次根障碍，也没有建立自伴谱与黎曼零点的对应。
 
-[§12.524　主结论](3-12-odd-scale-rule.md#main) · [§11.66　复算](3-11-odd-scale.md#figure) · [§12.534　普遍下界](3-12-odd-scale-positive.md#main) · [交互路线图](../roadmap.html#research)
+[§12.524　主结论](3-12-odd-scale-rule.md#main) · [§11.66　复算](3-11-odd-scale.md#figure) · [§12.534　普遍下界](3-12-odd-scale-positive.md#main) · [交互路线图](../roadmap.html#research) · [§12.536　根编号与物理列](3-12-root-order-rule.md#main)

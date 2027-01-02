@@ -270,6 +270,8 @@
 
 第 11.66 节精确合并两个前缀的奇数行旁瓣，比较两次接收后的剩余条数和平方和，另验双 Fejér 恒等式。[图 11.66.1](chapters/3-11-odd-scale.md#figure) · [复算](chapters/3-11-odd-scale.md#run)
 
+第 11.67 节比较顺排和递归分根的物理空间读数，逐步核对确定选择与十二份平移。[图 11.67.1](chapters/3-11-root-order.md#figure) · [复算](chapters/3-11-root-order.md#run)
+
 ### 第 12 章　谱的可辨识性与长期问题
 
 固定要恢复的读数，在允许的窗口中检验它是否由所选谱观测唯一决定。第十章的一对同谱窗口给出反例，带平移的矩阵元则恢复指定的两点计数。从有限层走向长期增长率需要指定时钟和归一化。自然筛的长期谱与素数误差项的联系仍属开放问题。[第十二章正文](chapters/3-12-spectral-identifiability.md)
@@ -581,6 +583,12 @@
 第 12.528–12.531 节在原权重下计算所有整数空间行与分数行，再考察多个分母共用素因子的影响。[误差](chapters/3-12-odd-scale-budget.md#main) · [整数谱](chapters/3-12-odd-scale-integer.md#main) · [分数谱](chapters/3-12-odd-scale-fraction.md#main) · [两点平移](chapters/3-12-odd-scale-filter.md#main)
 
 第 12.532–12.535 节去掉早层绕数限制，构造多角阶和多空间行的联合检验，推广到任意高度窗。[实际网格](chapters/3-12-odd-scale-grid.md#main) · [角窗](chapters/3-12-odd-scale-mask.md#main) · [双 Fejér 下界](chapters/3-12-odd-scale-positive.md#main) · [对数幂记忆与下一步](chapters/3-12-odd-scale-limits.md#main)
+
+第 12.536–12.540 节求非倍数角阶的最小原权重，给出由筛除重数和费用控制的确定配对。[主结论](chapters/3-12-root-order-rule.md#main) · [整包与位置](chapters/3-12-root-order-bundle.md#main) · [对数下界](chapters/3-12-root-order-lower.md#main) · [递归分根](chapters/3-12-root-order-tree.md#main) · [上界与条件均值](chapters/3-12-root-order-budget.md#main)
+
+第 12.541–12.543 节把短表和十一张长表放回实际层位，计算同一批原始涨落的去向。[实际分列](chapters/3-12-root-order-sieve.md#main) · [地址及尾项](chapters/3-12-root-order-address.md#main) · [平移乘子](chapters/3-12-root-order-return.md#main)
+
+第 12.544–12.548 节保留指定旧列，放开新根的排序、位置和跨块关联，对合并后的分数谱作下界。[公共网格](chapters/3-12-root-order-lift.md#main) · [旧角带](chapters/3-12-root-order-trim.md#main) · [局部计数](chapters/3-12-root-order-cover.md#main) · [共同锥下界](chapters/3-12-root-order-floor.md#main) · [适用范围与下一步](chapters/3-12-root-order-limits.md#main)
 
 ## 核心命题之间的依赖
 

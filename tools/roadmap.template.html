@@ -82,11 +82,17 @@ footer a{margin-right:16px}footer a:hover{text-decoration:underline}
 .research .note{border-top:1px solid var(--edge);padding-top:16px;margin-top:18px}
 .experiment{padding:18px 0}.experiment input{width:100%;accent-color:var(--leaf)}.experiment svg{display:block;width:100%;margin-top:12px}
 .experiment output{font:600 25px var(--mono);color:var(--leaf)}
-.exp-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;padding:4px;margin:0 0 17px;background:#edf1ed;border-radius:8px}
-.exp-tabs button{font-size:14px;padding:7px 3px;border-radius:6px}
+.exp-tabs{display:flex;container-type:inline-size;flex-wrap:wrap;gap:5px;padding:4px;margin:0 0 17px;background:#edf1ed;border-radius:8px}
+.exp-tabs button{flex:1 0 max(77px,22%);font-size:14px;padding:7px 3px;border-radius:6px}
+@container (min-width:490px){.exp-tabs button{flex-basis:15%}}
 .exp-tabs button[aria-pressed="true"]{background:#15594d;color:white}
-@media(min-width:441px){.exp-tabs{grid-template-columns:repeat(5,minmax(0,1fr))}}
-@media(max-width:440px){.exp-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+#order .row{flex-wrap:wrap;gap:6px}#order p{font-size:14px;color:var(--sub);margin-top:9px}
+#order .experiment{padding:14px 0 4px}#order input{display:block;margin:0 0 5px;height:26px}
+#order output{font-size:19px}#order svg{max-width:535px;margin:10px auto 2px}
+#order .refs{margin-top:10px}#order .packet-sums output{display:block;color:inherit;margin-top:4px}
+.order-picks{display:flex;gap:6px}.order-picks button{flex:1;padding:4px 0;font-size:13px;border:1px solid var(--edge);border-radius:6px}
+.order-picks button[aria-pressed="true"]{background:#fbf2e9;color:var(--rust);border-color:#d5ab86;font-weight:600}
+@media(max-width:440px){.exp-tabs button{flex-basis:max(71px,22%)}}
 #odd .row{flex-wrap:wrap;gap:6px}#odd p{font-size:14px;color:var(--sub);margin-top:9px}
 #odd .experiment{padding:14px 0 4px}#odd input{display:block;margin:0 0 5px;height:26px}
 #odd output{font-size:19px}#odd svg{max-width:535px;margin:5px auto}
@@ -198,8 +204,8 @@ footer a{margin-right:16px}footer a:hover{text-decoration:underline}
 <div class="legend"><span>按章阅读，或从感兴趣的问题进入</span><a href="#index">全部条目 →</a></div>
 </section>
 <a class="focus" href="#research">
-<svg viewBox="0 0 120 60" aria-hidden="true"><path d="M3 48H117" stroke="#a8d4c0"/><path d="M11 48V44 M19 48V41 M28 48V36 M37 48V26 M46 48V12 M74 48V12 M83 48V26 M92 48V36 M101 48V41 M109 48V44" stroke="#e8bd79" stroke-width="4"/><circle cx="60" cy="48" r="5" fill="#15483d" stroke="#95d7bf" stroke-width="2"/></svg>
-<div><small>研究前沿　/　§12.524–535</small><strong>整数行趋零后，能量留在了哪里？</strong></div><i>↗</i></a>
+<svg viewBox="0 0 120 60" aria-hidden="true"><path d="M3 48H117" stroke="#a8d4c0"/><path d="M7 48V12.0 M14 48V45.0 M21 48V45.0 M28 48V32.3 M35 48V45.0 M42 48V34.3 M49 48V44.4 M56 48V45.0 M63 48V45.0 M70 48V39.8 M77 48V34.3 M84 48V45.0 M91 48V34.1 M98 48V45.0 M105 48V45.0" stroke="#e8bd79" stroke-width="4"/><circle cx="112" cy="48" r="5" fill="#15483d" stroke="#95d7bf" stroke-width="2"/></svg>
+<div><small>研究前沿　/　§12.536–548</small><strong>重排根编号，能消去原有的分数波吗？</strong></div><i>↗</i></a>
 <div class="bottom"><span>按问题读</span><a href="#index?q=间隙">素数间隙</a><a href="#index?q=Hénon">Hénon 映射</a><a href="#index?q=重整化">重整化</a><a href="#index?q=四次根">四次根下界</a></div>
 </div>
 <aside class="card detail" aria-live="polite" id="detail"></aside>
@@ -235,11 +241,33 @@ footer a{margin-right:16px}footer a:hover{text-decoration:underline}
 <li><h3>16　共享分母能覆盖多少位置？ <span class="badge" data-kind="定理">下界</span></h3><p>在相同早层条件下，即使后层位置任意，只让分母在一个二倍区间内变化也保留四次根下界。</p><a data-ref="12.522">§12.522　分母尺度 ↗</a></li>
 <li><h3>17　让奇分母接走已有旁瓣 <span class="badge" data-kind="构造">构造</span></h3><p>整数比补偿中心，奇分母逐轮缩小旁瓣。全部整数空间行可以趋零，但指定抽样在分数行上留下增长的能量。</p><a data-ref="12.529">§12.529　整数行 ↗</a><a data-ref="12.530">§12.530　分数行 ↗</a><a data-ref="12.531">§12.531　共有因子 ↗</a></li>
 <li><h3>18　去掉早层的绕数限制 <span class="badge" data-kind="定理">下界</span></h3><p>两个非负核分别检验角阶与空间列。对任意固定对数幂记忆，完整均方根至少为常数乘 R 的四次根除以三重对数的平方。</p><a data-ref="12.534">§12.534　双正核 ↗</a><a data-ref="12.535">§12.535　任意高度 ↗</a></li>
-<li><h3>19　能否把旧涨落集中到可相遇的角阶？ <span class="badge" data-kind="开放">开放</span></h3><p>下一步同时检查根编号、物理列位置和未命中的角阶。</p><a data-file="chapters/3-12-odd-scale-limits.md#next">§12.535　根编号 ↗</a></li>
+<li><h3>19　把根编号排进物理列 <span class="badge" data-kind="定理">同阶界</span></h3><p>每 H 个活动位置用完一组根。角阶是 H 的倍数时，编号顺序没有影响。递归拆分相邻的根，可以把非倍数角阶的原权重费用控制在 √p log(2H) 量级。这里 p 是活动列比例。区间计数偏差有界时，下界同阶。</p><a data-ref="12.536">§12.536　主结论 ↗</a><a data-ref="12.538">§12.538　每档下界 ↗</a><a data-ref="12.540">§12.540　原权重 ↗</a></li>
+<li><h3>20　十一张长表与一张旧表 <span class="badge" data-kind="构造">构造</span></h3><p>在 0 &lt; α &lt; 1/3 的奇分母日程中，用十二个平移选择频率。对标签 d 与 30 互素的指定投影，整数波得到保留。余数 15 的分数波几乎相消，余数 0 的能量增至约 144 倍。合计的分数模能量仍与 S 同阶，按这组日程 S 约为 (log b)/192。</p><a data-ref="11.67">§11.67　物理次序 ↗</a><a data-ref="12.541">§12.541　实际筛层 ↗</a><a data-ref="12.543">§12.543　平移选择 ↗</a></li>
+<li><h3>21　所有后层一起抵消 <span class="badge" data-kind="定理">下界</span></h3><p>沿用上一步的奇分母日程，保留指定旧列和抽样律，逐块原权重有界，且测量范围只接入规定的同分母支路。即使任意关联这些后层，分数模的归一化方差仍至少为常数乘 S<sup>5/6</sup>。这组条件下仍有四次根障碍。</p><a data-ref="12.544">§12.544　保留条件 ↗</a><a data-ref="12.547">§12.547　共同下界 ↗</a></li>
+<li><h3>22　从第一张表起就改变抽样呢？ <span class="badge" data-kind="开放">开放</span></h3><p>让基础角与物理列号共同生成，能否保留整数端补偿，改变旧点在小矩形里的聚集程度，同时压低全部分数模？</p><a data-file="chapters/3-12-root-order-limits.md#next">§12.548　下一步 ↗</a></li>
 </ol></section>
 <article class="card">
-<div class="exp-tabs" role="group" aria-label="选择实验"><button aria-pressed="true" aria-controls="odd">奇分母接收</button><button aria-pressed="false" aria-controls="moving">移动接收端</button><button aria-pressed="false" aria-controls="joint">联合空间模</button><button aria-pressed="false" aria-controls="integer">倍角校正</button><button aria-pressed="false" aria-controls="growth">筛层增长</button><button aria-pressed="false" aria-controls="roots">整组根分层</button><button aria-pressed="false" aria-controls="columns">逐列分尺度</button><button aria-pressed="false" aria-controls="replicas">同分母复制</button><button aria-pressed="false" aria-controls="cascade">递归旁瓣</button><button aria-pressed="false" aria-controls="rectangular">中心补偿</button></div>
-<div id="odd">
+<div class="exp-tabs" role="group" aria-label="选择实验"><button aria-pressed="true" aria-controls="order">十二份平移</button><button aria-pressed="false" aria-controls="odd">奇分母接收</button><button aria-pressed="false" aria-controls="moving">移动接收端</button><button aria-pressed="false" aria-controls="joint">联合空间模</button><button aria-pressed="false" aria-controls="integer">倍角校正</button><button aria-pressed="false" aria-controls="growth">筛层增长</button><button aria-pressed="false" aria-controls="roots">整组根分层</button><button aria-pressed="false" aria-controls="columns">逐列分尺度</button><button aria-pressed="false" aria-controls="replicas">同分母复制</button><button aria-pressed="false" aria-controls="cascade">递归旁瓣</button><button aria-pressed="false" aria-controls="rectangular">中心补偿</button></div>
+<div id="order">
+<div class="row"><h2>十二份波叠加，哪些会消失？</h2><span class="badge" data-kind="实验">模 30</span></div>
+<p>保留一张旧表，再给十一张长表各做一次平移。用 j 选择频率，观察十二个单位向量相加后，振幅和能量怎样变化。</p>
+<div class="experiment">
+<div class="row"><label for="order-j">频率余数 j</label><output id="order-index" for="order-j"></output></div>
+<input type="range" min="0" max="29" step="1" value="15" id="order-j" aria-describedby="order-read">
+<div class="order-picks" role="group" aria-label="跳到典型频率"><button data-order-j="0">0　同相</button><button data-order-j="1">1　保留</button><button data-order-j="15">15　相消</button></div>
+<svg id="order-plot" viewBox="0 0 452 218" role="img" aria-label="左图是十二个相位在单位圆上的位置，右图是三十个余数的合振幅"></svg>
+<div class="minor">圆周上的数字表示重合份数。右图橙色标出所选余数，横轴为 j，虚线对应原振幅 1。</div>
+<div class="packet-sums"><div>振幅倍率 |P|<output id="order-amplitude" for="order-j"></output></div><div>能量倍率 |P|²<output id="order-power" for="order-j"></output></div></div>
+<div class="callout" id="order-read" aria-live="polite"></div>
+</div>
+<p>取 z = exp(−2πij/30)，把十二项 z<sup>u</sup> 相加得到 P。原件的指数为 0，其余分三组（2，8，14，20，26）、（1，11，21）和（3，13，23）。</p>
+<p>与 30 互素的 8 个余数都给出 P = 1，另有 8 个偶数也如此。当标签 d 与 30 互素、接收素数 C &gt; 5 时，整数行 j = dC 落在第一组。</p>
+<p>共 16 行保持原波，1 行相消，13 行增强。若每行原振幅都为 1，等权总能量从 30 增至 360。完整方差还要计入真实列的位置误差和各频率的原权重。</p>
+
+<p class="minor">实际列只能整格平移。在单独的搬动实验中，j = 15 的理想振幅为零。旧周期由 257 增至 65,537 时，每包的最大残差从 0.185 降到 0.000741。<a data-file="chapters/3-11-root-order.md#positions">查看物理列的计算 ↗</a></p>
+<div class="refs"><a data-file="chapters/3-11-root-order.md#figure">§11.67　复算 ↗</a><a data-file="chapters/3-12-root-order-return.md#main">§12.543　十二份返回 ↗</a><a data-file="chapters/3-12-root-order-floor.md#main">§12.547　分数模下界 ↗</a></div>
+</div>
+<div id="odd" hidden>
 <div class="row"><h2>奇分母接走了哪些旁瓣？</h2><span class="badge" data-kind="实验">空间比 65</span></div>
 <p>两个筛孔前缀各补偿一半中心。保持整数端固定，逐轮接入两对奇分母，观察原来每一条旁瓣的去留。</p>
 <div class="experiment">
@@ -544,6 +572,56 @@ function indexPage(args){
 }
 function research(){
   $('#main').innerHTML=template('frontier');
+
+  const taps=[0,2,8,14,20,26,1,11,21,3,13,23],angle=r=>-2*Math.PI*r/30;
+  const waves=Array.from({length:30},(_,j)=>{
+    const counts=Array(30).fill(0);
+    let re=0,im=0;
+    for(const u of taps){
+      const r=u*j%30;
+      counts[r]++;
+      re+=Math.cos(angle(r));im+=Math.sin(angle(r));
+    }
+    return {counts,amplitude:Math.hypot(re,im)};
+  });
+  function twelveTaps(){
+    const j=+$('#order-j').value,{counts,amplitude}=waves[j];
+    const fmt=x=>String(+x.toFixed(5));
+    $('#order-index').textContent=j;
+    $('#order-amplitude').textContent=fmt(amplitude);
+    $('#order-power').textContent=fmt(amplitude**2);
+    $$('.order-picks button').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.orderJ===j)));
+    let html='<text x="98" y="18">十二项的相位</text><text x="333" y="18">合振幅 |P|</text>';
+    html+='<circle cx="98" cy="108" r="66" fill="#f3f7f4" stroke="#bfd2c8"/>';
+    counts.forEach((n,r)=>{
+      const x=Math.cos(angle(r)),y=Math.sin(angle(r)),u=98+66*x,v=108+66*y;
+      if(n)html+='<path d="M98 108L'+u+' '+v+'" stroke="#88afa4" stroke-width="1.6"/>';
+      html+='<circle cx="'+u+'" cy="'+v+'" r="'+(n?4.7:1.7)+'" fill="'+(n?'#126456':'#b7c9c1')+'"/>';
+      if(n>1)html+='<text x="'+(98+82*x)+'" y="'+(113+82*y)+'" font-weight="600">'+n+'</text>';
+    });
+    html+='<circle cx="98" cy="108" r="3" fill="#375f58"/><text x="98" y="208">'+counts.filter(Boolean).length+' 个方向</text>';
+    const xOf=t=>223+t*7.43,yOf=a=>176-a*11.5;
+    html+='<rect x="'+(xOf(j)-4)+'" y="30" width="8" height="152" fill="#f7e6d5" rx="3"/>';
+    for(const a of [0,6,12]){
+      const y=yOf(a);
+      html+='<path d="M218 '+y+'H443" stroke="#cbd9d1"/><text x="204" y="'+(y+5)+'">'+a+'</text>';
+    }
+    html+='<path d="M218 '+yOf(1)+'H443" stroke="#97b3aa" stroke-dasharray="3 2"/>';
+    waves.forEach(({amplitude:a},t)=>{
+      const x=xOf(t),y=yOf(a),fill=t===j?'#ae4e24':'#287e6b';
+      if(a<1e-10)html+='<circle cx="'+x+'" cy="176" r="3" stroke="'+fill+'" stroke-width="2" fill="#fffefa"/>';
+      else html+='<rect x="'+(x-2.6)+'" y="'+y+'" width="5.2" height="'+(176-y)+'" rx="1" fill="'+fill+'"/>';
+      if(t%5===0||t===29)html+='<text x="'+x+'" y="199">'+t+'</text>';
+    });
+    $('#order-plot').innerHTML='<g fill="#354d4e" text-anchor="middle" font-size="14">'+html+'</g>';
+    $('#order-read').textContent=j===0?'十二项全部同向，振幅相加为 12，能量放大到 144 倍。':
+      j===15?'六个偶数次幂给出 +1，六个奇数次幂给出 −1。这条波完全相消。':
+      j%3&&j%5?(j%2?'j 与 30 互素。':'j 是偶数，但与 15 互素。')+'五项绕成正五边形，两组三项各成正三角形。三组各自相消，恰好留下原件 P = 1。':
+      (j%3===0?'两组三项各自同向，五项相消。':'五项同向，两组三项各自相消。')+'加上原件后，这条波的能量变为原来的 '+fmt(amplitude**2)+' 倍。';
+  }
+  $('#order-j').oninput=twelveTaps;
+  $$('.order-picks button').forEach(b=>b.onclick=()=>{$('#order-j').value=b.dataset.orderJ;twelveTaps()});
+  twelveTaps();
 
   function oddScale(){
     const round=+$('#odd-round').value;
