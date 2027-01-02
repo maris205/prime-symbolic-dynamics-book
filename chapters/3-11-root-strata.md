@@ -55,4 +55,4 @@ python -B figures/henon-root-strata.py
 
 [绘图脚本](../figures/henon-root-strata.py)只使用新增读数的条件方差。实验未加入旧表、条件均值平方和其他频带，不检验渐近常数。完整方差的下界另见[§12.473](3-12-root-strata-bound.md#main)。
 
-[§11.60　逐列尺度](3-11-column-scales.md#figure) · [§12.463　联合分层](3-12-root-strata-rule.md#main) · [交互实验](../roadmap.html#research)
+[§11.60　逐列尺度](3-11-column-scales.md#figure) · [§12.463　联合分层](3-12-root-strata-rule.md#main) · [交互实验](../roadmap.html#research) · [§11.62　双坐标取根](3-11-growth-exponent.md#figure)

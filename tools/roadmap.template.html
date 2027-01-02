@@ -82,8 +82,8 @@ footer a{margin-right:16px}footer a:hover{text-decoration:underline}
 .research .note{border-top:1px solid var(--edge);padding-top:16px;margin-top:18px}
 .experiment{padding:18px 0}.experiment input{width:100%;accent-color:var(--leaf)}.experiment svg{display:block;width:100%;margin-top:12px}
 .experiment output{font:600 25px var(--mono);color:var(--leaf)}
-.exp-tabs{display:flex;gap:5px;padding:4px;margin:0 0 17px;background:#edf1ed;border-radius:8px}
-.exp-tabs button{flex:1 1 auto;font-size:14px;padding:7px 3px;border-radius:6px}
+.exp-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;padding:4px;margin:0 0 17px;background:#edf1ed;border-radius:8px}
+.exp-tabs button{font-size:14px;padding:7px 3px;border-radius:6px}
 .exp-tabs button[aria-pressed="true"]{background:#15594d;color:white}
 .experiment .callout{padding:10px 13px;border-radius:7px;background:var(--light);margin-top:12px;font-size:14px}
 #roots p{font-size:14px;color:var(--sub);margin-top:9px}
@@ -109,7 +109,18 @@ footer a{margin-right:16px}footer a:hover{text-decoration:underline}
 #columns .experiment{padding:12px 0}#columns p{font-size:14px;color:var(--sub);margin-top:9px}
 #columns .row{gap:6px;flex-wrap:wrap}#columns select{padding:4px 9px;font-size:14px}
 #columns .gains span{font-size:13px}#columns .gains output{font-size:clamp(13px,1.2vw,17px)}
-@media(max-width:1080px){.exp-tabs{display:grid;grid-template-columns:1fr 1fr}.exp-tabs button:first-child{grid-column:1/-1}}
+#growth p{font-size:14px;color:var(--sub);margin-top:9px}
+#growth .row{flex-wrap:wrap;gap:6px}#growth .experiment{padding:14px 0}
+#growth input{display:block;margin:4px 0 6px;height:28px}
+#growth .powers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+#growth .powers div{padding:9px 12px;background:var(--light);border-radius:7px;color:var(--leaf);font-size:14px}
+#growth .powers div:first-child{background:#fbf2e9;color:var(--rust)}
+#growth .powers b{display:block;font-size:13px}#growth .powers b:before{content:"";display:inline-block;width:16px;border-top:2px solid;vertical-align:middle;margin-right:7px}
+#growth .powers div:first-child b:before{border-top-style:dashed}
+#growth .powers output{display:block;margin-top:3px;font-size:21px;color:inherit}
+#growth svg{max-width:550px;margin:10px auto 0}
+#growth .refs{margin-top:10px}
+@media(max-width:440px){.exp-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}#growth .powers div{padding:8px}#growth .powers b{font-size:12px}}
 @media(min-width:821px) and (max-width:1024px){#columns .gains{grid-template-columns:1fr}#columns .gains span{display:flex;align-items:center;justify-content:space-between;padding:5px 10px}}
 .gains{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin:13px 0}
 .gains span{padding:10px 4px;background:#fbf2e9;color:#96431e;border-radius:7px;font-size:13px;text-align:center}
@@ -154,8 +165,8 @@ footer a{margin-right:16px}footer a:hover{text-decoration:underline}
 <div class="legend"><span>按章阅读，或从感兴趣的问题进入</span><a href="#index">全部条目 →</a></div>
 </section>
 <a class="focus" href="#research">
-<svg viewBox="0 0 120 60" aria-hidden="true"><path d="M2 33H118" stroke="#a8d4c0" opacity=".5"/><path d="M7 33v-2m9 2v-6m9 6v-3m9 3V23m9 10V12m9 21V5m16 28V5m9 28V12m9 21V23m9 10v-3m9 3v-6m9 6v-2" stroke="#95d7bf" stroke-width="3" stroke-linecap="round"/><path d="M16 33v3m18-3v5m9-5v10m9-10v16m16-16v16m9-16v10m9-10v5m18-5v3" stroke="#e8bd79" stroke-width="3" stroke-linecap="round"/><circle cx="60" cy="33" r="3.3" stroke="#fcdf9b" stroke-width="2" fill="#173f3e"/></svg>
-<div><small>研究前沿　/　§12.463–474</small><strong>整组根联合分层，波动转移到了哪些角阶？</strong></div><i>↗</i></a>
+<svg viewBox="0 0 120 60" aria-hidden="true"><path d="M4 23H116M40 6V55M60 6V55" stroke="#a8d4c0" opacity=".5"/><path d="M5 9L115 53" stroke="#e8bd79" stroke-width="2.5" stroke-dasharray="5 4"/><path d="M5 7L115 39" stroke="#95d7bf" stroke-width="2.5"/><circle cx="40" cy="23" r="3.5" fill="#e8bd79"/><circle cx="60" cy="23" r="3.5" fill="#95d7bf"/></svg>
+<div><small>研究前沿　/　§12.475–486</small><strong>筛层增长多快，单锥下界还会增大？</strong></div><i>↗</i></a>
 <div class="bottom"><span>按问题读</span><a href="#index?q=间隙">素数间隙</a><a href="#index?q=Hénon">Hénon 映射</a><a href="#index?q=重整化">重整化</a><a href="#index?q=四次根">四次根下界</a></div>
 </div>
 <aside class="card detail" aria-live="polite" id="detail"></aside>
@@ -182,11 +193,47 @@ footer a{margin-right:16px}footer a:hover{text-decoration:underline}
 <li><h3>07　让同一次筛除决定各列的尺度</h3><p>按模三、模五的重数分配尺度，能把负交叉项铺成连续频带。固定旧表时，要让完整归一化方差有界，新增质量至少要与 S 同阶。</p><a data-ref="12.452">§12.452　负响应 ↗</a><a data-ref="12.457">§12.457　线性门槛 ↗</a></li>
 <li><h3>08　把连续补偿排进真实列</h3><p>允许连续补偿时，质量 T 可将指定旧投影的最小能量降至 S/T 量级。逐列独立抽样能逼近旧投影，却放大了新周期独有的非倍数角阶。</p><a data-ref="12.459">§12.459　同阶界 ↗</a><a data-ref="12.461">§12.461　新角阶 ↗</a></li>
 <li><h3>09　让整组根共同分层 <span class="badge" data-kind="定理">下界</span></h3><p>保留旧表，每个指定分母至多接入 d 个同分母后层。若逐块原权重一致有界，完整归一化方差至少为常数乘 S/(1+d²)。原日程满足 d = O(√S)，仍有四次根下界。</p><a data-ref="12.463">§12.463　主结论 ↗</a><a data-ref="12.473">§12.473　方差下界 ↗</a></li>
-<li><h3>10　后层数和旧表能否一起调整？ <span class="badge" data-kind="开放">开放</span></h3><p>怎样改变后层数与旧表规模的关系，才能让更多筛层共同抵消波动，同时控制每块的原权重？</p><a data-ref="12.474">§12.474　下一步 ↗</a></li>
+<li><h3>10　同时给空间和角度取根 <span class="badge" data-kind="定理">下界</span></h3><p>把不同周期的波放到同一张网格上。即使用满后层，只要 β &lt; 1/2，指定支路的单锥下界仍随 b 增长。保留原目标且整数端总活动质量有界时，目标倍角对所有 0 &lt; β &lt; 1 都给出完整归一化方差的正下界。</p><a data-ref="12.475">§12.475　主结论 ↗</a><a data-ref="12.479">§12.479　目标倍角 ↗</a><a data-ref="12.485">§12.485　单锥下界 ↗</a></li>
+<li><h3>11　单锥下界还能提高吗？ <span class="badge" data-kind="开放">开放</span></h3><p>在 β 达到或超过 1/2 后，怎样估计同一频率锥内仍然存在的波动？</p><a data-ref="12.486">§12.486　下一步 ↗</a></li>
 </ol></section>
 <article class="card">
-<div class="exp-tabs"><button aria-pressed="true" aria-controls="roots">整组根分层</button><button aria-pressed="false" aria-controls="columns">逐列分尺度</button><button aria-pressed="false" aria-controls="replicas">同分母复制</button><button aria-pressed="false" aria-controls="cascade">递归旁瓣</button><button aria-pressed="false" aria-controls="rectangular">中心补偿</button></div>
-<div id="roots">
+<div class="exp-tabs" role="group" aria-label="选择实验"><button aria-pressed="true" aria-controls="growth">筛层增长</button><button aria-pressed="false" aria-controls="roots">整组根分层</button><button aria-pressed="false" aria-controls="columns">逐列分尺度</button><button aria-pressed="false" aria-controls="replicas">同分母复制</button><button aria-pressed="false" aria-controls="cascade">递归旁瓣</button><button aria-pressed="false" aria-controls="rectangular">中心补偿</button></div>
+<div id="growth">
+<div class="row"><h2>增加筛层，哪条下界还会增长？</h2><span class="badge" data-kind="实验">尺度比较</span></div>
+<p>用满后层时，层数 d ≍ D ≍ (log b)<sup>β</sup>，旧表的归一化量 S ≍ (log b)<sup>1−β</sup>。拖动 β，比较两个单锥下界中 log b 的主幂指数。</p>
+<div class="experiment">
+<div class="row"><label for="growth-beta">后层数的增长指数 β</label><output id="growth-value" for="growth-beta"></output></div>
+<input type="range" id="growth-beta" min="0.10" max="0.90" step="0.01" value="0.40" aria-describedby="growth-explain">
+<div class="powers">
+<div><b>旧式　1 − 3β</b><output id="growth-old" for="growth-beta" aria-label="旧式主幂指数"></output></div>
+<div><b>新式　1 − 2β</b><output id="growth-new" for="growth-beta" aria-label="新式主幂指数"></output></div>
+</div>
+<svg id="growth-plot" viewBox="0 0 432 246" role="img" aria-label="主幂指数随 β 下降。旧式虚线在三分之一处过零，新式实线在二分之一处过零。">
+<rect x="145" y="18" width="75" height="199" fill="#edf5ee"/>
+<path d="M40 20H400M40 160H400" stroke="#d7dfd9"/>
+<path d="M40 20V217H400M40 90H400" fill="none" stroke="#7c908b"/>
+<path d="M145 18V217M220 18V217" stroke="#819b93" stroke-dasharray="3 4"/>
+<g font-size="16" fill="#415c5a" text-anchor="middle">
+<text x="21" y="26">1</text><text x="21" y="96">0</text><text x="21" y="166">−1</text>
+<text x="40" y="237">0.10</text><text x="145" y="237">1/3</text><text x="220" y="237">1/2</text><text x="400" y="237">0.90</text><text x="419" y="218">β</text>
+</g>
+<path d="M40 41L400 209" stroke="#a8532b" stroke-width="2.7" stroke-dasharray="7 5"/>
+<path d="M40 34L400 146" stroke="#126456" stroke-width="2.7"/>
+<circle cx="145" cy="90" r="4" fill="#a8532b"/><circle cx="220" cy="90" r="4" fill="#126456"/>
+<g id="growth-cursor">
+<path d="M0 18V217" stroke="#192f32" stroke-width="1.5"/>
+<circle id="growth-old-dot" r="5.5" fill="#a8532b" stroke="white" stroke-width="2"/>
+<circle id="growth-new-dot" r="5.5" fill="#126456" stroke="white" stroke-width="2"/>
+</g>
+</svg>
+<div class="callout" id="growth-explain" aria-live="polite"></div>
+<p>旧式的尺度为 S/d²。双取根给出的新下界为常数乘 S/[d log²(2d)]。图中省略常数和对数因子，曲线只描述下界的主幂指数，不能用来读出实际方差。</p>
+</div>
+<div class="refs"><a data-ref="11.62">§11.62　双取根实验 ↗</a><a data-ref="12.475">§12.475　主结论 ↗</a><a data-ref="12.485">§12.485　新下界 ↗</a></div>
+<p class="note">完整谱还包括目标倍角。在预定的稀疏高度窗上，保留原目标且整数端总活动质量有界时，对每个 0 &lt; β &lt; 1，完整归一化方差仍有正的常数下界。</p>
+<div class="refs"><a data-ref="12.479">§12.479　目标倍角 ↗</a><a data-ref="12.486">§12.486　下一步 ↗</a></div>
+</div>
+<div id="roots" hidden>
 <div class="row"><h2>倍数角阶减弱了，波动去了哪里？</h2><span class="badge" data-kind="实验">有限频带</span></div>
 <p>每组 17 个根。锁定时全组共用一次抽样，分层时每个根各取一个分位区间。哪些角阶能和旧波重合？只有 17 的倍数。</p>
 <div class="experiment">
@@ -390,6 +437,21 @@ function indexPage(args){
 }
 function research(){
   $('#main').innerHTML=template('frontier');
+  function growth(){
+    const beta=Number($('#growth-beta').value),oldPower=1-3*beta,newPower=1-2*beta;
+    $('#growth-value').textContent=beta.toFixed(2);
+    $('#growth-old').textContent=oldPower.toFixed(2);
+    $('#growth-new').textContent=newPower.toFixed(2);
+    $('#growth-cursor').setAttribute('transform','translate('+(40+450*(beta-.1))+' 0)');
+    $('#growth-old-dot').setAttribute('cy',90-70*oldPower);
+    $('#growth-new-dot').setAttribute('cy',90-70*newPower);
+    $('#growth-explain').textContent=beta<1/3
+      ?'β 小于 1/3。两条下界都随 b 增长，新式的主幂指数更高。'
+      :beta<.5?'在 1/3 和 1/2 之间，旧式趋零，新下界仍趋于无穷。'
+      :beta===.5?'β 等于 1/2。新式主幂指数为零，分母仍有 log²(2d)，所以这条下界也趋零。'
+      :'β 大于 1/2。两条单锥下界都趋零，仅凭它们无法判断锥内能量是否下降。';
+  }
+  $('#growth-beta').oninput=growth;growth();
   // examples/root_strata.py compute(): j = 1,...,9, each row split by 17 | k'.
   const rootData={
     locked:[

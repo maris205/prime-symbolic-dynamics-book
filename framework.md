@@ -216,4 +216,6 @@ $$
 
 整组根提升到最长前缀后可同时读取倍数阶和非倍数阶。用两次角带分层与逐块原权重，保留固定比例的旧原子，使至多 $d$ 个同分母后层能接近它们的总质量按全组平均只有 $O(1+d^2)$。在固定旧表和本组的同分母日程下有 $V_*\gg S/(1+d^2)$，允许根、包及层之间任意相关。[频率合并](chapters/3-12-root-strata-lift.md#main) · [角带覆盖](chapters/3-12-root-strata-cover.md#main) · [零角阶](chapters/3-12-root-strata-axis.md#main) · [按层合计](chapters/3-12-root-strata-test.md#main) · [四次根下界](chapters/3-12-root-strata-bound.md#main) · [范围](chapters/3-12-root-strata-limits.md#main)
 
+当物理周期大于短表周期，在空间和角坐标同时取根可以恢复每个真实列的离散质量。把邻近新点也放进测试向量，按局部点数分档并控制频率重叠，在固定旧表的同分母模型中得到 $\mathcal E_C\gg S/[d_+\log^2(2d_+)]$，$d_+=\max(1,d)$。这条指定锥下界独立于完整模型的目标倍角限制。[增长问题](chapters/3-12-growth-exponent-rule.md#main) · [倍角射线](chapters/3-12-growth-exponent-target.md#main) · [双坐标](chapters/3-12-growth-exponent-lift.md#main) · [平移计数](chapters/3-12-growth-exponent-shift.md#main) · [邻域](chapters/3-12-growth-exponent-peak.md#main) · [下界](chapters/3-12-growth-exponent-bound.md#main) · [端点](chapters/3-12-growth-exponent-limits.md#main)
+
 原生成元和上述几种离散模型都未给出希尔伯特–波利亚所需的谱。仍待解决的是整轮平均差 $D_z$ 的精确渐近、临界分布的精确维数，以及自然素数窗中同一间距在奇偶序号之间的抵消强度。[两状态历史权重](chapters/3-12-henon-history.md#repeats)在 $p^2,p^3,pq$ 三处均未能给出正确的欧拉系数。仍需说明哪一种返回机制能产生这些系数。最终要独立构造自伴算子及其定义域，并证明谱与全部非平凡零点经 $\rho\mapsto(\rho-\tfrac12)/i$ 变换后的数值和重数相符。

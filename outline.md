@@ -260,6 +260,8 @@
 
 第 11.61 节比较整包锁根和分层抽样在倍数阶与非倍数阶的条件方差。[图 11.61.1](chapters/3-11-root-strata.md#figure) · [复算](chapters/3-11-root-strata.md#run)
 
+第 11.62 节比较两张在指定射线整数行上读数相同的表，检验分数行的能量。[图 11.62.1](chapters/3-11-growth-exponent.md#figure) · [复算](chapters/3-11-growth-exponent.md#run)
+
 ### 第 12 章　谱的可辨识性与长期问题
 
 固定要恢复的读数，在允许的窗口中检验它是否由所选谱观测唯一决定。第十章的一对同谱窗口给出反例，带平移的矩阵元则恢复指定的两点计数。从有限层走向长期增长率需要指定时钟和归一化。自然筛的长期谱与素数误差项的联系仍属开放问题。[第十二章正文](chapters/3-12-spectral-identifiability.md)
@@ -541,6 +543,12 @@
 第 12.468–12.471 节由逐块原权重估计能够接近旧角的新增质量，允许任意活动列掩码。[双正核](chapters/3-12-root-strata-kernel.md#main) · [粗带覆盖](chapters/3-12-root-strata-cover.md#main) · [空间轴](chapters/3-12-root-strata-axis.md#main) · [细带分层](chapters/3-12-root-strata-split.md#main)
 
 第 12.472–12.474 节保留旧表，允许最多 $d$ 个同分母后层，证明 $V_*\gg S/(1+d^2)$。[联合删带](chapters/3-12-root-strata-test.md#main) · [完整谱与新增角阶](chapters/3-12-root-strata-bound.md#main) · [逼近连续密度的代价](chapters/3-12-root-strata-limits.md#main)
+
+第 12.475–12.479 节让后层数和旧表规模同时增长，区分局部负相关与目标倍角的质量下界。[主结论](chapters/3-12-growth-exponent-rule.md#main) · [增长日程](chapters/3-12-growth-exponent-grid.md#main) · [三叉负相关](chapters/3-12-growth-exponent-negative.md#main) · [未命中的波](chapters/3-12-growth-exponent-fixed.md#main) · [重做整数端](chapters/3-12-growth-exponent-target.md#main)
+
+第 12.480–12.483 节保留物理周期中的分数空间指标，按等质量原子计算正核的对角项。[双坐标提升](chapters/3-12-growth-exponent-lift.md#main) · [可接近质量](chapters/3-12-growth-exponent-near.md#main) · [反向斜率](chapters/3-12-growth-exponent-kernel.md#main) · [移位计数](chapters/3-12-growth-exponent-shift.md#main)
+
+第 12.484–12.486 节按局部点数选择测试尺度，证明指定锥的下界并检验 $\beta=1/2$ 附近的慢变化。[局部选点](chapters/3-12-growth-exponent-peak.md#main) · [全部尺度合并](chapters/3-12-growth-exponent-bound.md#main) · [端点附近](chapters/3-12-growth-exponent-limits.md#main)
 
 ## 核心命题之间的依赖
 
