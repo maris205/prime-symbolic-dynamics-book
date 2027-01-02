@@ -268,6 +268,8 @@
 
 第 11.65 节用两个不同物理层对核验共用分母的五条频率，比较同号、独立与反号的条件均值能量。[图 11.65.1](chapters/3-11-moving-receivers.md#figure) · [复算](chapters/3-11-moving-receivers.md#run)
 
+第 11.66 节精确合并两个前缀的奇数行旁瓣，比较两次接收后的剩余条数和平方和，另验双 Fejér 恒等式。[图 11.66.1](chapters/3-11-odd-scale.md#figure) · [复算](chapters/3-11-odd-scale.md#run)
+
 ### 第 12 章　谱的可辨识性与长期问题
 
 固定要恢复的读数，在允许的窗口中检验它是否由所选谱观测唯一决定。第十章的一对同谱窗口给出反例，带平移的矩阵元则恢复指定的两点计数。从有限层走向长期增长率需要指定时钟和归一化。自然筛的长期谱与素数误差项的联系仍属开放问题。[第十二章正文](chapters/3-12-spectral-identifiability.md)
@@ -573,6 +575,12 @@
 第 12.516–12.518 节在保持单块分布时比较完整方差，再估计既有抽样涨落能进入共同投影的部分。[原权重](chapters/3-12-moving-receivers-budget.md#main) · [交叉项](chapters/3-12-moving-receivers-energy.md#main) · [共同投影的容量](chapters/3-12-moving-receivers-thin.md#main)
 
 第 12.519–12.523 节按实际层距合计原权重，用多张空间窗检测同一个早层，给出任意后层网络的必要条件。[位置加权](chapters/3-12-moving-receivers-weight.md#main) · [统一角窗](chapters/3-12-moving-receivers-cover.md#main) · [多窗下界](chapters/3-12-moving-receivers-guard.md#main) · [分母尺度](chapters/3-12-moving-receivers-scales.md#main) · [下一步](chapters/3-12-moving-receivers-limits.md#main)
+
+第 12.524–12.527 节让整数比处理中心，奇分母递归接走已有旁瓣。[主结论](chapters/3-12-odd-scale-rule.md#main) · [层距与分母](chapters/3-12-odd-scale-plan.md#main) · [偏移选择](chapters/3-12-odd-scale-crt.md#main) · [物理块数与相位](chapters/3-12-odd-scale-table.md#main)
+
+第 12.528–12.531 节在原权重下计算所有整数空间行与分数行，再考察多个分母共用素因子的影响。[误差](chapters/3-12-odd-scale-budget.md#main) · [整数谱](chapters/3-12-odd-scale-integer.md#main) · [分数谱](chapters/3-12-odd-scale-fraction.md#main) · [两点平移](chapters/3-12-odd-scale-filter.md#main)
+
+第 12.532–12.535 节去掉早层绕数限制，构造多角阶和多空间行的联合检验，推广到任意高度窗。[实际网格](chapters/3-12-odd-scale-grid.md#main) · [角窗](chapters/3-12-odd-scale-mask.md#main) · [双 Fejér 下界](chapters/3-12-odd-scale-positive.md#main) · [对数幂记忆与下一步](chapters/3-12-odd-scale-limits.md#main)
 
 ## 核心命题之间的依赖
 

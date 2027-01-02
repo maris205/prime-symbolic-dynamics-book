@@ -85,6 +85,14 @@ footer a{margin-right:16px}footer a:hover{text-decoration:underline}
 .exp-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;padding:4px;margin:0 0 17px;background:#edf1ed;border-radius:8px}
 .exp-tabs button{font-size:14px;padding:7px 3px;border-radius:6px}
 .exp-tabs button[aria-pressed="true"]{background:#15594d;color:white}
+@media(min-width:441px){.exp-tabs{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(max-width:440px){.exp-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+#odd .row{flex-wrap:wrap;gap:6px}#odd p{font-size:14px;color:var(--sub);margin-top:9px}
+#odd .experiment{padding:14px 0 4px}#odd input{display:block;margin:0 0 5px;height:26px}
+#odd output{font-size:19px}#odd svg{max-width:535px;margin:5px auto}
+#odd .minor{margin:5px 0 10px}#odd .refs{margin-top:10px}
+#odd .packet-sums output{display:block;color:inherit;margin-top:4px}
+#odd .guide{display:flex;justify-content:space-between;color:var(--sub);font-size:12px;margin-top:-5px}
 .experiment .callout{padding:10px 13px;border-radius:7px;background:var(--light);margin-top:12px;font-size:14px}
 #roots p{font-size:14px;color:var(--sub);margin-top:9px}
 #roots .row{gap:6px;flex-wrap:wrap}#roots .experiment{padding:15px 0}
@@ -191,7 +199,7 @@ footer a{margin-right:16px}footer a:hover{text-decoration:underline}
 </section>
 <a class="focus" href="#research">
 <svg viewBox="0 0 120 60" aria-hidden="true"><path d="M3 48H117" stroke="#a8d4c0"/><path d="M11 48V44 M19 48V41 M28 48V36 M37 48V26 M46 48V12 M74 48V12 M83 48V26 M92 48V36 M101 48V41 M109 48V44" stroke="#e8bd79" stroke-width="4"/><circle cx="60" cy="48" r="5" fill="#15483d" stroke="#95d7bf" stroke-width="2"/></svg>
-<div><small>研究前沿　/　§12.512–523</small><strong>不同筛层的分数波如何逐频抵消？</strong></div><i>↗</i></a>
+<div><small>研究前沿　/　§12.524–535</small><strong>整数行趋零后，能量留在了哪里？</strong></div><i>↗</i></a>
 <div class="bottom"><span>按问题读</span><a href="#index?q=间隙">素数间隙</a><a href="#index?q=Hénon">Hénon 映射</a><a href="#index?q=重整化">重整化</a><a href="#index?q=四次根">四次根下界</a></div>
 </div>
 <aside class="card detail" aria-live="polite" id="detail"></aside>
@@ -225,11 +233,28 @@ footer a{margin-right:16px}footer a:hover{text-decoration:underline}
 <li><h3>14　让两个接收端跟着不同早层移动 <span class="badge" data-kind="构造">构造</span></h3><p>主绕数相差八倍，提前三层和六层的两端可读到同一条分数波。固定每块的联合分布，只把共用符号反向，新增的分数能量就趋于零。</p><a data-ref="12.512">§12.512　双端返回 ↗</a><a data-ref="12.518">§12.518　旧表限制 ↗</a></li>
 <li><h3>15　按实际层距核算原权重 <span class="badge" data-kind="定理">下界</span></h3><p>早层绕数整除基准绕数时，若非整数商只分布在固定个数、固定倍率的层距区间内，任意跨层关联仍保留四次根下界。</p><a data-ref="12.519">§12.519　位置权重 ↗</a><a data-ref="12.521">§12.521　多窗检验 ↗</a></li>
 <li><h3>16　共享分母能覆盖多少位置？ <span class="badge" data-kind="定理">下界</span></h3><p>在相同早层条件下，即使后层位置任意，只让分母在一个二倍区间内变化也保留四次根下界。</p><a data-ref="12.522">§12.522　分母尺度 ↗</a></li>
-<li><h3>17　不同层距的接收端能否合力消去奇数行？ <span class="badge" data-kind="开放">开放</span></h3><p>在同一早层检验多个尺度，分别追踪中心、共同旁瓣和没有伙伴的奇数空间模。</p><a data-ref="12.523">§12.523　下一步 ↗</a></li>
+<li><h3>17　让奇分母接走已有旁瓣 <span class="badge" data-kind="构造">构造</span></h3><p>整数比补偿中心，奇分母逐轮缩小旁瓣。全部整数空间行可以趋零，但指定抽样在分数行上留下增长的能量。</p><a data-ref="12.529">§12.529　整数行 ↗</a><a data-ref="12.530">§12.530　分数行 ↗</a><a data-ref="12.531">§12.531　共有因子 ↗</a></li>
+<li><h3>18　去掉早层的绕数限制 <span class="badge" data-kind="定理">下界</span></h3><p>两个非负核分别检验角阶与空间列。对任意固定对数幂记忆，完整均方根至少为常数乘 R 的四次根除以三重对数的平方。</p><a data-ref="12.534">§12.534　双正核 ↗</a><a data-ref="12.535">§12.535　任意高度 ↗</a></li>
+<li><h3>19　能否把旧涨落集中到可相遇的角阶？ <span class="badge" data-kind="开放">开放</span></h3><p>下一步同时检查根编号、物理列位置和未命中的角阶。</p><a data-file="chapters/3-12-odd-scale-limits.md#next">§12.535　根编号 ↗</a></li>
 </ol></section>
 <article class="card">
-<div class="exp-tabs" role="group" aria-label="选择实验"><button aria-pressed="true" aria-controls="moving">移动接收端</button><button aria-pressed="false" aria-controls="joint">联合空间模</button><button aria-pressed="false" aria-controls="integer">倍角校正</button><button aria-pressed="false" aria-controls="growth">筛层增长</button><button aria-pressed="false" aria-controls="roots">整组根分层</button><button aria-pressed="false" aria-controls="columns">逐列分尺度</button><button aria-pressed="false" aria-controls="replicas">同分母复制</button><button aria-pressed="false" aria-controls="cascade">递归旁瓣</button><button aria-pressed="false" aria-controls="rectangular">中心补偿</button></div>
-<div id="moving">
+<div class="exp-tabs" role="group" aria-label="选择实验"><button aria-pressed="true" aria-controls="odd">奇分母接收</button><button aria-pressed="false" aria-controls="moving">移动接收端</button><button aria-pressed="false" aria-controls="joint">联合空间模</button><button aria-pressed="false" aria-controls="integer">倍角校正</button><button aria-pressed="false" aria-controls="growth">筛层增长</button><button aria-pressed="false" aria-controls="roots">整组根分层</button><button aria-pressed="false" aria-controls="columns">逐列分尺度</button><button aria-pressed="false" aria-controls="replicas">同分母复制</button><button aria-pressed="false" aria-controls="cascade">递归旁瓣</button><button aria-pressed="false" aria-controls="rectangular">中心补偿</button></div>
+<div id="odd">
+<div class="row"><h2>奇分母接走了哪些旁瓣？</h2><span class="badge" data-kind="实验">空间比 65</span></div>
+<p>两个筛孔前缀各补偿一半中心。保持整数端固定，逐轮接入两对奇分母，观察原来每一条旁瓣的去留。</p>
+<div class="experiment">
+<div class="row"><label for="odd-round">接收轮数</label><output id="odd-step" for="odd-round"></output></div>
+<input type="range" min="0" max="2" step="1" value="1" id="odd-round" aria-describedby="odd-read">
+<div class="guide"><span>仅整数端</span><span>接入 11、13</span><span>再接入 5、7</span></div>
+<svg id="odd-plot" viewBox="0 0 448 230" role="img" aria-label="两个前缀中非零偏移的正负振幅，灰色短线是已消掉的旁瓣"></svg>
+<div class="minor">横轴按各前缀的原始偏移排序。绿线为正，橙线为负，灰线表示已经相消。各自的中心已扣除。</div>
+<div class="packet-sums"><div>剩余旁瓣数<output id="odd-count" for="odd-round"></output></div><div>加权旁瓣平方和<output id="odd-power" for="odd-round"></output></div></div>
+<div class="callout" id="odd-read" aria-live="polite"></div>
+</div>
+<p>这是有限多项式的精确频率配对。实际抽样还会激发分数空间行，这些行决定了本次构造的完整方差。</p>
+<div class="refs"><a data-ref="11.66">§11.66　复算 ↗</a><a data-ref="12.529">§12.529　整数行 ↗</a><a data-ref="12.530">§12.530　分数行 ↗</a></div>
+</div>
+<div id="moving" hidden>
 <div class="row"><h2>两个筛层能否逐频相消？</h2><span class="badge" data-kind="实验">五条分数波</span></div>
 <p>两端分别跟随提前 3 层和 6 层的主绕数，在不同物理块读到同一组分数波。拖动高度看各自读哪一层，再调节两个符号的相关性。</p>
 <div class="experiment">
@@ -519,6 +544,45 @@ function indexPage(args){
 }
 function research(){
   $('#main').innerHTML=template('frontier');
+
+  function oddScale(){
+    const round=+$('#odd-round').value;
+    const chosen=[[],[11n,13n],[11n,13n,5n,7n]][round];
+    const periods=[247110827n,64027983688118969n],shifts=[[36608,29330],[-8294,-9660]];
+    const tri=[1,2,3,2,1],terms=[];
+    for(let v=-4;v<=4;v++){
+      const c=tri.reduce((sum,x,i)=>sum+x*(tri[i-v]||0),0);
+      terms.push([v*10010,4*c]);
+    }
+    let count=0,power=0,plot='<g font-size="14" fill="#405d58">';
+    for(let i=0;i<2;i++){
+      const g=periods[i],mid=67+109*i;
+      let packet=terms;
+      for(const d of shifts[i]){
+        packet=packet.flatMap(([n,x])=>[[n-d,-x/2],[n,x],[n+d,-x/2]]);
+      }
+      packet=packet.filter(([n])=>n!==0).sort((a,b)=>a[0]-b[0]);
+      let kept=0;
+      plot+='<path d="M7 '+mid+'h434" stroke="#c8d3ce"/>';
+      for(const [index,[n,c]] of packet.entries()){
+        const x=11+5.39*index,removed=chosen.some(p=>(g+BigInt(n))%p===0n);
+        const color=removed?'#dbe1dc':c>0?'#126456':'#b45020';
+        plot+='<path class="'+(removed?'cancelled':'survivor')+'" d="M'+x+' '+mid+'v'+(-c*.98)+'" stroke="'+color+'" stroke-width="3"/>';
+        if(!removed){
+          power+=(c/152)**2*(1+Number(n)/Number(g))**(-1.5);
+          kept++;
+        }
+      }
+      count+=kept;
+      plot+='<text x="7" y="'+(mid-48)+'" font-weight="bold">'+(i?'长前缀':'短前缀')+'</text><text text-anchor="end" x="440" y="'+(mid-48)+'">保留 '+kept+' / 80</text>';
+    }
+    $('#odd-plot').innerHTML=plot+'</g>';
+    $('#odd-step').textContent=round;
+    $('#odd-count').textContent=count;
+    $('#odd-power').textContent=power.toFixed(6);
+    $('#odd-read').textContent=['两端在中心各贡献 1/2，正好补掉目标的 −1。此时两端合计留下 160 条旁瓣。','第一轮消去 108 条。短前缀上偏移 29330 的振幅为 −1/4，分母 11 的接收端恰好补上 +1/4。','第二轮再消去 36 条，没有新增频率。剩下 16 条来自两组平方 Fejér 包络。'][round];
+  }
+  $('#odd-round').oninput=oddScale;oddScale();
 
   function movingReceivers(){
     const t=+$('#move-t').value,rho=+$('#move-rho').value;

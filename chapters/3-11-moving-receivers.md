@@ -50,4 +50,4 @@ python -B examples/moving_receivers.py --check
 python -B figures/henon-moving-receivers.py
 ~~~
 
-[实验脚本](../examples/moving_receivers.py) · [绘图程序](../figures/henon-moving-receivers.py) · [交互实验](../roadmap.html#research) · [§11.64　联合表](3-11-joint-modes.md#figure) · [§12.512　移动接收端](3-12-moving-receivers-rule.md#main)
+[实验脚本](../examples/moving_receivers.py) · [绘图程序](../figures/henon-moving-receivers.py) · [交互实验](../roadmap.html#research) · [§11.64　联合表](3-11-joint-modes.md#figure) · [§12.512　移动接收端](3-12-moving-receivers-rule.md#main) · [§11.66　奇分母接收](3-11-odd-scale.md#figure)

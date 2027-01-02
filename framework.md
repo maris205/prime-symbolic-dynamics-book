@@ -224,4 +224,6 @@ $$
 
 两个接收端跟随提前量不同的早层，主绕数比用二的幂补偿位置差。共同频率容许分数空间模的负交叉项。对一般网络，按层距的倒数累计每个绕数的原权重，再以同一角窗检验许多互不相交的空间周期。早层绕数整除基准绕数时，这给出稀疏高度子列上的下界。[相遇条件](chapters/3-12-moving-receivers-match.md#main) · [双端相位](chapters/3-12-moving-receivers-table.md#main) · [完整方差](chapters/3-12-moving-receivers-energy.md#main) · [加权限制](chapters/3-12-moving-receivers-weight.md#main) · [空间窗平均](chapters/3-12-moving-receivers-guard.md#main) · [分母尺度](chapters/3-12-moving-receivers-scales.md#main)
 
+整数商的中心补偿可以与跨尺度的奇分母接收同时实现，整数空间谱的能量整体趋零。在指定抽样下，重复使用分母只使很少的角阶得以跨前缀相遇。一般返回可用空间正核分开目标各列，再用角正核限制其余原子的负贡献。这给出不限制早层绕数的完整谱下界。[分谱比较](chapters/3-12-odd-scale-rule.md#main) · [整数行](chapters/3-12-odd-scale-integer.md#main) · [跨前缀相遇](chapters/3-12-odd-scale-fraction.md#main) · [素因子限制](chapters/3-12-odd-scale-filter.md#main) · [双正核](chapters/3-12-odd-scale-positive.md#main) · [任意高度](chapters/3-12-odd-scale-limits.md#main)
+
 原生成元和上述几种离散模型都未给出希尔伯特–波利亚所需的谱。仍待解决的是整轮平均差 $D_z$ 的精确渐近、临界分布的精确维数，以及自然素数窗中同一间距在奇偶序号之间的抵消强度。[两状态历史权重](chapters/3-12-henon-history.md#repeats)在 $p^2,p^3,pq$ 三处均未能给出正确的欧拉系数。仍需说明哪一种返回机制能产生这些系数。最终要独立构造自伴算子及其定义域，并证明谱与全部非平凡零点经 $\rho\mapsto(\rho-\tfrac12)/i$ 变换后的数值和重数相符。

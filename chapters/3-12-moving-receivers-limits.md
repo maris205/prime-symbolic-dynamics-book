@@ -30,4 +30,4 @@ $$
 
 所需检验量是[各位置的完整读数](3-12-moving-receivers-guard.md#main)及其余频率的总和。仅使 $\mathscr D$ 发散，或仅让一组共同旁瓣消失，都不足以推出 $V_*\to0$。
 
-[§12.512　主结论](3-12-moving-receivers-rule.md#main) · [§11.65　复算](3-11-moving-receivers.md#figure) · [§12.521　多窗下界](3-12-moving-receivers-guard.md#main) · [§12.522　分母尺度](3-12-moving-receivers-scales.md#main) · [交互路线图](../roadmap.html#research)
+[§12.512　主结论](3-12-moving-receivers-rule.md#main) · [§11.65　复算](3-11-moving-receivers.md#figure) · [§12.521　多窗下界](3-12-moving-receivers-guard.md#main) · [§12.522　分母尺度](3-12-moving-receivers-scales.md#main) · [交互路线图](../roadmap.html#research) · [§12.524　跨尺度奇分母返回](3-12-odd-scale-rule.md#main)

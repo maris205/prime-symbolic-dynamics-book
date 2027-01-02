@@ -153,7 +153,8 @@
       {"title": "§11.62　双坐标取根与分数空间模", "file": "chapters/3-11-growth-exponent.md#figure", "kind": "实验"},
       {"title": "§11.63　前七个倍角与中心旁瓣", "file": "chapters/3-11-integer-growth.md#figure", "kind": "实验"},
       {"title": "§11.64　联合空间模与分数模对照", "file": "chapters/3-11-joint-modes.md#figure", "kind": "实验"},
-      {"title": "§11.65　两个移动接收端的逐频抵消", "file": "chapters/3-11-moving-receivers.md#figure", "kind": "实验"}
+      {"title": "§11.65　两个移动接收端的逐频抵消", "file": "chapters/3-11-moving-receivers.md#figure", "kind": "实验"},
+      {"title": "§11.66　两个前缀的奇分母接收", "file": "chapters/3-11-odd-scale.md#figure", "kind": "实验"}
     ]
   },
   {
@@ -213,7 +214,15 @@
       {"title": "§12.519　按层距加权的必要条件", "file": "chapters/3-12-moving-receivers-weight.md#main", "kind": "定理"},
       {"title": "§12.521　多窗方差下界", "file": "chapters/3-12-moving-receivers-guard.md#main", "kind": "定理"},
       {"title": "§12.522　分母尺度的必要条件", "file": "chapters/3-12-moving-receivers-scales.md#main", "kind": "定理"},
-      {"title": "§12.523　跨尺度的奇数空间模", "file": "chapters/3-12-moving-receivers-limits.md#next", "kind": "开放"}
+      {"title": "§12.523　跨尺度的奇数空间模", "file": "chapters/3-12-moving-receivers-limits.md#next", "kind": "问题"},
+      {"title": "§12.524　跨尺度奇分母返回", "file": "chapters/3-12-odd-scale-rule.md#main", "kind": "定理"},
+      {"title": "§12.526　递归接走旧旁瓣", "file": "chapters/3-12-odd-scale-crt.md#main", "kind": "构造"},
+      {"title": "§12.529　全部整数空间行趋零", "file": "chapters/3-12-odd-scale-integer.md#main", "kind": "定理"},
+      {"title": "§12.530　跨前缀的抽样涨落", "file": "chapters/3-12-odd-scale-fraction.md#main", "kind": "定理"},
+      {"title": "§12.531　共有素因子的必要数量", "file": "chapters/3-12-odd-scale-filter.md#main", "kind": "定理"},
+      {"title": "§12.534　双 Fejér 核下界", "file": "chapters/3-12-odd-scale-positive.md#main", "kind": "定理"},
+      {"title": "§12.535　对数幂记忆与任意高度", "file": "chapters/3-12-odd-scale-limits.md#main", "kind": "定理"},
+      {"title": "§12.535　根编号与抽样涨落", "file": "chapters/3-12-odd-scale-limits.md#next", "kind": "开放"}
     ]
   }
 ]
