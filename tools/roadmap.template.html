@@ -110,6 +110,20 @@ footer a{margin-right:16px}footer a:hover{text-decoration:underline}
 #columns .row{gap:6px;flex-wrap:wrap}#columns select{padding:4px 9px;font-size:14px}
 #columns .gains span{font-size:13px}#columns .gains output{font-size:clamp(13px,1.2vw,17px)}
 #growth p{font-size:14px;color:var(--sub);margin-top:9px}
+
+#integer .row{flex-wrap:wrap;gap:6px}#integer p{font-size:14px;color:var(--sub);margin-top:9px}
+#integer .experiment{padding:14px 0 4px}#integer input{display:block;margin:0 0 8px;height:27px}
+#integer output{font-size:20px}#integer svg{max-width:520px;margin:auto}
+#packet-orders{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:4px;margin:7px 0 12px}
+#packet-orders b{display:block;text-align:center;color:var(--sub);font:12px var(--mono)}
+#packet-orders i{display:block;padding:6px 0;border-radius:4px;background:#e5f1ec;color:#125d51;font:600 15px var(--mono);margin-bottom:4px}
+#packet-orders i.live{background:#126456;color:white}
+.packet-sums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}
+.packet-sums div{font-size:13px;color:var(--leaf);background:var(--light);padding:9px;border-radius:7px}
+.packet-sums div+div{color:var(--rust);background:#fbf2e9}#integer .packet-sums output{display:block;color:inherit;margin-top:4px}
+#integer .refs{margin-top:10px}
+@media(min-width:441px){.exp-tabs{grid-template-columns:repeat(4,minmax(0,1fr))}.exp-tabs button:first-child{grid-column:span 2}}
+@media(max-width:440px){.exp-tabs button:first-child{grid-column:span 2}#integer .packet-sums output{font-size:17px}.packet-sums div{font-size:12px;padding:7px}}
 #growth .row{flex-wrap:wrap;gap:6px}#growth .experiment{padding:14px 0}
 #growth input{display:block;margin:4px 0 6px;height:28px}
 #growth .powers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
@@ -165,8 +179,8 @@ footer a{margin-right:16px}footer a:hover{text-decoration:underline}
 <div class="legend"><span>按章阅读，或从感兴趣的问题进入</span><a href="#index">全部条目 →</a></div>
 </section>
 <a class="focus" href="#research">
-<svg viewBox="0 0 120 60" aria-hidden="true"><path d="M4 23H116M40 6V55M60 6V55" stroke="#a8d4c0" opacity=".5"/><path d="M5 9L115 53" stroke="#e8bd79" stroke-width="2.5" stroke-dasharray="5 4"/><path d="M5 7L115 39" stroke="#95d7bf" stroke-width="2.5"/><circle cx="40" cy="23" r="3.5" fill="#e8bd79"/><circle cx="60" cy="23" r="3.5" fill="#95d7bf"/></svg>
-<div><small>研究前沿　/　§12.475–486</small><strong>筛层增长多快，单锥下界还会增大？</strong></div><i>↗</i></a>
+<svg viewBox="0 0 120 60" aria-hidden="true"><path d="M3 48H117" stroke="#a8d4c0"/><path d="M11 48V44 M19 48V41 M28 48V36 M37 48V26 M46 48V12 M74 48V12 M83 48V26 M92 48V36 M101 48V41 M109 48V44" stroke="#e8bd79" stroke-width="4"/><circle cx="60" cy="48" r="5" fill="#15483d" stroke="#95d7bf" stroke-width="2"/></svg>
+<div><small>研究前沿　/　§12.487–498</small><strong>前七个倍角消失后，能量去了哪里？</strong></div><i>↗</i></a>
 <div class="bottom"><span>按问题读</span><a href="#index?q=间隙">素数间隙</a><a href="#index?q=Hénon">Hénon 映射</a><a href="#index?q=重整化">重整化</a><a href="#index?q=四次根">四次根下界</a></div>
 </div>
 <aside class="card detail" aria-live="polite" id="detail"></aside>
@@ -194,11 +208,30 @@ footer a{margin-right:16px}footer a:hover{text-decoration:underline}
 <li><h3>08　把连续补偿排进真实列</h3><p>允许连续补偿时，质量 T 可将指定旧投影的最小能量降至 S/T 量级。逐列独立抽样能逼近旧投影，却放大了新周期独有的非倍数角阶。</p><a data-ref="12.459">§12.459　同阶界 ↗</a><a data-ref="12.461">§12.461　新角阶 ↗</a></li>
 <li><h3>09　让整组根共同分层 <span class="badge" data-kind="定理">下界</span></h3><p>保留旧表，每个指定分母至多接入 d 个同分母后层。若逐块原权重一致有界，完整归一化方差至少为常数乘 S/(1+d²)。原日程满足 d = O(√S)，仍有四次根下界。</p><a data-ref="12.463">§12.463　主结论 ↗</a><a data-ref="12.473">§12.473　方差下界 ↗</a></li>
 <li><h3>10　同时给空间和角度取根 <span class="badge" data-kind="定理">下界</span></h3><p>把不同周期的波放到同一张网格上。即使用满后层，只要 β &lt; 1/2，指定支路的单锥下界仍随 b 增长。保留原目标且整数端总活动质量有界时，目标倍角对所有 0 &lt; β &lt; 1 都给出完整归一化方差的正下界。</p><a data-ref="12.475">§12.475　主结论 ↗</a><a data-ref="12.479">§12.479　目标倍角 ↗</a><a data-ref="12.485">§12.485　单锥下界 ↗</a></li>
-<li><h3>11　单锥下界还能提高吗？ <span class="badge" data-kind="开放">开放</span></h3><p>在 β 达到或超过 1/2 后，怎样估计同一频率锥内仍然存在的波动？</p><a data-ref="12.486">§12.486　下一步 ↗</a></li>
+<li><h3>11　目标和整数端共同演化 <span class="badge" data-kind="定理">同阶界</span></h3><p>两种朝向的列能逐组消去前 L 个倍角。对共同相位目标，只把第三倍角压低固定比例，附近的旁瓣就至少付出 (b / log b)² 量级的归一化方差。构造达到同阶。</p><a data-ref="12.487">§12.487　主定理 ↗</a><a data-ref="12.491">§12.491　旁瓣下界 ↗</a><a data-ref="12.492">§12.492　逐列变化 ↗</a></li>
+<li><h3>12　非整数商能接走第三倍角的旁瓣吗？ <span class="badge" data-kind="开放">开放</span></h3><p>原来的三叉返回可以保留。若一个非整数接收端同时读取空间模 C 和 3C，怎样控制新增的分数空间模？</p><a data-ref="12.498">§12.498　联合日程与下一步 ↗</a></li>
 </ol></section>
 <article class="card">
-<div class="exp-tabs" role="group" aria-label="选择实验"><button aria-pressed="true" aria-controls="growth">筛层增长</button><button aria-pressed="false" aria-controls="roots">整组根分层</button><button aria-pressed="false" aria-controls="columns">逐列分尺度</button><button aria-pressed="false" aria-controls="replicas">同分母复制</button><button aria-pressed="false" aria-controls="cascade">递归旁瓣</button><button aria-pressed="false" aria-controls="rectangular">中心补偿</button></div>
-<div id="growth">
+<div class="exp-tabs" role="group" aria-label="选择实验"><button aria-pressed="true" aria-controls="integer">倍角校正</button><button aria-pressed="false" aria-controls="growth">筛层增长</button><button aria-pressed="false" aria-controls="roots">整组根分层</button><button aria-pressed="false" aria-controls="columns">逐列分尺度</button><button aria-pressed="false" aria-controls="replicas">同分母复制</button><button aria-pressed="false" aria-controls="cascade">递归旁瓣</button><button aria-pressed="false" aria-controls="rectangular">中心补偿</button></div>
+<div id="integer">
+<div class="row"><h2>中心消失后，能量去了哪里？</h2><span class="badge" data-kind="实验">有限表</span></div>
+<p>每轮加入两种朝向的列，校正一段新的倍角。拖动轮数看中心的变化，再调节包络参数，观察第一组正角侧的旁瓣。</p>
+<div class="experiment">
+<div class="row"><label for="packet-round">校正轮数</label><output for="packet-round" id="packet-stage"></output></div>
+<input type="range" min="0" max="3" step="1" value="3" id="packet-round" aria-describedby="packet-info">
+<div class="minor">第 1 至 9 阶的中心振幅模</div>
+<div id="packet-orders"></div>
+<div class="row"><label for="packet-m">包络参数 m</label><output for="packet-m" id="packet-width"></output></div>
+<input type="range" min="1" max="24" step="1" value="5" id="packet-m" aria-describedby="packet-info">
+<svg id="packet-chart" viewBox="0 0 420 153" role="img" aria-label="第一组在中心两侧的非中心谱线"></svg>
+<div class="minor">横轴为相对中心的偏移 y − 1，纵轴为单线振幅模方。横轴随 m 缩放。</div>
+<div class="packet-sums"><div>九个中心的加权和<output id="packet-center" for="packet-round"></output></div><div>第一组旁瓣加权和<output id="packet-cost" for="packet-round packet-m"></output></div></div>
+<div id="packet-info" class="callout" aria-live="polite"></div>
+</div>
+<p>有限概率表用 56 个整数标签。中心按 n⁻³ 加权，第一组旁瓣按 y<sup>−3/2</sup> 加权。这里只显示选定的正角侧读数，省去了余弦因子和高度积分，未计入全部频率。</p>
+<div class="refs"><a data-ref="11.63">§11.63　复算 ↗</a><a data-ref="12.494">§12.494　列角 ↗</a><a data-ref="12.497">§12.497　完整代价 ↗</a></div>
+</div>
+<div id="growth" hidden>
 <div class="row"><h2>增加筛层，哪条下界还会增长？</h2><span class="badge" data-kind="实验">尺度比较</span></div>
 <p>用满后层时，层数 d ≍ D ≍ (log b)<sup>β</sup>，旧表的归一化量 S ≍ (log b)<sup>1−β</sup>。拖动 β，比较两个单锥下界中 log b 的主幂指数。</p>
 <div class="experiment">
@@ -437,6 +470,49 @@ function indexPage(args){
 }
 function research(){
   $('#main').innerHTML=template('frontier');
+
+  function integerPacket(){
+    const r=Number($('#packet-round').value),m=Number($('#packet-m').value),first=2**r;
+    $('#packet-stage').textContent=r+' / 3';
+    $('#packet-width').textContent=m;
+    let cells='',center=0;
+    for(let n=1;n<=9;n++){
+      const keep=n>=first;
+      if(keep)center+=1/n**3;
+      cells+='<b><i class="'+(keep?'live':'')+'">'+Number(keep)+'</i>'+n+'</b>';
+    }
+    $('#packet-orders').innerHTML=cells;
+    // Fourier coefficients of the normalized square of the Fejer kernel.
+    const tri=t=>Math.max(0,1-Math.abs(t)/m);
+    function square(h){
+      let s=0;
+      for(let u=1-m;u<m;u++)s+=tri(u)*tri(h-u);
+      return s;
+    }
+    const sinc=x=>x===0?1:Math.sin(Math.PI*x)/(Math.PI*x);
+    const norm=square(0),span=Math.max(1,2*m-2)/250;
+    let chart='<path d="M46 14V115H404 M46 25H404 M225 13V115" fill="none" stroke="#cedbd4"/>';
+    let cost=0,lines=0;
+    if(r)for(const a of [257,263,269,271,277,281,283,293]){
+      for(let h=2-2*m;h<=2*m-2;h++){
+        if(!h)continue;
+        const t=h/a, b=sinc(t)/sinc(t/a), c=sinc(-2-t)/sinc((-2-t)/a);
+        const power=(square(h)/norm/8)**2*(b*b+c*c+2*b*c*Math.cos(2*Math.PI*t));
+        const x=225+179*t/span,y=115-90*power/.016;
+        cost+=power/(1+t)**1.5;lines++;
+        chart+='<path d="M'+x+' 115V'+y+'" stroke="#ae4e24" stroke-opacity=".56"/><circle cx="'+x+'" cy="'+y+'" r="1.65" fill="#b54d20"/>';
+      }
+    }
+    chart+='<g fill="#415c5a" font-size="14" text-anchor="middle"><text x="20" y="30">.016</text><text x="29" y="119">0</text><text x="56" y="139">−'+span.toFixed(3)+'</text><text x="225" y="139">0</text><text x="390" y="139">'+span.toFixed(3)+'</text></g>';
+    if(r)chart+='<circle cx="225" cy="115" r="4.5" fill="white" stroke="#126456" stroke-width="2.5"/>';
+    if(!lines)chart+='<text x="225" y="74" text-anchor="middle" fill="#24574f" font-size="15">'+(r?'包络为常数，没有非中心线':'尚未加入第一组')+'</text>';
+    $('#packet-chart').innerHTML=chart;
+    $('#packet-center').textContent=center.toFixed(6);
+    $('#packet-cost').textContent=cost.toFixed(6);
+    $('#packet-info').textContent=!r?'九个中心都在。加入第一组后，再观察零偏移两侧的谱线。':
+      '已消去前 '+(first-1)+' 个中心。'+(m===1?'m = 1 时有限表没有旁瓣。增长日程还须满足逐块原权重条件。':'第一组留下 '+lines+' 条不同的旁瓣。后两组只校正更高的倍角。');
+  }
+  $('#packet-round').oninput=$('#packet-m').oninput=integerPacket;integerPacket();
   function growth(){
     const beta=Number($('#growth-beta').value),oldPower=1-3*beta,newPower=1-2*beta;
     $('#growth-value').textContent=beta.toFixed(2);

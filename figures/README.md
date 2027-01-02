@@ -141,6 +141,8 @@
 
 第 11.62 节用三层有限表检验空间与角度的双重整除条件。用 <code>python figures/henon-growth-exponent.py</code> 生成。[图 11.62.1](henon-growth-exponent.png) · [读图与复算](../chapters/3-11-growth-exponent.md#run)
 
+第 11.63 节用 56 个整数标签比较中心抵消与两侧的邻频。用 <code>python figures/henon-integer-growth.py</code> 生成。[图 11.63.1](henon-integer-growth.png) · [读图与复算](../chapters/3-11-integer-growth.md#run)
+
 在书稿根目录运行以下命令可生成两张中文图。脚本使用 Python 3、NumPy、Matplotlib，图 8 的程序会输出实际计数。重算图 9 的原始 notebook 还使用 SciPy。八份 notebook 保留归档的输入、输出及内核元数据，可直接在书稿目录中打开。
 
 ~~~sh

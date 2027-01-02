@@ -41,4 +41,4 @@ $$
 
 若目标是完整计数，还必须让整数端承担增长的总质量或另行改变目标倍角的命中规则，并处理近邻背景。这里没有证明 $\beta=1/2$ 出现相变，也没有解决任意长记忆网络的四次根问题或希尔伯特–波利亚猜想。
 
-[§11.62　有限核验](3-11-growth-exponent.md#figure) · [§12.475　主定理](3-12-growth-exponent-rule.md#main) · [§12.485　合并下界](3-12-growth-exponent-bound.md#main) · [交互路线图](../roadmap.html#research)
+[§11.62　有限核验](3-11-growth-exponent.md#figure) · [§12.475　主定理](3-12-growth-exponent-rule.md#main) · [§12.485　合并下界](3-12-growth-exponent-bound.md#main) · [交互路线图](../roadmap.html#research) · [§12.487　整数端增长](3-12-integer-growth-rule.md#main)

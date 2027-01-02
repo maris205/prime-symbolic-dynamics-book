@@ -45,4 +45,4 @@ python -B figures/henon-growth-exponent.py
 
 [实验脚本](../examples/growth_exponent.py)逐个比较双坐标展开与直接物理读数，含带符号指标、两条坐标轴及失败的整除条件。168 项的最大绝对误差小于 $2\times10^{-14}$。另测 126 项重复表分数模，均在 $10^{-12}$ 内为零。[绘图脚本](../figures/henon-growth-exponent.py)使用同一份数据。
 
-[§11.61　整组根](3-11-root-strata.md#figure) · [§12.475　增长指数](3-12-growth-exponent-rule.md#main) · [§12.480　双坐标](3-12-growth-exponent-lift.md#main) · [路线图](../roadmap.html#research)
+[§11.61　整组根](3-11-root-strata.md#figure) · [§12.475　增长指数](3-12-growth-exponent-rule.md#main) · [§12.480　双坐标](3-12-growth-exponent-lift.md#main) · [路线图](../roadmap.html#research) · [§11.63　倍角校正](3-11-integer-growth.md#figure)

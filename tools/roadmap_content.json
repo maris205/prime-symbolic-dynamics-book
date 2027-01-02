@@ -150,7 +150,8 @@
       {"title": "§11.59　同分母复制的两个频段", "file": "chapters/3-11-shared-denominator.md#figure", "kind": "实验"},
       {"title": "§11.60　逐列分配六个尺度", "file": "chapters/3-11-column-scales.md#figure", "kind": "实验"},
       {"title": "§11.61　整组根联合分层", "file": "chapters/3-11-root-strata.md#figure", "kind": "实验"},
-      {"title": "§11.62　双坐标取根与分数空间模", "file": "chapters/3-11-growth-exponent.md#figure", "kind": "实验"}
+      {"title": "§11.62　双坐标取根与分数空间模", "file": "chapters/3-11-growth-exponent.md#figure", "kind": "实验"},
+      {"title": "§11.63　前七个倍角与中心旁瓣", "file": "chapters/3-11-integer-growth.md#figure", "kind": "实验"}
     ]
   },
   {
@@ -188,7 +189,13 @@
       {"title": "§12.477　跨层负相关与回升峰", "file": "chapters/3-12-growth-exponent-negative.md#main", "kind": "构造"},
       {"title": "§12.479　目标倍角的质量门槛", "file": "chapters/3-12-growth-exponent-target.md#main", "kind": "定理"},
       {"title": "§12.485　指定分母的合并下界", "file": "chapters/3-12-growth-exponent-bound.md#main", "kind": "定理"},
-      {"title": "§12.486　端点与下一步", "file": "chapters/3-12-growth-exponent-limits.md#next", "kind": "开放"}
+      {"title": "§12.486　端点与下一步", "file": "chapters/3-12-growth-exponent-limits.md#next", "kind": "开放"},
+      {"title": "§12.487　共同演化的整数端", "file": "chapters/3-12-integer-growth-rule.md#main", "kind": "定理"},
+      {"title": "§12.491　压低中心的旁瓣代价", "file": "chapters/3-12-integer-growth-cost.md#main", "kind": "定理"},
+      {"title": "§12.492　逐列变化的目标", "file": "chapters/3-12-integer-growth-moving.md#main", "kind": "定理"},
+      {"title": "§12.494　递归校正倍角", "file": "chapters/3-12-integer-growth-packet.md#main", "kind": "构造"},
+      {"title": "§12.497　完整方差的首项", "file": "chapters/3-12-integer-growth-full.md#main", "kind": "定理"},
+      {"title": "§12.498　联合日程与下一步", "file": "chapters/3-12-integer-growth-limits.md#next", "kind": "开放"}
     ]
   }
 ]

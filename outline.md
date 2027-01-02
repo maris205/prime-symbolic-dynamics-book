@@ -262,6 +262,8 @@
 
 第 11.62 节比较两张在指定射线整数行上读数相同的表，检验分数行的能量。[图 11.62.1](chapters/3-11-growth-exponent.md#figure) · [复算](chapters/3-11-growth-exponent.md#run)
 
+第 11.63 节比较三轮校正后的中心读数与第一组留下的 128 条旁瓣。[图 11.63.1](chapters/3-11-integer-growth.md#figure) · [复算](chapters/3-11-integer-growth.md#run)
+
 ### 第 12 章　谱的可辨识性与长期问题
 
 固定要恢复的读数，在允许的窗口中检验它是否由所选谱观测唯一决定。第十章的一对同谱窗口给出反例，带平移的矩阵元则恢复指定的两点计数。从有限层走向长期增长率需要指定时钟和归一化。自然筛的长期谱与素数误差项的联系仍属开放问题。[第十二章正文](chapters/3-12-spectral-identifiability.md)
@@ -549,6 +551,12 @@
 第 12.480–12.483 节保留物理周期中的分数空间指标，按等质量原子计算正核的对角项。[双坐标提升](chapters/3-12-growth-exponent-lift.md#main) · [可接近质量](chapters/3-12-growth-exponent-near.md#main) · [反向斜率](chapters/3-12-growth-exponent-kernel.md#main) · [移位计数](chapters/3-12-growth-exponent-shift.md#main)
 
 第 12.484–12.486 节按局部点数选择测试尺度，证明指定锥的下界并检验 $\beta=1/2$ 附近的慢变化。[局部选点](chapters/3-12-growth-exponent-peak.md#main) · [全部尺度合并](chapters/3-12-growth-exponent-bound.md#main) · [端点附近](chapters/3-12-growth-exponent-limits.md#main)
+
+第 12.487–12.490 节允许整数端总量增长，在物理块内合并所有可用绕数的预算，用一张角窗覆盖后层。[主结论](chapters/3-12-integer-growth-rule.md#main) · [奇数指标](chapters/3-12-integer-growth-grid.md#main) · [共同角网格](chapters/3-12-integer-growth-lift.md#main) · [角带覆盖](chapters/3-12-integer-growth-cover.md#main)
+
+第 12.491–12.493 节给出单中心的三次下界及任意目标相位的两阶空间检验。[第三倍角](chapters/3-12-integer-growth-cost.md#main) · [变化目标](chapters/3-12-integer-growth-moving.md#main) · [三叉复制支路](chapters/3-12-integer-growth-legacy.md#main)
+
+第 12.494–12.498 节用两个方向的列角逐组校正倍角，计算完整谱的首项，并与旧日程合用。[列角](chapters/3-12-integer-growth-packet.md#main) · [逐块原权重](chapters/3-12-integer-growth-budget.md#main) · [整条射线](chapters/3-12-integer-growth-ray.md#main) · [完整代价](chapters/3-12-integer-growth-full.md#main) · [联合日程与开放问题](chapters/3-12-integer-growth-limits.md#main)
 
 ## 核心命题之间的依赖
 
